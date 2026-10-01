@@ -1,0 +1,15 @@
+name: raven
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - xlrd>=2.0.1        # required to read the Sandia .xls (old binary format)
+  - opencv             # provides cv2, for Solver A feature extraction
+  - pillow
+  - matplotlib
+  - scikit-learn       # pooled logistic regression, metrics
+  - jupyterlab
+  - pip
+  # Solver C (late Oct): add pytorch + torchvision here, then re-export
