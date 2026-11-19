@@ -10,6 +10,9 @@ dependencies:
   - pillow
   - matplotlib
   - scikit-learn       # pooled logistic regression, metrics
+  - statsmodels        # pooled (binomial) logistic regression with inference
   - jupyterlab
   - pip
-  # Solver C (late Oct): add pytorch + torchvision here, then re-export
+  - pip:
+      - anthropic      # LLM-assisted annotation of perception failures (scripts/llm_annotate.py)
+  # Solver C was cancelled (future work); it would add pytorch + torchvision here
