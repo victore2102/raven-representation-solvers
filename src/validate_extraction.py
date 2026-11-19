@@ -12,7 +12,9 @@ yet; they are skipped. Values must support equality for all features, and orderi
 orientation, size and number (needed for direction 5, "outward", which is a progression).
 
 For continuous values (size, angles) pass a tolerance-aware comparison through `same`, e.g.
-`same={"size": lambda a, b: abs(a - b) <= 3}`. The default is exact ==.
+`same={"size": lambda a, b: abs(a - b) <= 3}`. The default is exact ==. For direction 5, features whose
+values don't order with < (e.g. rotations that wrap around) can pass `progression={feature: f}` with
+f(level_values_0_to_3, answer_value) -> (is_progression, answer_continues_it).
 
 Checks per (item, feature), by the feature's role in that item:
   constant   (feature not in the code)  cells_consistent   all 8 cells equal
@@ -24,12 +26,17 @@ Checks per (item, feature), by the feature's role in that item:
                                          monotonic          levels 0..3 strictly increase or decrease
                                          answer_consistent  correct option continues past level 3
 
+Item-level extractors (that use context from the whole item) can be passed as
+`extract_item(cells, options) -> (8 cell dicts, 8 option dicts)` instead of `extract` (or
+`extract_item(name, cells, options)`, e.g. to apply per-item hand corrections).
+
 Usage:
     from validate_extraction import validate_extractor
     checks, summary = validate_extractor(my_extract)
     summary                                   # pass rate per feature x role x check
     checks[~checks.passed].head(20)           # failures with the values seen, to inspect by eye
 """
+import inspect
 import time
 
 import pandas as pd
@@ -55,7 +62,7 @@ def _all_same(values, eq):
     return all(eq(values[0], v) for v in values[1:])
 
 
-def _check_feature(feature, role, cell_vals, answer_val, eq):
+def _check_feature(feature, role, cell_vals, answer_val, eq, progression=None):
     """Return a list of (check, passed, detail) for one feature in one item."""
     out = []
     if role == "constant":
@@ -88,12 +95,16 @@ def _check_feature(feature, role, cell_vals, answer_val, eq):
         levels.setdefault(r + c, []).append(v)
     within = all(_all_same(vs, eq) for vs in levels.values())
     reps = [levels[k][0] for k in range(4)]
-    steps = list(zip(reps, reps[1:]))
-    inc = all(a < b and not eq(a, b) for a, b in steps)
-    dec = all(a > b and not eq(a, b) for a, b in steps)
-    mono = within and (inc or dec)
     last = reps[-1]
-    continues = mono and not eq(last, answer_val) and ((inc and answer_val > last) or (dec and answer_val < last))
+    if progression is not None:          # feature-specific rule, e.g. rotation steps that wrap around
+        mono, continues = progression(reps, answer_val)
+        mono, continues = within and mono, within and mono and continues
+    else:
+        steps = list(zip(reps, reps[1:]))
+        inc = all(a < b and not eq(a, b) for a, b in steps)
+        dec = all(a > b and not eq(a, b) for a, b in steps)
+        mono = within and (inc or dec)
+        continues = mono and not eq(last, answer_val) and ((inc and answer_val > last) or (dec and answer_val < last))
     detail = f"levels={dict(sorted(levels.items()))}"
     out.append(("within_level", within, detail))
     out.append(("monotonic", mono, detail))
@@ -101,7 +112,7 @@ def _check_feature(feature, role, cell_vals, answer_val, eq):
     return out
 
 
-def validate_extractor(extract, same=None, names=None, verbose=True):
+def validate_extractor(extract=None, same=None, names=None, verbose=True, progression=None, extract_item=None):
     """Run `extract` over every non-logic item (or `names`) and check it against the structure codes.
 
     Returns (checks, summary):
@@ -109,6 +120,7 @@ def validate_extractor(extract, same=None, names=None, verbose=True):
       summary - pass rate and count per feature x role x check
     """
     same = same or {}
+    progression = progression or {}
     df = items_table(["One Relation", "Two Relations", "Three Relations"])
     if names is not None:
         names = [names] if isinstance(names, str) else list(names)
@@ -120,8 +132,16 @@ def validate_extractor(extract, same=None, names=None, verbose=True):
         roles = {FEATURES[f]: d for f, d in parse_structure(item.structure)}
         base = {"name": item.name, "group": item.group, "structure": item.structure}
         try:
-            cell_feats = [extract(c) or {} for c in cells]
-            answer_feats = extract(options[int(item.correct_answer) - 1]) or {}
+            if extract_item is not None:      # item-level extractor: (cells, options) -> (8 dicts, 8 dicts)
+                if "name" in inspect.signature(extract_item).parameters:   # e.g. overrides.describe_item_fixed
+                    cf, of = extract_item(item.name, cells, options)
+                else:
+                    cf, of = extract_item(cells, options)
+                cell_feats = [f or {} for f in cf]
+                answer_feats = of[int(item.correct_answer) - 1] or {}
+            else:
+                cell_feats = [extract(c) or {} for c in cells]
+                answer_feats = extract(options[int(item.correct_answer) - 1]) or {}
         except Exception as e:  # record and keep going, so one bad crop doesn't stop the run
             rows.append({**base, "feature": "*", "role": "-", "check": "extract_error",
                          "passed": False, "detail": f"{type(e).__name__}: {e}"})
@@ -136,7 +156,7 @@ def validate_extractor(extract, same=None, names=None, verbose=True):
             if role == 5 and feature not in ORDERED:
                 continue
             for check, passed, detail in _check_feature(feature, role, cell_vals, answer_val,
-                                                        _eq(same, feature)):
+                                                        _eq(same, feature), progression.get(feature)):
                 rows.append({**base, "feature": feature,
                              "role": role if role == "constant" else f"dir{role}",
                              "check": check, "passed": bool(passed), "detail": detail})
