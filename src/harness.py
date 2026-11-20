@@ -4,6 +4,7 @@ A solver is any callable
 
     solver(cells, options) -> scores                     # 8 numbers, higher = better fit
     solver(cells, options) -> {"scores": [...], **extra} # extra per-item values become columns
+    solver(cells, options, name=...)                     # optional: receives the item name too
 
 `cells` and `options` are what items.load_item returns (8 + 8 arrays, 100x100). `scores[i]` is the
 solver's score for answer option i + 1. Extra values are for difficulty signals that do not come from
@@ -16,6 +17,7 @@ The results table is what scorer.py consumes:
 
 The harness deliberately does NOT pick the option or compute accuracy/margins; that is scorer.py's job.
 """
+import inspect
 import math
 import time
 from pathlib import Path
@@ -37,10 +39,11 @@ def run_solver(solver, groups=None, names=None, gray_scale=True, verbose=True):
         assert not missing, f"unknown item name(s): {sorted(missing)[:5]}"
         df = df[df["name"].isin(names)].reset_index(drop=True)
 
+    passes_name = "name" in inspect.signature(solver).parameters   # e.g. Solver A's per-item corrections
     rows, t0 = [], time.time()
     for k, item in enumerate(df.itertuples(index=False), 1):
         cells, options = load_item(item.name, gray_scale=gray_scale)
-        out = solver(cells, options)
+        out = solver(cells, options, name=item.name) if passes_name else solver(cells, options)
         if isinstance(out, dict):
             out = dict(out)
             scores = out.pop("scores")

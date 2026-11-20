@@ -1,0 +1,584 @@
+name,crop,feature,value,note
+A1B3D5,c2,size,like:c6,"medium: c2 triangle is about 0.67x the height and width of c1 (75 vs 108 px tall, 35 vs 52 px wide). That is one size step down from 0.71, so about 0.47, not 0.28."
+A1B4D5,o4,shape,tee,"high: Small T shape with crossbar on top of a stem, not a trapezoid"
+A1B4D5,o4,orientation,0,high: Tee is upright with crossbar on top
+A1B4D5,o5,shape,tee,"high: Small T shape with crossbar on top of a stem, not a trapezoid"
+A1B4D5,o5,orientation,0,high: Tee is upright with crossbar on top
+A1C4,c7,shape,triangle,"high: Crop shows a single large outlined triangle (partly clipped), not tees."
+A1C4,c7,shading,255,high: Interior is white.
+A1C4,c7,number,1,high: Only one object is visible.
+A1C4,c7,orientation,45,"medium: Apex points up-right, and the base runs along the down-right diagonal."
+A1C4,o5,shape,triangle,"high: A single large outlined triangle, partly clipped, not tees."
+A1C4,o5,shading,255,high: Interior is white.
+A1C4,o5,number,1,high: Only one object is visible.
+A1C4,o5,orientation,45,"medium: Apex points up-right, and the base runs along the down-right diagonal."
+A1D3E4,c0,shape,tee,"high: Both objects are small T shapes with the crossbar on a stem, not triangles."
+A1D3E4,c0,orientation,0,"high: The crossbar is on top, so the tee is upright."
+A1D3E4,c1,shape,tee,"high: All four objects are clearly T shapes, not trapezoids."
+A1D3E4,c1,orientation,0,"high: The crossbar is on top, so the tee is upright."
+A1C5E3,c4,shape,tee,"high: Thin bar with a block stem attached, the same object as the tees in c3 and c5, not a trapezoid."
+A1C5E3,c4,orientation,90,"medium: The crossbar is vertical on the right and the stem points left, so the tee is turned 90° clockwise from upright."
+A1C5E3,c4,size,like:c3,medium: The crossbar is about the same length as the tee crossbars in c3 and c5.
+A1D4E2,c6,shape,tee,"high: The outline steps from a wide top bar down to a narrower stem, so it is a T shape. It matches the tees in o2 and o4, not a trapezoid."
+A1D4E2,c6,orientation,0,"high: The crossbar is on top, so the tee is upright."
+A1D4E2,c7,shape,tee,"high: The outline steps from a wide top bar down to a narrower stem, so it is a T shape like the tees in o2 and o4."
+A1D4E2,c7,orientation,0,"high: The crossbar is on top, so the tee is upright."
+A1D4E2,o5,shape,tee,"high: The outline steps from a wide top bar down to a narrower stem, so it is a T shape, not a trapezoid."
+A1D4E2,o5,orientation,0,"high: The crossbar is on top, so the tee is upright."
+A1D4E2,o6,shape,tee,"high: The outline steps from a wide top bar down to a narrower stem, so it is a T shape, not a trapezoid."
+A1D4E2,o6,orientation,0,"high: The crossbar is on top, so the tee is upright."
+A1D4E5,c1,shape,tee,"high: Both small objects clearly show a crossbar on top of a narrower stem, the same T shape as in c0 and c2."
+A1D4E5,c6,shape,trapezoid,"medium: The objects are small trapezoids that widen toward the bottom, like the ones in c7 but smaller. They are not plain rectangles."
+A1D4E5,o2,shape,like:c6,medium: These look the same as c6: small trapezoids that widen toward the bottom.
+A1D4E5,o7,shape,like:c6,medium: These look the same as c6: small trapezoids that widen toward the bottom.
+A1D5,c7,shape,ellipse,"high: Small horizontal oval with curved outline, same shape as c6, not a rectangle"
+A1D5,o2,shape,ellipse,"high: Horizontal oval with curved outline, identical to c7"
+A1D5,o5,shape,ellipse,"medium: Tiny horizontal oval with rounded outline, not a rectangle"
+A1D5E2,c2,shape,tee,"high: Four small upright T shapes (crossbar on a stem), not trapezoids."
+A1D5E2,c2,orientation,0,high: The tees are upright with the crossbar on top.
+A1D5E2,c5,shape,triangle,"medium: The tiny objects are narrow, pointed spikes like the triangles in c3 and c4, not trapezoids."
+A1E3,c2,shape,rectangle,"high: Both copies are clearly rectangles with straight sides and sharp corners, matching c0 and c1, not ellipses."
+A1E3,c2,size,like:c1,medium: The rectangles look the same size as the ones in c1.
+A1D5E3,o1,size,like:c7,"medium: o1 triangles are clearly much smaller than the o8/c6 triangles (about half the width), comparable to c7's small triangles, not ~0.17"
+A1D5E3,o3,size,like:c1,"medium: o3 triangles are only ~60px wide versus ~150px for o4 (0.67), i.e. roughly 0.27 scale, not 0.43"
+A2B1E4,c4,shape,tee,"high: Stepped outline with a crossbar on top of a narrower stem, identical to the tees in c1; no slanted sides like a trapezoid would have."
+A2B1E4,c4,orientation,0,"high: Crossbar is on top, so the tee is upright."
+A2B1E4,c4,size,like:c1,medium: Same width and height as the tees in c1.
+A2B1E4,o6,shape,tee,"high: Crossbar on top of a narrower stem, identical to the tees in o1 and c7; not a trapezoid."
+A2B1E4,o6,orientation,0,"high: Crossbar is on top, so the tee is upright."
+A2B1E4,o6,size,like:o1,medium: Same size as the tees in o1.
+A2C1D5,o5,shape,tee,"medium: Tiny object is a thin stem (left) ending in a small light-gray crossbar on the right, the same form as o4 only smaller, not a trapezoid."
+A2C1D5,o5,orientation,90,"medium: The crossbar is on the right and the stem points left, so this is a tee turned 90° clockwise, like o4."
+A2C1D5,o7,size,like:c0,"medium: The tee is about 210 px long, close to c0's (size 1.00) span of about 230 px. Size 1.49 would make it about 320 px, which it clearly is not."
+A2C1E5,c5,shape,ellipse,"high: The four tilted objects have smooth, rounded outlines with no corners. They are ellipses at 45°, the same as the ellipses in c2, not rectangles."
+A2C4E5,c7,shape,tee,"medium: Each copy has a narrow stem running down-left with a short, wider crossbar head at the upper-right end. That looks like a tee, not a trapezoid."
+A2C4E5,c7,orientation,45,"medium: The crossbar points up-right, so an upright tee has been turned 45 degrees clockwise."
+A2D1E5,o2,shape,tee,"high: Small T shapes with crossbar on top, matching the other tees, not trapezoids"
+A2D1E5,o2,orientation,0,"high: Crossbar is on top, so the tee is upright"
+A2D1E5,o4,shape,tee,"high: Small T shapes with crossbar on top, not trapezoids"
+A2D1E5,o4,orientation,0,"high: Crossbar is on top, so the tee is upright"
+A2D1E5,o7,shape,tee,"high: Small T shapes with crossbar on top, not trapezoids"
+A2D1E5,o7,orientation,0,"high: Crossbar is on top, so the tee is upright"
+A2D3E1,c7,shape,tee,"high: The four objects are small upright T shapes with a crossbar on a stem, not trapezoids."
+A2D3E1,c7,orientation,0,high: The tees are upright with the crossbar on top.
+A2D3E1,o2,shape,tee,"high: Two large T shapes whose crossbars touch, not one trapezoid."
+A2D3E1,o2,orientation,0,"high: The crossbars are on top, so the tees are upright."
+A2D3E1,o2,number,2,"high: Two separate tees touch at their crossbars, so they count as two copies."
+A2D3E5,c7,shape,tee,"medium: Objects show a wide crossbar on top of a narrower straight stem with a stepped corner, i.e. small tees like c1/c4, not an inverted trapezoid with slanted sides."
+A2D3E5,c7,orientation,0,"medium: Tee crossbar is on top, so upright."
+A2D3E5,o3,shape,tee,medium: Same small tee shape as c7: crossbar on top of a straight stem.
+A2D3E5,o3,orientation,0,"medium: Crossbar on top, upright tee."
+A2D5E4,o3,shape,ellipse,"medium: The two small objects are round blobs that look like the circles in o5/o7, not squares turned to 45°. A 45° square would show clear diamond corners."
+A2D5E4,o3,orientation,0,"medium: As circles, these objects always take rotation 0."
+A2D5E3,o5,shape,rectangle,medium: The four small objects have straight vertical sides and look like horizontal rectangles with a dark inner area. They do not narrow toward the top like a trapezoid.
+A2D5E3,o5,orientation,90,"medium: The rectangles are wider than they are tall, so the long axis is horizontal."
+A2D5E3,o7,shape,rectangle,"medium: The two small objects are boxy, with straight vertical sides like the rectangles in c5 and o6. Nothing about them looks like a trapezoid."
+A2D4E5,c1,shape,tee,"high: Crossbar on top of a narrow stem, same outline as the tees in c4, only smaller."
+A2D4E5,c1,orientation,0,high: The tee is upright with the crossbar on top.
+A2D4E5,c7,shape,tee,"high: Crossbar on top of a stem, same as the c4 tees."
+A2D4E5,c7,orientation,0,"high: Upright, crossbar on top."
+A2D4E5,o2,shape,tee,"high: Crossbar on top of a stem, the same object as in c7."
+A2D4E5,o2,orientation,0,"high: Upright, crossbar on top."
+A2D4E5,o7,shape,tee,"high: Crossbar on top of a stem, the same object as in c7."
+A2D4E5,o7,orientation,0,"high: Upright, crossbar on top."
+A3B2D5,o6,shape,tee,"medium: The small object has a wide crossbar on top of a narrower stem, so it is a small upright tee, not an inverted trapezoid."
+A3B2D5,o6,orientation,0,"medium: The crossbar is at the top, so the tee is upright."
+A3B4C5_1,c1,shape,tee,"high: Single T shape (crossbar plus stem) clearly visible, not triangles."
+A3B4C5_1,c1,orientation,45,"high: Crossbar at upper-right, identical orientation to c3."
+A3B4C5_1,c1,size,like:c3,high: Same extent as the tee in c3.
+A3B4C5_1,c1,shading,255,high: Interior is white.
+A3B4C5_1,c1,number,1,high: Only one object in the crop.
+A3B4C5_2,c5,number,1,"high: Only one large triangle is visible, not four small ones."
+A3B4C5_2,c5,size,like:c7,"high: It is a large triangle clipped by the crop edges, the same size as c7."
+A3B4C5_2,c5,shading,255,high: The inside is white.
+A3B4C5_2,c5,orientation,like:c7,"medium: It has the same orientation as c7, with the apex pointing to the bottom right."
+A3B4C5_2,o5,number,1,high: Only one large triangle is visible.
+A3B4C5_2,o5,size,like:c7,"high: It is a large clipped triangle, the same size as c7."
+A3B4C5_2,o5,shading,255,high: The inside is white.
+A3B4C5_2,o5,orientation,like:c7,medium: It has the same orientation as c7 and c5.
+A3C1D5,c4,shape,tee,"high: Clearly a T shape (crossbar with short stem), not a triangle."
+A3C1D5,c4,orientation,45,"medium: Crossbar runs from upper-left to lower-right and the stem sticks out toward the lower-left, so the crossbar faces up-right, which is 45 degrees clockwise."
+A3C1D5,c4,size,like:c2,"medium: The crossbar is about 99 px long on the diagonal, the same as c2's crossbar (about 100 px)."
+A3C1E4,c0,shading,118,"high: Interior is dark gray, distinct from the black outline"
+A3C1E4,c1,shading,118,high: Tee interiors are dark gray inside black outlines
+A3C1E4,c3,shading,118,high: Tee interiors are dark gray inside black outlines
+A3C1E4,c3,size,like:c1,"medium: Rotated tees are about the same small size as the c1 tees, nowhere near 1.65x larger"
+A3C1E4,c5,shading,118,"high: Ellipse interiors are dark gray, not black"
+A3C1E4,c7,shading,118,"high: Ellipse interiors are dark gray, not black"
+A3C1E4,o1,shading,118,high: Interior is dark gray inside the black outline
+A3C1E4,o2,shading,118,high: Interiors are dark gray inside black outlines
+A3C1E4,o3,shading,118,high: Interiors are dark gray inside black outlines
+A3C1E4,o4,shading,118,"high: Interior is dark gray, same as c0"
+A3C1E4,o5,shading,118,"high: Triangle interiors are dark gray with a visible black outline, unlike the solid black c2"
+A3C1E4,o6,shading,118,"high: Triangle interior is dark gray, unlike the solid black c4"
+A3C1E4,o7,shading,118,"high: Triangle interiors are dark gray, unlike the solid black c6"
+A3C1E4,o8,shading,118,high: Interiors are dark gray inside black outlines
+A3C4D5_3,o4,shape,tee,"medium: The small object has a wide crossbar on top of a narrower stem, so it is a T shape and not a trapezoid."
+A3C4D5_3,o4,orientation,0,"medium: The crossbar is on top, so the tee is upright."
+A3C4E5_1,c3,shape,ellipse,"medium: The tilted objects have rounded, oval ends with no sharp rectangle corners; they look like the ellipses in c1 turned 45 degrees."
+A3C4E5_1,o4,shape,ellipse,"medium: The objects look the same as in c3: tilted ovals with rounded ends, not rectangles."
+A3C4E5_1,o6,shape,ellipse,"medium: The objects look the same as in c3: tilted ovals with rounded ends, not rectangles."
+A3C4E5_3,c7,shape,tee,"high: Each copy is clearly a T shape (crossbar plus stem), not a triangle."
+A3C4E5_3,c7,orientation,45,"medium: The crossbar sits at the upper right and the stem points down-left, which is the upright tee turned 45 degrees clockwise."
+A3C4E5_3,c7,size,like:c5,medium: These tees are the same scale as the tees in c5. They only look bigger because they are turned diagonally.
+A3C5E1,c2,number,2,high: Two touching right-pointing triangles are visible
+A3C5E1,c2,size,like:c4,high: Each triangle is the same length as the ones in c4; the reading treated the touching pair as one object
+A3C5E1,c6,number,4,high: Two rows of two touching triangles make four copies
+A3C5E1,c6,size,like:c4,high: Each triangle is the same size as the ones in c4
+A3C5E1,o3,number,4,high: Two columns of two touching upward triangles make four copies
+A3C5E1,o3,size,like:c4,high: Each triangle is the same length as the ones in c4
+A3C5E1,o6,number,2,high: Two touching right-pointing triangles are visible
+A3C5E1,o6,size,like:c4,high: Each triangle is the same size as the ones in c4
+A3D2E1,o7,shape,rectangle,"high: o7 clearly shows four rectangles with straight sides and square corners, not ellipses."
+A3D2E1,o7,size,like:c3,"medium: The rectangles in o7 are the same width and height as the ones in c3, about 58 px wide in the enlarged image."
+A3C5E2,c5,number,2,high: Two separate touching tee copies are visible.
+A3C5E2,c5,size,like:c0,medium: Each tee is about the same size as the c0 tee. The large reading came from treating the two copies as one blob.
+A3C5E2,c5,orientation,135,"medium: The crossbar sits at the lower right on a NE-SW line, and the stem points up and to the left (NW). That is 135 degrees clockwise from upright."
+A3C5E2,c7,shape,tee,"high: These are tee shapes identical to c5, not triangles."
+A3C5E2,c7,number,3,high: Three tee copies are visible.
+A3C5E2,c7,size,like:c0,medium: Each tee is the same size as in c0 and c5. The large reading came from the copies being merged.
+A3C5E2,c7,orientation,135,medium: Same orientation as c5: the stem points NW and the crossbar is at the SE.
+A3C5E2,o6,shape,tee,"high: Identical to c7: these are tee shapes, not triangles."
+A3C5E2,o6,number,3,high: Three tee copies are visible.
+A3C5E2,o6,size,like:c0,medium: Each tee is the same size as in c0. The large reading came from the copies being merged.
+A3C5E2,o6,orientation,135,medium: Same orientation as c5 and c7.
+A3D2E4,c1,shape,tee,"medium: Each copy has a wide thin bar on top of a narrower box-shaped stem with square corners, which is a tee and not a trapezoid with slanted sides."
+A3D2E4,c1,orientation,0,"medium: The crossbar is on top, so the tee is upright."
+A3D2E4,o1,shape,tee,"medium: It has the same crossbar-over-stem outline as c1 and o4, not a triangle."
+A3D2E4,o1,orientation,0,medium: The crossbar is on top.
+A3D2E4,o4,shape,tee,medium: It looks the same as c1: a crossbar on top of a stem.
+A3D2E4,o4,orientation,0,medium: The crossbar is on top.
+A3D2E4,o5,shape,tee,medium: It is a smaller copy of the same crossbar-over-stem shape.
+A3D2E4,o5,orientation,0,medium: The crossbar is on top.
+A3D4E1,c1,shape,tee,"medium: Wide crossbar on top with a narrow box-shaped stem below that has vertical sides; it is a smaller copy of the c3 tee, not a trapezoid with slanted sides"
+A3D4E1,c1,orientation,0,"medium: Crossbar is on top, so the tee is upright"
+A3D4E1,o3,shape,tee,"medium: Same small crossbar-and-stem shape as c1 and o1, not a trapezoid"
+A3D4E1,o3,orientation,0,"medium: Crossbar is on top, so the tee is upright"
+A3D4E1,o7,shape,tee,"medium: Each copy is a crossbar on top of a narrow stem with vertical sides, the same shape as in o1 and o5"
+A3D4E1,o7,orientation,0,"medium: Crossbar is on top, so the tees are upright"
+A3D2E5,c5,shape,tee,"high: Five small T shapes (crossbar on top of a short stem), not ellipses; same form as c7 but smaller."
+A3D2E5,c5,orientation,0,"high: Crossbar is on top, so the tee is upright."
+A3D2E5,c7,shape,tee,"high: Five T shapes with a wide bar on top and a stem below, not triangles."
+A3D2E5,c7,orientation,0,"high: Crossbar is on top, so the tee is upright."
+A3D2E5,o5,shape,tee,"high: Two T shapes the same as c7, not triangles."
+A3D2E5,o5,orientation,0,"high: Crossbar is on top, so the tee is upright."
+A3D2E5,o7,shape,tee,"high: One small T shape the same as c5, not an ellipse."
+A3D2E5,o7,orientation,0,"high: Crossbar is on top, so the tee is upright."
+A3D2E5,c1,size,like:c4,"medium: The ellipses are about 2/3 the height of c3's (one size step), and clearly bigger than o6/o8, which read 0.20. So the 0.17 reading is too small. They match the middle scale of c4 and c7."
+A3D2E5,o3,size,like:c0,medium: The tee is the same size as the ones in c0.
+A3D4E5_2,c1,shape,tee,"high: Square-cornered crossbar on top of a narrower stem: same shape as the tees in o1, not a trapezoid with sloped sides"
+A3D4E5_2,c1,orientation,0,"high: The crossbar is on top, so the tee is upright"
+A3D4E5_2,c3,shape,tee,"high: Crossbar on top of a stem, same as the o1 tees"
+A3D4E5_2,c3,orientation,0,high: The crossbar is on top
+A3D4E5_2,o2,shape,tee,"high: Crossbar on top of a stem, same as c1"
+A3D4E5_2,o2,orientation,0,high: The crossbar is on top
+A3D4E5_2,o6,shape,tee,"high: Crossbar on top of a stem, same as c3"
+A3D4E5_2,o6,orientation,0,high: The crossbar is on top
+A3D4E5_2,c6,size,like:c1,"medium: The c6 rectangles are clearly smaller than c2's (about 30px wide vs 42px), one size step down, matching the width of the c1 objects"
+A3D4E5_4,c1,shape,tee,"medium: Square-cornered crossbar on top of a narrower stem, like the tees in o5 but smaller; the sides don't slant like a trapezoid's."
+A3D4E5_4,c1,orientation,0,"medium: The crossbar is on top, so the tee is upright."
+A3D4E5_4,c3,shape,tee,medium: A crossbar on a stem with right-angle corners; it matches the tee outline in o5 at a smaller scale.
+A3D4E5_4,c3,orientation,0,"medium: The crossbar is on top, so the tee is upright."
+A3D4E5_4,o2,shape,tee,medium: Looks the same as c3: a crossbar on a stem.
+A3D4E5_4,o2,orientation,0,"medium: The crossbar is on top, so the tee is upright."
+A3D4E5_4,o7,shape,tee,medium: Small T shapes like c1: a crossbar on a stem.
+A3D4E5_4,o7,orientation,0,"medium: The crossbar is on top, so the tee is upright."
+A3D4E5_4,o8,shape,tee,medium: Small T shapes like c1: a crossbar on a stem.
+A3D4E5_4,o8,orientation,0,"medium: The crossbar is on top, so the tee is upright."
+A3D4E5_3,c2,shape,tee,"medium: Each object is a wider block on top of a narrower straight stem, with one sharp step between them. That is a T shape, not a tapering trapezoid."
+A3D4E5_3,c2,orientation,0,"medium: The crossbar is on top, so the tee is upright."
+A3D4E5_3,c4,shape,tee,medium: This is the clearest example: a cap clearly wider than the straight stem below it. A trapezoid would taper gradually instead.
+A3D4E5_3,c4,orientation,0,medium: The crossbar is on top.
+A3D4E5_3,c6,shape,like:c4,"medium: Same T shape (cap on a stem) as c4, only smaller."
+A3D4E5_3,c6,orientation,0,medium: The crossbar is on top.
+A3D4E5_3,o3,shape,like:c4,medium: Same T shape (cap on a stem) as c4.
+A3D4E5_3,o3,orientation,0,medium: The crossbar is on top.
+A3D4E5_3,o5,shape,like:c4,medium: Same T shape (cap on a stem) as c4.
+A3D4E5_3,o5,orientation,0,medium: The crossbar is on top.
+A3D4E5_3,o7,shape,like:c4,medium: Same T shape (cap on a stem) as c4.
+A3D4E5_3,o7,orientation,0,medium: The crossbar is on top.
+A3D4E5_5,c2,shape,tee,"medium: Wide block on top with a clear step down to a narrow stem, not sloped sides"
+A3D4E5_5,c2,orientation,0,"medium: Crossbar is on top, so the tee is upright"
+A3D4E5_5,c4,shape,tee,"medium: Crossbar on top with a stepped, narrow long stem"
+A3D4E5_5,c4,orientation,0,medium: Crossbar is on top
+A3D4E5_5,c6,shape,tee,medium: Same stepped T shape as c2
+A3D4E5_5,c6,orientation,0,medium: Crossbar is on top
+A3D4E5_5,o4,shape,tee,medium: Same stepped T shape as c2
+A3D4E5_5,o4,orientation,0,medium: Crossbar is on top
+A3D4E5_5,o5,shape,tee,medium: Same stepped T shape as c2
+A3D4E5_5,o5,orientation,0,medium: Crossbar is on top
+A3D4E5_5,o7,shape,tee,medium: Same stepped T shape as c2
+A3D4E5_5,o7,orientation,0,medium: Crossbar is on top
+A3D4E5_5,c6,size,like:c5,"medium: The tees are clearly smaller than in c2 (height about 30px vs 42px), one scale step down, matching the c5 scale"
+A3D4E5_5,o5,size,like:c5,"medium: Same size as the c6 tees, one step smaller than c2 and o4"
+A3D4E5_5,c1,size,like:c5,"medium: The rectangles are clearly smaller than in c3 (about 30px vs 42px tall), one step down"
+A3D4E5_5,o1,size,like:c5,"medium: Same size as c1, one step smaller than c3"
+A3D5E4_4,c5,shape,tee,"medium: Small objects show a wide top bar over a narrower stem with straight vertical sides, like a scaled-down version of the c0 tee, not a slanted inverted trapezoid."
+A3D5E4_4,c5,orientation,0,"medium: The tee's crossbar is on top, so it is upright."
+A3D5E4_4,c7,shape,tee,medium: Same small T-shaped object as c5: a crossbar on top of a stem.
+A3D5E4_4,c7,orientation,0,"medium: The crossbar is on top, so it is upright."
+A3D5E4_4,o2,shape,tee,medium: Same small T-shaped object as c5 and c7.
+A3D5E4_4,o2,orientation,0,"medium: The crossbar is on top, so it is upright."
+A3D5E4_4,o1,shape,tee,"medium: A single object that matches the T shapes in o2: a crossbar on a stem, not a triangle."
+A3D5E4_4,o1,orientation,0,"medium: The crossbar is on top, so it is upright."
+A3D5E4_4,o1,size,like:o2,medium: It is the same size as the objects in o2.
+A3D5E4_5,c5,shape,tee,"medium: Wide top bar with a narrower stem below and vertical (stepped, not slanted) sides; it looks like a scaled-down version of the c0 tee"
+A3D5E4_5,c5,orientation,0,"medium: Crossbar is on top, so the tee is upright"
+A3D5E4_5,c7,shape,tee,medium: Same small stepped shape as c5: a crossbar on top of a narrower stem
+A3D5E4_5,c7,orientation,0,"medium: Crossbar is on top, so the tee is upright"
+A3D5E4_5,o2,shape,tee,"medium: Crossbar on top of a narrower vertical stem, the same object as in c5 and c7"
+A3D5E4_5,o2,orientation,0,"medium: Crossbar is on top, so the tee is upright"
+A3D5E4_5,o1,shape,tee,"medium: The single object is the same small tee as in o2 (crossbar over a stem), not a triangle"
+A3D5E4_5,o1,orientation,0,"medium: Crossbar is on top, so the tee is upright"
+A3D5E4_5,o1,size,like:o2,medium: It is the same pixel size as the o2 tees
+A3E1,c2,shape,tee,"medium: Objects have a wide crossbar on top and a narrower stem below with square steps, no slanted sides; they look identical to the tees in c4/c6."
+A3E1,o3,shape,tee,"medium: Same stepped crossbar-on-stem outline as c2 and the tees in o2/o8, not a slanted-sided trapezoid."
+A3E2,c5,number,4,"high: Two columns of two stacked triangles each; the stacked pairs touch but are separate copies, so there are 4."
+A3E2,c5,size,like:c0,high: Each single triangle is about the same height as the triangles in c0. The 0.75 reading treated each touching pair as one tall object.
+A3E2,o1,number,4,"high: Two columns of two stacked triangles each, so there are 4 separate copies."
+A3E2,o1,size,like:c0,high: Each single triangle is the same size as the triangles in c0.
+A3E2,o4,number,2,"high: Two triangles stacked one on top of the other and touching, which counts as 2 copies."
+A3E2,o4,size,like:c0,high: Each single triangle is the same size as the triangles in c0.
+A4B3C5_1,c7,number,1,high: Only one triangle is visible in the crop.
+A4B3C5_1,c7,shading,255,high: The triangle's inside is white.
+A4B3C5_1,c7,size,like:c3,"high: It is one large triangle whose sides are about as long as the triangle in c3, not a tiny one."
+A4B3C5_1,c7,orientation,135,"medium: The two equal sides meet at the bottom-right corner, so the apex points down and to the right."
+A4B3C5_5,c7,number,1,"high: Only one large triangle is visible in the crop, not four."
+A4B3C5_5,c7,shading,255,"high: The inside of the triangle is white, not black."
+A4B3C5_5,c7,size,like:c3,"medium: The triangle is large and runs past the crop edges, like the one in c3. It is not tiny."
+A4B3C5_5,c7,orientation,135,"medium: The two equal long sides meet at the lower-right corner, so the apex points down-right (135), not up-right (45)."
+A4C1E3,c4,size,like:c0,"high: The tilted rectangle measures about 59x32 px at 3x, the same as c0's rectangles (about 58x35). It is not the much smaller 0.6x step."
+A4C1E3,o3,size,like:c0,"high: The tilted rectangle measures about 58x32 px at 3x, the same as c0's rectangles. It is clearly not one size step smaller."
+A4C2E1,c2,size,like:c3,"medium: The c2 trapezoid's long side is about 60 px and its short dimension about 34 px. That matches the c3 trapezoids (about 58 x 33), so it is not one size step smaller."
+A4C3D5_4,o3,size,like:c1,"medium: The o3 triangle is about 143 px wide at 3x, about the same as c1's triangle (about 150 px). At size 1.02 it would be about 225 px wide, like the c0 and o2 ellipses."
+A4C3E5_4,c3,shape,ellipse,"medium: The slanted objects have rounded ends like the ellipses in c2 and c7, not square corners."
+A4C3E5_4,o5,shape,ellipse,"medium: These match c3: slanted objects with rounded ends, so they are ellipses, not rectangles."
+A4C5E3_2,c2,shape,triangle,"high: Objects are slender triangles pointing right (flat base on the left), not tees; no crossbar or stem visible."
+A4C5E3_2,c2,number,2,high: There are two separate triangles side by side.
+A4C5E3_2,c2,size,like:c3,"medium: The triangles are about as long as the triangles in c3, far smaller than the 0.64 reading suggests."
+A4D1E2_2,o2,shape,tee,"high: Four upright T shapes (crossbar on a stem), not trapezoids."
+A4D1E2_2,o2,orientation,0,"high: The T crossbars are on top, so the tees are upright."
+A4D1E2_2,o3,size,like:o2,"medium: The single tee is the same height and width as each tee in o2, and about the size of the c7 triangles (0.19). It is not a step smaller."
+A4D1E3,c7,shape,tee,"high: Small T shapes with crossbar on top and narrow stem, not trapezoids"
+A4D1E3,c7,orientation,0,"high: Crossbar is at the top, upright tee"
+A4D1E3,o4,shape,tee,"high: Same small T shapes as c7, crossbar on top"
+A4D1E3,o4,orientation,0,"high: Crossbar on top, upright"
+A4D1E3,o2,shape,trapezoid,"high: Three large dark trapezoids with the long side at the bottom, not ellipses"
+A4D1E3,o2,orientation,0,high: Long parallel side is at the bottom
+A4D1E3,o6,shape,trapezoid,"high: Large dark trapezoids, same as o2, not rectangles"
+A4D1E3,o6,orientation,0,high: Long parallel side is at the bottom
+A4D1E3,o6,number,4,high: Four trapezoids are visible in two touching pairs
+A4D1E3,o6,size,like:o2,medium: The trapezoids are the same scale as in o2
+A4D1E5,o2,shape,triangle,"medium: Objects have a pointed apex like small triangles, not the flat top of a trapezoid (compare c6)."
+A4D1E5,o4,shape,triangle,"medium: Objects have a pointed apex like small triangles, not the flat top of a trapezoid (compare c6)."
+A4D2E3,o7,number,2,"high: Two upright rectangles sitting side by side and sharing an edge (there is a vertical line down the middle), not one wide rectangle."
+A4D2E3,o7,orientation,0,"high: Each copy is a tall upright rectangle, like o8."
+A4D2E3,o7,size,like:o8,medium: Each half is about the same size as the single rectangle in o8.
+A4D3E1,c3,shape,diamond,high: Both copies have the same kite outline as c2: a short peaked top and a long point at the bottom. They are not triangles.
+A4D3E1,c3,orientation,0,"high: The kite is upright, with its long half pointing down like c2."
+A4D3E1,c7,shape,diamond,"high: All three copies are small kites with a peaked top, the same shape as c2."
+A4D3E1,c7,orientation,0,"high: The kite is upright, with its long half pointing down."
+A4D3E1,o2,shape,diamond,high: This crop matches c3: kites with a peaked top and a long bottom point.
+A4D3E1,o2,orientation,0,"high: The kite is upright, with its long half pointing down."
+A4D3E1,o4,shape,diamond,high: This crop matches c7: small kites with a peaked top.
+A4D3E1,o4,orientation,0,"high: The kite is upright, with its long half pointing down."
+A4D2E5,c2,shape,tee,"medium: Small copies show a crossbar on a narrower stem, the same as the tees in c3 and c7, not an inverted trapezoid"
+A4D2E5,c2,orientation,0,medium: Crossbar is on top
+A4D2E5,c7,shape,tee,"high: Each copy is clearly a crossbar on a stem, a scaled-down copy of c3's tee"
+A4D2E5,c7,orientation,0,high: Crossbar is on top
+A4D2E5,o2,shape,tee,high: Same as c7: crossbar on a stem
+A4D2E5,o2,orientation,0,high: Crossbar is on top
+A4D2E5,o4,shape,tee,medium: Same outline as c2: a small crossbar on a stem
+A4D2E5,o4,orientation,0,medium: Crossbar is on top
+A4D2E5,c4,shape,diamond,"high: Same kite outline as c0 (short peaked top, long V below), only smaller"
+A4D2E5,c4,orientation,0,"high: Long half points down, the same orientation as c0"
+A4D2E5,o3,shape,diamond,high: Same as c4: an upright kite
+A4D2E5,o3,orientation,0,high: Long half points down
+A4D2E5,o1,shape,diamond,"medium: Small kites with a slight peak on top, a smaller version of c4's shape"
+A4D2E5,o1,orientation,0,medium: Same orientation as c0/c4 kites
+A4D2E5,o8,shape,diamond,medium: Same small kite as o1
+A4D2E5,o8,orientation,0,medium: Same orientation as c0/c4 kites
+A4D3E2,c5,shape,diamond,"high: The three objects are small kites with a flat-ish top and a long point downward, the same as the shapes in c1 and c6. They are not ellipses."
+A4D3E2,o7,shape,diamond,"high: The three objects are small kites pointing down, the same as c5. They are not ellipses."
+A4D3E5_1,c0,shape,tee,"high: Object is clearly a T shape (crossbar on stem), not a triangle."
+A4D3E5_1,c0,orientation,0,"high: Tee crossbar is on top, upright."
+A4D3E5_1,o7,shape,tee,"high: All six copies are small T shapes with crossbar on top, not triangles."
+A4D3E5_1,o7,orientation,0,high: Tees are upright with crossbar on top.
+A4D3E5_2,c7,shape,tee,"medium: Each copy has a wide crossbar on top of a narrower stem with stepped (not slanted) sides. It looks like a smaller version of the c3 tees, not an inverted trapezoid."
+A4D3E5_2,c7,orientation,0,"medium: The tee's crossbar is on top, so it is upright."
+A4D3E5_2,o3,shape,tee,"medium: Same small T outline as c7: a crossbar on a narrow stem with stepped sides, not the slanted sides of a trapezoid."
+A4D3E5_2,o3,orientation,0,"medium: The crossbar is on top, so the tee is upright."
+A4D3E5_4,c1,shape,tee,"medium: Rectangular crossbar on top of a narrower rectangular stem, with no sloped sides. It looks like a smaller version of the tee in c6."
+A4D3E5_4,c1,orientation,0,"medium: As a tee, the crossbar is on top, so it is upright."
+A4D3E5_4,c5,shape,tee,medium: Same crossbar-and-stem outline as c1 and c6.
+A4D3E5_4,c5,orientation,0,"medium: Crossbar on top, so the tee is upright."
+A4D3E5_4,o2,shape,tee,medium: Looks identical to c1: a crossbar on top of a stem.
+A4D3E5_4,o2,orientation,0,"medium: Crossbar on top, so the tee is upright."
+A4D3E5_4,o4,shape,tee,"medium: Crossbar on top of a narrower stem, the same as c5."
+A4D3E5_4,o4,orientation,0,"medium: Crossbar on top, so the tee is upright."
+A4D3E5_4,o6,shape,tee,"medium: Crossbar on top of a narrower stem, the same as c5."
+A4D3E5_4,o6,orientation,0,"medium: Crossbar on top, so the tee is upright."
+A4D3E5_5,c7,shape,tee,"medium: Small objects show a crossbar on top of a narrower stem (stepped outline), the same as the tees in c3, not a trapezoid with slanted sides."
+A4D3E5_5,c7,orientation,0,"medium: The tee is upright, with the crossbar on top."
+A4D3E5_5,o3,shape,tee,medium: Same small T-shaped object as c7: a crossbar on top of a narrower stem.
+A4D3E5_5,o3,orientation,0,"medium: The tee is upright, with the crossbar on top."
+A4D5E3_1,o1,orientation,90,"medium: Both small ellipses are wider than they are tall, so the long axis is horizontal, the same as the other ellipses read as 90."
+A4D5E1,c4,shape,tee,"high: Stepped outline: wide crossbar on top of a narrower stem, not a sloped trapezoid"
+A4D5E1,c4,orientation,0,"high: Crossbar is on top, so the tee is upright"
+A4D5E1,c7,shape,diamond,"high: Small kites with a flat wide top and a point at the bottom, the same form as c2 and c3"
+A4D5E1,c7,orientation,0,"high: Long half points down, so the kite is upright"
+A4D5E1,o3,shape,tee,"high: Crossbar on a stem, the same object as c4"
+A4D5E1,o3,orientation,0,high: Crossbar is on top
+A4D5E1,o4,shape,tee,high: Small tees: a crossbar on a narrower stem
+A4D5E1,o4,orientation,0,high: Crossbar is on top
+A4D5E1,o5,shape,diamond,"high: Small kites, the same as c7"
+A4D5E1,o5,orientation,0,"high: Long half points down, so the kite is upright"
+A4D5E1,o7,shape,tee,"high: Crossbar on a stem, the same object as c4"
+A4D5E1,o7,orientation,0,high: Crossbar is on top
+A4D5E3_4,c1,shape,tee,"high: Stepped T shape: a wide crossbar on top of a narrower stem, not a sloped trapezoid"
+A4D5E3_4,c1,orientation,0,"high: The crossbar is on top, which is the upright tee"
+A4D5E3_4,c5,shape,tee,high: Stepped T shape: a wide crossbar on top of a narrower stem
+A4D5E3_4,c5,orientation,0,"high: The crossbar is on top, which is the upright tee"
+A4D5E3_4,c6,shape,tee,high: Stepped T shape: a wide crossbar on top of a narrower stem
+A4D5E3_4,c6,orientation,0,"high: The crossbar is on top, which is the upright tee"
+A4D5E3_4,o4,shape,tee,high: Stepped T shape: a wide crossbar on top of a narrower stem
+A4D5E3_4,o4,orientation,0,"high: The crossbar is on top, which is the upright tee"
+A4D5E3_4,o7,shape,tee,high: Stepped T shape: a wide crossbar on top of a narrower stem
+A4D5E3_4,o7,orientation,0,"high: The crossbar is on top, which is the upright tee"
+B1C5E3,c1,shape,tee,"medium: Long thin stem with a wider stepped crossbar head at one end, same form as the tees in c0, not a trapezoid"
+B1C5E3,c1,orientation,45,medium: Crossbar head points to the upper right
+B1C5E3,c3,shape,tee,"medium: Stem with a crossbar head, same as c1"
+B1C5E3,c3,orientation,45,medium: Crossbar head points to the upper right
+B1C5E3,c5,shape,tee,medium: Stem with a crossbar head
+B1C5E3,c5,orientation,135,medium: Crossbar head points to the lower right
+B1C5E3,c7,shape,tee,medium: Stem with a crossbar head
+B1C5E3,c7,orientation,135,medium: Crossbar head points to the lower right
+B1C5E3,o1,shape,tee,medium: Stem with a crossbar head
+B1C5E3,o1,orientation,45,medium: Crossbar head points to the upper right
+B1C5E3,o4,shape,tee,medium: Stem with a crossbar head
+B1C5E3,o4,orientation,135,medium: Crossbar head points to the lower right
+B1C5E3,o6,shape,tee,medium: Stem with a crossbar head
+B1C5E3,o6,orientation,45,medium: Crossbar head points to the upper right
+B1D2E4,o6,number,2,"high: Two large light-gray trapezoids are clearly visible side by side, touching at their bottom corners; the reading merged them into one."
+B2C5E1,c2,shape,tee,"high: Clear T shape: a vertical crossbar on the right with a stem extending left, the same as c4 and c6."
+B2C5E1,c2,orientation,90,"high: Crossbar on the right side, like c4 and c6, so 90 degrees clockwise."
+B2C5E1,o2,shape,tee,high: Clear T shape: a crossbar on the right with a stem extending left.
+B2C5E1,o2,orientation,90,"high: Crossbar on the right side, the same orientation as o1, so 90 degrees."
+B3C4D5_3,o4,shape,tee,"medium: Small object shows a crossbar on top of a narrower stem (T outline), not a trapezoid."
+B3C4D5_3,o4,orientation,0,"medium: Crossbar is on top, so the tee is upright."
+B3C4D5_3,o8,shape,tee,"medium: Small dark object shows a crossbar on top of a narrower stem (T outline), not a trapezoid."
+B3C4D5_3,o8,orientation,0,"medium: Crossbar is on top, so the tee is upright."
+B3C5E4_1,c2,shape,tee,"high: Clearly a T shape (stem plus crossbar), same as c6."
+B3C5E4_1,c2,orientation,90,"high: Crossbar on the right, stem pointing left, same as c6."
+B3C5E4_1,c4,shape,tee,"high: Clearly a T shape (stem plus crossbar), same as c6."
+B3C5E4_1,c4,orientation,90,"high: Crossbar on the right, stem pointing left."
+B3C5E4_1,o1,shape,tee,high: Clearly a T shape with the crossbar on the right.
+B3C5E4_1,o1,orientation,90,"high: Crossbar on the right, stem pointing left."
+B3C5E4_1,o7,shape,tee,high: A T shape upside down: the crossbar is at the bottom and the stem points up.
+B3C5E4_1,o7,orientation,180,"high: Crossbar at the bottom, so the tee is upside down."
+B3D5,o7,shape,tee,"high: Small object clearly shows a crossbar on top of a stem, a T shape, the same as the other crops."
+B3D5,o7,orientation,0,"high: The crossbar is on top, so the tee is upright."
+B4C5E3_1,o4,shape,triangle,"high: Two plain triangles pointing down, not a tee."
+B4C5E3_1,o4,orientation,180,"high: The apex points straight down, so the triangle is upside down."
+B4C5E3_1,o4,number,2,"high: Two separate triangles sit side by side, touching."
+B4C5E3_1,o4,size,like:o8,high: The triangles are the same size as the ones in o8.
+B4D5E1,o6,shape,rectangle,"medium: The three small objects have straight, parallel sides at right angles. They are wide rectangles like the others, not trapezoids."
+B5C4E3_1,c1,shape,triangle,"high: Each object is a thin isosceles triangle with its tip pointing right, the same shape as in c5 and c6. There is no crossbar or stem, so it is not a tee."
+B5C4E3_1,c1,number,2,"high: Two separate triangles sit side by side, touching tip to base."
+B5C4E3_1,c1,size,like:c5,"medium: Each triangle is about the same length as the triangles in c5 and c6, not a larger scale."
+B5C4E3_3,c1,shape,triangle,"high: Two separate narrow triangles pointing right, touching tip to base; not a tee."
+B5C4E3_3,c1,number,2,high: Two triangle copies side by side.
+B5C4E3_3,c1,size,like:c6,high: Each triangle is the same length as the single triangle in c6; the 0.64 reading came from merging the two touching copies.
+B5D3E4_3,c5,shape,tee,"high: All three copies are clearly T shapes (crossbar on a stem), identical in form to the tees in c7, not trapezoids."
+B5D3E4_3,c5,orientation,0,high: The tees are upright with the crossbar on top.
+B5D3E4_3,o5,shape,tee,"high: All three copies are clearly upright T shapes, not trapezoids."
+B5D3E4_3,o5,orientation,0,"high: The crossbar is on top, so the tees are upright."
+C1D5E2,o8,shape,rectangle,"medium: The three small objects are upright rectangles with straight parallel sides, the same as the tiny rectangles in o3. None of them has a trapezoid's slanted sides."
+C1D3E4,c0,shape,tee,"medium: Small, but it has the same stepped T outline as c1: a thin crossbar with a narrower stem below, not slanted sides."
+C1D3E4,c0,orientation,0,"medium: The crossbar is on top, so the tee is upright."
+C1D3E4,c1,shape,tee,"high: A thin crossbar on top and a narrower stem with straight vertical sides. This is a T, not a trapezoid."
+C1D3E4,c1,orientation,0,"high: The crossbar is on top, so the tee is upright."
+C1D3E4,c5,shape,tee,medium: Small tilted T outlines with the same look as c3.
+C1D3E4,c5,orientation,45,"medium: The crossbar is at the upper right, the same orientation as c3."
+C1D3E4,c7,shape,tee,"high: A vertical crossbar on the right with a narrower stem pointing left, the same shape as c6."
+C1D3E4,c7,orientation,90,"high: The crossbar is on the right, the same orientation as c6."
+C1D3E4,o1,shape,tee,medium: Same small T as c0.
+C1D3E4,o1,orientation,0,medium: The crossbar is on top.
+C1D3E4,o3,shape,tee,"high: A T with a vertical crossbar on the right, the same as c7."
+C1D3E4,o3,orientation,90,high: The crossbar is on the right.
+C1D3E4,o4,shape,tee,high: Same T outline as c1.
+C1D3E4,o4,orientation,0,high: The crossbar is on top.
+C1D3E4,o5,shape,tee,high: Same T as c7.
+C1D3E4,o5,orientation,90,high: The crossbar is on the right.
+C1D3E4,o6,shape,tee,"high: A vertical crossbar on the right with a stem pointing left, which is a T."
+C1D3E4,o6,orientation,90,high: The crossbar is on the right.
+C1D3E4,o7,shape,tee,medium: Same small T as c0.
+C1D3E4,o7,orientation,0,medium: The crossbar is on top.
+C1D5E3,o1,shape,trapezoid,"medium: The tiny outlines have the same tapered, flag-like profile as the 90°-rotated trapezoids in c7 and o6. They are not plain rectangles."
+C2E3,c2,shape,tee,"high: Clearly a T shape (crossbar plus stem), identical to the tees in c5."
+C2E3,c2,orientation,90,"high: Crossbar is on the right with the stem pointing left, which is 90° clockwise, the same as c5."
+C2E3,o1,shape,tee,"high: Clearly a T shape, identical to the tees in c5."
+C2E3,o1,orientation,90,"high: Crossbar is on the right with the stem pointing left, the same as c5."
+C2E3,o3,shape,tee,"high: Clearly a T shape, identical to the tees in c5."
+C2E3,o3,orientation,90,"high: Crossbar is on the right with the stem pointing left, the same as c5."
+C2D4E1,c1,shape,tee,"medium: Small T outline (crossbar plus stem with notched steps), same form as c7 only smaller; not a 4-sided trapezoid"
+C2D4E1,c1,orientation,45,"medium: Crossbar lies on the upper-right diagonal with the stem pointing lower-left, same orientation as c7 (tee at 45)"
+C2D4E1,c2,shape,tee,"high: Vertical crossbar on the right extends past a box-like stem on the left; stepped T outline, not a trapezoid"
+C2D4E1,c2,orientation,90,"high: Crossbar on the right, stem pointing left = tee rotated 90 clockwise (same as o1)"
+C2D4E1,c3,shape,tee,"high: Wide crossbar on top over a narrower stem with notched corners; same form as c0, smaller"
+C2D4E1,c3,orientation,0,"high: Crossbar on top, stem down = upright tee"
+C2D4E1,c5,shape,tee,"high: Small T shape with crossbar on the right, same form as c2"
+C2D4E1,c5,orientation,90,"high: Crossbar on the right, stem pointing left"
+C2D4E1,c6,shape,tee,high: Small upright T shapes: crossbar on top over a narrower stem
+C2D4E1,c6,orientation,0,high: Crossbar on top
+C2D4E1,o3,shape,tee,medium: Same small diagonal T as c1
+C2D4E1,o3,orientation,45,"medium: Crossbar at upper right, stem toward lower left, like c1/c7"
+C2D4E1,o4,shape,tee,"high: Small T with crossbar on the right, same as c5"
+C2D4E1,o4,orientation,90,"high: Crossbar on the right, stem pointing left"
+C2D4E1,o7,shape,tee,high: Upright T shapes identical to c3
+C2D4E1,o7,orientation,0,high: Crossbar on top
+C2D4E1,o8,shape,tee,high: Small upright T shapes identical to c6
+C2D4E1,o8,orientation,0,high: Crossbar on top
+C3D1E4,c4,shape,tee,"high: Stepped T outline (crossbar on stem), no slanted sides"
+C3D1E4,c4,orientation,0,high: Crossbar on top
+C3D1E4,c5,shape,tee,"high: Same T shape as c0, crossbar plus stem"
+C3D1E4,c5,orientation,90,"high: Crossbar on right, stem pointing left"
+C3D1E4,c6,shape,tee,"high: T outline, crossbar on stem"
+C3D1E4,c6,orientation,0,high: Crossbar on top
+C3D1E4,c7,shape,tee,high: T outline
+C3D1E4,c7,orientation,90,"high: Crossbar on right, stem pointing left"
+C3D1E4,o1,shape,tee,high: T outline
+C3D1E4,o1,orientation,90,"high: Crossbar on right, stem pointing left"
+C3D1E4,o2,shape,tee,medium: Small T outline like o4
+C3D1E4,o2,orientation,45,"medium: Crossbar along NW-SE on upper right, stem pointing down-left, same as o4"
+C3D1E4,o3,shape,tee,high: T outline
+C3D1E4,o3,orientation,0,high: Crossbar on top
+C3D1E4,o5,shape,tee,high: T outline same as c5
+C3D1E4,o5,orientation,90,high: Crossbar on right
+C3D1E4,o8,shape,tee,high: T outline same as c4
+C3D1E4,o8,orientation,0,high: Crossbar on top
+C3D4E5_3,c1,size,like:c6,medium: c1 kites are clearly smaller than c3's (same rotation) and match the small size of c5/c6; 0.15 is not a separate size step.
+C3D5,o8,shape,tee,"medium: Small object shows a narrow stem with a wider crossbar block at its upper-right end, the same tee outline as c1/c3/o4 but smaller; no trapezoid outline visible."
+C3D5,o8,orientation,45,"medium: Crossbar is at the upper-right end and the stem runs down-left, which matches the 45° tees in c1/c3/o4."
+C4D3E5_3,c3,size,like:c1,"medium: The tilted rectangles in c3 take up about the same space as the upright ones in c1 (about 39 px wide at 45° vs 40x16 px), so they look one step smaller than c4/c6, not in between."
+C4D3E5_2,c2,shape,trapezoid,"medium: The objects visibly taper: one end is narrower than the other, unlike the uniform-width rotated rectangles in c3/c7."
+C4D5E3_1,c5,shape,tee,"medium: Each copy is a stem with a wider crossbar block at one end, i.e. a small tee rather than a trapezoid."
+C4D5E3_1,c5,orientation,90,"medium: The crossbar is on the right and the stem points left, the same orientation as c6 (tee at 90)."
+C4D5E3_1,c7,shape,tee,medium: The copies look like smaller versions of the diagonal tees in c2: a crossbar head with a stem.
+C4D5E3_1,c7,orientation,45,"medium: The crossbar head points to the upper right and the stem to the lower left, matching c2 (tee at 45)."
+C4D5E3_1,o6,shape,tee,medium: Each copy is a tiny T: a wide top block on a narrower stem.
+C4D5E3_1,o6,orientation,0,"medium: The crossbar is on top and the stem points down, so the tee is upright."
+C4D5E3_4,o2,orientation,90,"high: Both rectangles are wider than tall (long axis horizontal), like c4/o6 which read 90."
+C4D5E3_4,o5,orientation,90,"high: All four rectangles are wider than tall (long axis horizontal), so rotation is 90, not 0."
+C4D5E3_3,o3,orientation,90,"high: Both rectangles are clearly wider than tall (long axis horizontal), so rotation is 90, not 0."
+C4D5E3_3,o5,orientation,90,"high: All four rectangles are clearly wider than tall (long axis horizontal), so rotation is 90, not 0."
+C4E5,c2,size,like:c0,medium: Tilted rectangles' bounding box (~44x42 px) matches an upright 24x42 rectangle rotated 45° (~47 px); a 0.66x smaller one would be ~31 px
+C4E5,c3,size,like:c0,"medium: Same tilted rectangle extent as c2, comparable to the upright rectangles"
+C4E5,c7,size,like:c0,"medium: Same tilted rectangle extent as c2, comparable to the upright rectangles"
+C4E5,o1,size,like:c0,"medium: Same tilted rectangle extent as c2, comparable to the upright rectangles"
+C4E5,o2,size,like:c0,"medium: Same tilted rectangle extent as c2, comparable to the upright rectangles"
+C4E5,o4,size,like:c0,"medium: Same tilted rectangle extent as c2, comparable to the upright rectangles"
+C4E5,o5,size,like:c0,"medium: Same tilted rectangle extent as c2, comparable to the upright rectangles"
+C5D2E4,c2,shape,tee,high: Small T shapes: vertical crossbar on the right with a stem pointing left; not a trapezoid.
+C5D2E4,c2,orientation,90,"high: Crossbar on the right and stem pointing left, the same as c6 (tee at 90)."
+C5D2E4,c4,shape,tee,"high: Same T shape as c6, just smaller: a vertical crossbar on the right with a stem going left."
+C5D2E4,c4,orientation,90,"high: Crossbar on the right and stem pointing left, matching c6."
+C5D2E4,o2,shape,tee,high: Identical to c4: a tee with its crossbar on the right.
+C5D2E4,o2,orientation,90,high: Crossbar on the right and stem pointing left.
+C5D1E3,c5,size,like:c3,"medium: c5 tees span about the same diagonal extent (~55px) as c3's, clearly smaller than row-1 tees"
+C5D1E3,o5,size,like:c3,"medium: o5 tees are the same extent as c5/c3, not near row-1 size"
+C5D1E3,o7,size,like:c3,medium: o7 tees match c3 tees in extent
+C5D1E3,c6,size,like:o4,"medium: c6 tees (~41px long) are visibly a step smaller than c4 (~57px), not the same size"
+C5D1E3,c7,size,like:o4,"medium: c7 tees are the same small size as o4, a step smaller than c3/c5"
+C5D3E4_4,c5,shape,tee,"medium: Small diagonal objects show the stepped notch of a tee (stem with a wider crossbar end), matching the tee sequence in the row."
+C5D3E4_4,c5,orientation,135,"medium: Crossbar end sits at the lower right with the stem toward the upper left, which is a tee rotated 135 clockwise."
+C5D3E4_4,c7,shape,tee,"medium: Looks the same as c5: a notched stem-and-crossbar shape, not a plain rectangle."
+C5D3E4_4,c7,orientation,135,"medium: Crossbar end at the lower right, the same as c5."
+C5D3E4_4,c7,size,like:c5,medium: The objects are clearly smaller than the c1 tees (0.17) and look the same size as c5.
+C5D3E4_4,o7,shape,tee,medium: Looks the same as c5: small notched tee shapes.
+C5D3E4_4,o7,orientation,135,medium: Crossbar end at the lower right.
+C5D3E4_4,o4,shape,tee,medium: Looks the same as c7 and o7: small notched tee shapes.
+C5D3E4_4,o4,orientation,135,medium: Crossbar end at the lower right.
+C5D3E4_4,o4,size,like:o7,"medium: The objects look the same size as o7 and c5, not larger."
+C5D4E3_2,c1,shape,tee,"medium: Small T shapes with crossbar at upper right, same form as c3"
+C5D4E3_2,c1,orientation,45,"medium: Crossbar points to upper right, stem lower left"
+C5D4E3_2,c4,shape,tee,"high: Clear T shape: crossbar on right, stem extending left"
+C5D4E3_2,c4,orientation,90,high: Crossbar on right side
+C5D4E3_2,c5,shape,tee,"medium: Small T shapes with crossbar at lower right, like c7"
+C5D4E3_2,c5,orientation,135,medium: Crossbar points to lower right
+C5D4E3_2,c6,shape,tee,"high: Small T with crossbar on right, like c2"
+C5D4E3_2,c6,orientation,90,high: Crossbar on right side
+C5D4E3_2,o2,shape,tee,"high: Small T with crossbar on right, identical to c6"
+C5D4E3_2,o2,orientation,90,high: Crossbar on right side
+C5D4E3_2,o3,shape,tee,high: T shape with crossbar at lower right
+C5D4E3_2,o3,orientation,135,"high: Crossbar points lower right, like c7"
+C5D4E3_2,o4,shape,tee,"medium: Small T shapes with crossbar at lower right, like c5"
+C5D4E3_2,o4,orientation,135,medium: Crossbar points lower right
+C5D4E3_2,o5,shape,tee,"high: Small inverted T: crossbar at bottom, stem up"
+C5D4E3_2,o5,orientation,180,"high: Crossbar at bottom, like o7"
+C5D4E1,c2,shape,tee,"high: Stepped outline: vertical crossbar on right with rectangular stem pointing left, same as c4 but smaller; no slanted sides."
+C5D4E1,c2,orientation,90,"high: Crossbar on the right, stem pointing left, same orientation as c4."
+C5D4E1,c6,shape,tee,"high: Same stepped T outline as c2/c4, crossbar on right, stem left."
+C5D4E1,c6,orientation,90,"high: Crossbar on the right, stem pointing left."
+C5D4E1,o4,shape,tee,high: Identical to c2: stepped T with crossbar on right.
+C5D4E1,o4,orientation,90,"high: Crossbar on the right, stem pointing left."
+C5D4E1,o8,shape,tee,high: Identical to c2: stepped T with crossbar on right.
+C5D4E1,o8,orientation,90,"high: Crossbar on the right, stem pointing left."
+C5D4E1,c1,shape,tee,"medium: Small tilted T: diagonal crossbar along upper-right with stem toward lower-left, like a shrunken c3."
+C5D4E1,c1,orientation,45,"medium: Crossbar on the upper-right side, matching c3 orientation."
+C5D4E1,o5,shape,tee,medium: Identical to c1: small tee tilted like c3.
+C5D4E1,o5,orientation,45,"medium: Crossbar on the upper-right side, matching c3 orientation."
+C5E1,c2,shape,tee,"high: Clearly a T shape: horizontal stem with crossbar on the right end, identical to the tees in c6."
+C5E1,c2,orientation,90,"high: Crossbar on the right means the tee is rotated 90 degrees clockwise, same as c6."
+C5E1,c4,shape,tee,"high: Both copies are T shapes with crossbar on the right, identical to c6."
+C5E1,c4,orientation,90,"high: Crossbar on the right means rotation 90, same as c6."
+C5E1,o3,shape,tee,"high: Both copies are T shapes with crossbar on the right, identical to o7 and c6."
+C5E1,o3,orientation,90,high: Crossbar on the right means rotation 90.
+D2E1,c3,size,like:c0,high: c3 tees are exactly the same size as c0/c6 tees (same height and crossbar width).
+D2E1,o3,size,like:c0,high: o3 tees match the large tees in c0/c6/o4 exactly.
+D2E1,c1,size,like:c4,medium: c1 tees are identical in size to the medium tees in c4/c7/o6/o8.
+D2E1,c5,size,like:c2,medium: c5 tees are identical in size to the small tees in c2.
+D2E1,o1,size,like:c2,medium: o1 tees are identical in size to the small tees in c2.
+D2E1,o5,size,like:c2,medium: o5 tees are identical in size to the small tees in c2.
+D2E5,c1,shape,tee,"high: Stepped crossbar on top of a narrow stem, same T outline as c0, just smaller"
+D2E5,c1,orientation,0,"high: Upright T, crossbar on top"
+D2E5,c4,shape,tee,high: Clear T shape like c1
+D2E5,c4,orientation,0,high: Crossbar on top
+D2E5,c7,shape,tee,high: Clear T shape like c1
+D2E5,c7,orientation,0,high: Crossbar on top
+D2E5,o4,shape,tee,high: Clear T shape like c1
+D2E5,o4,orientation,0,high: Crossbar on top
+D2E5,o6,shape,tee,high: Clear T shape like c1
+D2E5,o6,orientation,0,high: Crossbar on top
+D2E5,c2,shape,tee,"medium: Small, but the stepped shoulders of a T crossbar over a stem are visible, not slanted trapezoid sides"
+D2E5,c2,orientation,0,medium: Crossbar on top
+D2E5,c5,shape,tee,medium: Same small T as c2
+D2E5,c5,orientation,0,medium: Crossbar on top
+D2E5,o1,shape,tee,medium: Same small T as c2
+D2E5,o1,orientation,0,medium: Crossbar on top
+D2E5,o3,shape,tee,medium: Same small T as c2
+D2E5,o3,orientation,0,medium: Crossbar on top
+D2E5,o5,shape,tee,medium: Same small T as c2
+D2E5,o5,orientation,0,medium: Crossbar on top
+D2E5,o7,shape,tee,medium: Same small T as c2
+D2E5,o7,orientation,0,medium: Crossbar on top
+D5E2,o8,size,like:o7,medium: The black triangles in o8 are about the same height and width as the ones in o7 (about 27 px tall at 3x). They are clearly smaller than the 0.18-size triangles in o6 and c6.
+D3E4,c0,shape,tee,"high: Crossbar on top of a straight-sided stem, identical to the tees in c2; no slanted sides"
+D3E4,c0,orientation,0,"high: Crossbar is on top, so the tee is upright"
+D3E4,c1,shape,tee,high: Crossbar on top of a straight-sided stem; not a trapezoid
+D3E4,c1,orientation,0,"high: Crossbar is on top, so the tee is upright"
+D3E4,c3,shape,tee,high: Crossbar on top of a straight-sided stem; not a trapezoid
+D3E4,c3,orientation,0,"high: Crossbar is on top, so the tee is upright"
+D3E4,c5,shape,tee,high: Small tee with the crossbar on top
+D3E4,c5,orientation,0,"high: Crossbar is on top, so the tee is upright"
+D3E4,c7,shape,tee,high: Small tee with the crossbar on top
+D3E4,c7,orientation,0,"high: Crossbar is on top, so the tee is upright"
+D3E4,o1,shape,tee,high: Small tee with the crossbar on top
+D3E4,o1,orientation,0,"high: Crossbar is on top, so the tee is upright"
+D3E4,o3,shape,tee,high: Small tee with the crossbar on top
+D3E4,o3,orientation,0,"high: Crossbar is on top, so the tee is upright"
+D3E4,o5,shape,tee,"high: Medium tee with the crossbar on top, same as c1/c3"
+D3E4,o5,orientation,0,"high: Crossbar is on top, so the tee is upright"
+E5_2,o7,shape,triangle,"high: Copies are the same thin upright triangles seen in every other crop, not tees."
+E5_2,o7,size,like:c0,high: The triangles are the same size as the ones in c0.
+E5_2,o7,number,6,"high: Two rows of three triangles, so 6 copies."

@@ -1,0 +1,841 @@
+name,group,subtype,structure,correct_answer,human_accuracy,score_1,score_2,score_3,score_4,score_5,score_6,score_7,score_8,n_hypotheses,n_rules,unresolved,rep,rules
+A1_1,One Relation,Shape,A1,6,1.0,4.0,4.0,4.0,4.0,1.0,5.0,3.0,3.0,6,1,0,attributes,shape:rows;shading:constant;orientation:constant;size:constant;number:constant
+A1_2,One Relation,Shape,A1,3,0.75,3.0,4.0,5.0,3.0,3.0,4.0,4.0,4.0,6,1,0,attributes,shape:rows;shading:constant;orientation:constant;size:constant;number:constant
+A1_3,One Relation,Shape,A1,7,1.0,4.0,3.0,4.0,4.0,3.0,4.0,5.0,3.0,6,1,0,attributes,shape:rows;shading:constant;orientation:constant;size:constant;number:constant
+A1_4,One Relation,Shape,A1,1,1.0,5.0,3.0,4.0,4.0,3.0,4.0,3.0,4.0,6,1,0,attributes,shape:rows;shading:constant;orientation:constant;size:constant;number:constant
+A2_1,One Relation,Shape,A2,5,1.0,4.0,3.0,3.0,4.0,5.0,3.0,4.0,4.0,7,1,0,attributes,shape:columns;shading:constant;orientation:constant;size:constant;number:constant
+A2_2,One Relation,Shape,A2,4,1.0,4.0,3.0,4.0,5.0,3.0,4.0,4.0,4.0,7,1,0,attributes,shape:columns;shading:constant;orientation:constant;size:constant;number:constant
+A2_3,One Relation,Shape,A2,1,0.75,5.0,3.0,4.0,4.0,3.0,3.0,4.0,4.0,7,1,0,attributes,shape:columns;shading:constant;orientation:constant;size:constant;number:constant
+A2_4,One Relation,Shape,A2,4,1.0,3.0,4.0,4.0,5.0,3.0,3.0,4.0,4.0,7,1,0,attributes,shape:columns;shading:constant;orientation:constant;size:constant;number:constant
+A3_1,One Relation,Shape,A3,3,1.0,4.0,3.0,5.0,3.0,4.0,3.0,3.0,4.0,8,1,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:constant;number:constant
+A3_2,One Relation,Shape,A3,7,1.0,4.0,4.0,3.0,3.0,3.0,4.0,5.0,4.0,8,1,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:constant;number:constant
+A3_3,One Relation,Shape,A3,6,0.25,4.0,4.0,3.0,3.0,4.0,5.0,3.0,3.0,8,1,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:constant;number:constant
+A3_4,One Relation,Shape,A3,4,1.0,4.0,4.0,3.0,5.0,4.0,3.0,4.0,4.0,8,1,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:constant;number:constant
+A4_1,One Relation,Shape,A4,2,0.75,4.0,5.0,3.0,3.0,4.0,4.0,3.0,3.0,9,1,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:constant;number:constant
+A4_4,One Relation,Shape,A4,1,0.75,5.0,4.0,3.0,3.0,4.0,4.0,4.0,3.0,9,1,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:constant;number:constant
+A4_2,One Relation,Shape,A4,3,1.0,4.0,4.0,5.0,3.0,4.0,3.0,4.0,3.0,9,1,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:constant;number:constant
+A4_3,One Relation,Shape,A4,1,1.0,5.0,4.0,4.0,3.0,4.0,4.0,3.0,3.0,9,1,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:constant;number:constant
+B1_1,One Relation,Shading,B1,3,0.75,4.0,4.0,5.0,3.0,4.0,3.0,3.0,4.0,6,1,0,attributes,shape:constant;shading:rows;orientation:constant;size:constant;number:constant
+B1_2,One Relation,Shading,B1,2,1.0,3.0,5.0,4.0,4.0,3.0,4.0,4.0,3.0,6,1,0,attributes,shape:constant;shading:rows;orientation:constant;size:constant;number:constant
+B1_3,One Relation,Shading,B1,8,1.0,4.0,4.0,4.0,3.0,3.0,4.0,3.0,5.0,6,1,0,attributes,shape:constant;shading:rows;orientation:constant;size:constant;number:constant
+B1_4,One Relation,Shading,B1,6,1.0,4.0,4.0,4.0,3.0,3.0,5.0,2.0,2.0,6,1,0,attributes,shape:constant;shading:rows;orientation:constant;size:constant;number:constant
+B2_1,One Relation,Shading,B2,8,1.0,4.0,3.0,4.0,3.0,4.0,3.0,3.0,5.0,7,1,0,attributes,shape:constant;shading:columns;orientation:constant;size:constant;number:constant
+B2_2,One Relation,Shading,B2,3,1.0,3.0,3.0,5.0,4.0,4.0,4.0,4.0,2.0,7,1,0,attributes,shape:constant;shading:columns;orientation:constant;size:constant;number:constant
+B2_3,One Relation,Shading,B2,1,1.0,5.0,4.0,3.0,2.0,4.0,4.0,3.0,4.0,7,1,0,attributes,shape:constant;shading:columns;orientation:constant;size:constant;number:constant
+B2_4,One Relation,Shading,B2,2,1.0,2.0,5.0,4.0,4.0,4.0,3.0,4.0,3.0,7,1,0,attributes,shape:constant;shading:columns;orientation:constant;size:constant;number:constant
+B3_1,One Relation,Shading,B3,7,1.0,4.0,4.0,4.0,4.0,3.0,3.0,5.0,3.0,8,1,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:constant;number:constant
+B3_2,One Relation,Shading,B3,1,1.0,5.0,4.0,4.0,3.0,4.0,4.0,3.0,3.0,8,1,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:constant;number:constant
+B3_3,One Relation,Shading,B3,3,1.0,4.0,3.0,5.0,4.0,2.0,4.0,3.0,2.0,8,1,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:constant;number:constant
+B3_4,One Relation,Shading,B3,7,1.0,4.0,3.0,2.0,4.0,4.0,4.0,5.0,3.0,8,1,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:constant;number:constant
+B4_1,One Relation,Shading,B4,4,1.0,2.0,4.0,3.0,5.0,5.0,4.0,2.0,4.0,9,1,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:constant;number:constant
+B4_2,One Relation,Shading,B4,4,1.0,4.0,4.0,4.0,5.0,2.0,2.0,3.0,4.0,9,1,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:constant;number:constant
+B4_3,One Relation,Shading,B4,1,1.0,5.0,4.0,3.0,3.0,4.0,4.0,3.0,2.0,9,1,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:constant;number:constant
+B4_4,One Relation,Shading,B4,4,0.75,4.0,4.0,4.0,5.0,3.0,3.0,3.0,3.0,9,1,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:constant;number:constant
+B5_1,One Relation,Shading,B5,4,0.25,4.0,4.0,4.0,5.0,4.0,3.0,4.0,3.0,10,1,0,attributes,shape:constant;shading:outward;orientation:constant;size:constant;number:constant
+B5_2,One Relation,Shading,B5,7,0.5,4.0,4.0,3.0,4.0,3.0,4.0,5.0,4.0,10,1,0,attributes,shape:constant;shading:outward;orientation:constant;size:constant;number:constant
+B5_3,One Relation,Shading,B5,3,0.0,3.0,4.0,5.0,4.0,4.0,4.0,3.0,4.0,10,1,0,attributes,shape:constant;shading:outward;orientation:constant;size:constant;number:constant
+B5_4,One Relation,Shading,B5,6,0.75,4.0,4.0,4.0,3.0,3.0,5.0,3.0,4.0,10,1,0,attributes,shape:constant;shading:outward;orientation:constant;size:constant;number:constant
+C1_1,One Relation,Orientation,C1,5,1.0,3.0,4.0,4.0,4.0,5.0,4.0,3.0,4.0,6,1,0,attributes,shape:constant;shading:constant;orientation:rows;size:constant;number:constant
+C1_2,One Relation,Orientation,C1,4,1.0,4.0,4.0,3.0,5.0,4.0,3.0,3.0,3.0,6,1,0,attributes,shape:constant;shading:constant;orientation:rows;size:constant;number:constant
+C1_3,One Relation,Orientation,C1,1,0.75,5.0,4.0,4.0,4.0,3.0,4.0,3.0,3.0,6,1,0,attributes,shape:constant;shading:constant;orientation:rows;size:constant;number:constant
+C1_4,One Relation,Orientation,C1,4,1.0,4.0,3.0,4.0,5.0,3.0,3.0,4.0,3.0,6,1,0,attributes,shape:constant;shading:constant;orientation:rows;size:constant;number:constant
+C2_1,One Relation,Orientation,C2,5,1.0,3.0,3.0,4.0,4.0,5.0,3.0,4.0,4.0,7,1,0,attributes,shape:constant;shading:constant;orientation:columns;size:constant;number:constant
+C2_2,One Relation,Orientation,C2,3,1.0,4.0,4.0,5.0,3.0,3.0,3.0,4.0,3.0,7,1,0,attributes,shape:constant;shading:constant;orientation:columns;size:constant;number:constant
+C2_3,One Relation,Orientation,C2,2,0.75,3.0,5.0,4.0,4.0,4.0,4.0,3.0,3.0,7,1,0,attributes,shape:constant;shading:constant;orientation:columns;size:constant;number:constant
+C2_4,One Relation,Orientation,C2,8,1.0,4.0,4.0,3.0,3.0,4.0,3.0,4.0,5.0,7,1,0,attributes,shape:constant;shading:constant;orientation:columns;size:constant;number:constant
+C3_1,One Relation,Orientation,C3,7,0.5,3.0,4.0,3.0,4.0,4.0,3.0,5.0,3.0,8,1,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:constant;number:constant
+C3_2,One Relation,Orientation,C3,4,0.75,4.0,4.0,3.0,5.0,3.0,3.0,4.0,3.0,8,1,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:constant;number:constant
+C3_3,One Relation,Orientation,C3,7,0.75,4.0,4.0,3.0,3.0,4.0,3.0,5.0,3.0,8,1,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:constant;number:constant
+C3_4,One Relation,Orientation,C3,3,1.0,3.0,4.0,5.0,4.0,4.0,4.0,3.0,3.0,8,1,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:constant;number:constant
+C4_1,One Relation,Orientation,C4,8,0.75,4.0,4.0,3.0,3.0,4.0,4.0,4.0,5.0,9,1,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:constant;number:constant
+C4_2,One Relation,Orientation,C4,3,1.0,4.0,3.0,5.0,4.0,4.0,3.0,3.0,3.0,9,1,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:constant;number:constant
+C4_3,One Relation,Orientation,C4,1,0.75,5.0,4.0,4.0,3.0,4.0,4.0,3.0,3.0,9,1,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:constant;number:constant
+C4_4,One Relation,Orientation,C4,2,1.0,4.0,5.0,3.0,4.0,4.0,4.0,3.0,3.0,9,1,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:constant;number:constant
+C5_1,One Relation,Orientation,C5,7,0.5,4.0,4.0,3.0,4.0,4.0,3.0,5.0,3.0,10,1,0,attributes,shape:constant;shading:constant;orientation:outward;size:constant;number:constant
+C5_2,One Relation,Orientation,C5,1,0.75,5.0,3.0,3.0,4.0,3.0,4.0,3.0,4.0,10,1,0,attributes,shape:constant;shading:constant;orientation:outward;size:constant;number:constant
+C5_3,One Relation,Orientation,C5,3,1.0,4.0,3.0,5.0,3.0,4.0,3.0,3.0,3.0,10,1,0,attributes,shape:constant;shading:constant;orientation:outward;size:constant;number:constant
+C5_4,One Relation,Orientation,C5,7,0.5,3.0,4.0,4.0,4.0,4.0,3.0,5.0,3.0,10,1,0,attributes,shape:constant;shading:constant;orientation:outward;size:constant;number:constant
+D1_1,One Relation,Size,D1,8,1.0,3.0,4.0,4.0,4.0,3.0,3.0,4.0,5.0,6,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:rows;number:constant
+D1_2,One Relation,Size,D1,3,1.0,4.0,4.0,5.0,4.0,3.0,3.0,3.0,4.0,6,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:rows;number:constant
+D1_3,One Relation,Size,D1,1,1.0,5.0,4.0,3.0,3.0,4.0,4.0,3.0,4.0,6,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:rows;number:constant
+D1_4,One Relation,Size,D1,2,0.75,4.0,5.0,4.0,4.0,3.0,4.0,3.0,3.0,6,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:rows;number:constant
+D2_1,One Relation,Size,D2,7,1.0,4.0,4.0,3.0,3.0,4.0,4.0,5.0,4.0,7,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:columns;number:constant
+D2_2,One Relation,Size,D2,1,1.0,5.0,3.0,4.0,4.0,4.0,3.0,3.0,4.0,7,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:columns;number:constant
+D2_3,One Relation,Size,D2,3,0.75,4.0,4.0,5.0,3.0,3.0,4.0,3.0,4.0,7,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:columns;number:constant
+D2_4,One Relation,Size,D2,7,1.0,4.0,3.0,4.0,4.0,3.0,3.0,5.0,4.0,7,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:columns;number:constant
+D3_1,One Relation,Size,D3,7,0.75,4.0,4.0,4.0,3.0,3.0,3.0,5.0,3.0,8,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_ne;number:constant
+D3_2,One Relation,Size,D3,5,1.0,3.0,4.0,4.0,4.0,5.0,3.0,3.0,4.0,8,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_ne;number:constant
+D3_3,One Relation,Size,D3,3,1.0,4.0,4.0,5.0,4.0,3.0,4.0,3.0,3.0,8,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_ne;number:constant
+D3_4,One Relation,Size,D3,2,1.0,4.0,5.0,4.0,4.0,4.0,3.0,3.0,3.0,8,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_ne;number:constant
+D4_1,One Relation,Size,D4,8,0.75,4.0,3.0,4.0,3.0,3.0,4.0,3.0,5.0,9,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_se;number:constant
+D4_2,One Relation,Size,D4,5,0.5,4.0,4.0,3.0,3.0,5.0,4.0,3.0,4.0,9,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_se;number:constant
+D4_3,One Relation,Size,D4,4,0.75,4.0,3.0,3.0,5.0,4.0,3.0,3.0,4.0,9,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_se;number:constant
+D4_4,One Relation,Size,D4,1,1.0,5.0,4.0,4.0,3.0,3.0,4.0,4.0,3.0,9,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_se;number:constant
+D5_1,One Relation,Size,D5,6,0.75,4.0,4.0,4.0,3.0,3.0,5.0,3.0,4.0,10,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:outward;number:constant
+D5_2,One Relation,Size,D5,4,0.75,4.0,3.0,4.0,5.0,3.0,4.0,4.0,4.0,10,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:outward;number:constant
+D5_3,One Relation,Size,D5,7,0.75,3.0,4.0,4.0,4.0,3.0,3.0,5.0,4.0,10,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:outward;number:constant
+D5_4,One Relation,Size,D5,3,0.75,4.0,4.0,5.0,3.0,4.0,4.0,3.0,4.0,10,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:outward;number:constant
+E1_1,One Relation,Number,E1,8,0.75,4.0,3.0,4.0,3.0,4.0,4.0,4.0,5.0,6,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:rows
+E1_2,One Relation,Number,E1,5,0.75,4.0,3.0,3.0,3.0,5.0,4.0,4.0,4.0,6,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:rows
+E1_3,One Relation,Number,E1,4,1.0,4.0,4.0,4.0,5.0,4.0,4.0,3.0,3.0,6,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:rows
+E1_4,One Relation,Number,E1,1,1.0,5.0,4.0,4.0,4.0,4.0,3.0,4.0,4.0,6,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:rows
+E2_1,One Relation,Number,E2,6,1.0,4.0,4.0,3.0,4.0,4.0,5.0,4.0,4.0,7,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:columns
+E2_2,One Relation,Number,E2,4,1.0,3.0,3.0,4.0,5.0,3.0,4.0,4.0,3.0,7,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:columns
+E2_3,One Relation,Number,E2,7,1.0,4.0,4.0,3.0,4.0,3.0,4.0,5.0,3.0,7,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:columns
+E2_4,One Relation,Number,E2,3,0.75,4.0,3.0,5.0,3.0,4.0,4.0,3.0,4.0,7,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:columns
+E3_1,One Relation,Number,E3,8,1.0,4.0,4.0,4.0,3.0,3.0,4.0,4.0,5.0,8,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:diag_ne
+E3_2,One Relation,Number,E3,3,1.0,4.0,3.0,5.0,4.0,4.0,4.0,4.0,3.0,8,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:diag_ne
+E3_3,One Relation,Number,E3,1,0.75,5.0,3.0,4.0,4.0,4.0,3.0,4.0,3.0,8,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:diag_ne
+E3_4,One Relation,Number,E3,2,1.0,4.0,5.0,4.0,4.0,3.0,4.0,4.0,4.0,8,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:diag_ne
+E4_1,One Relation,Number,E4,8,1.0,4.0,4.0,3.0,4.0,4.0,4.0,4.0,5.0,9,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:diag_se
+E4_2,One Relation,Number,E4,7,1.0,3.0,4.0,3.0,4.0,3.0,4.0,5.0,4.0,9,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:diag_se
+E4_3,One Relation,Number,E4,5,0.75,3.0,4.0,3.0,4.0,5.0,4.0,4.0,4.0,9,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:diag_se
+E4_4,One Relation,Number,E4,3,1.0,4.0,4.0,5.0,4.0,4.0,3.0,4.0,4.0,9,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:diag_se
+E5_1,One Relation,Number,E5,2,0.75,4.0,5.0,4.0,4.0,3.0,4.0,4.0,3.0,10,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:outward
+E5_2,One Relation,Number,E5,7,0.75,4.0,4.0,3.0,4.0,4.0,3.0,5.0,4.0,10,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:outward
+E5_3,One Relation,Number,E5,1,1.0,5.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,10,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:outward
+E5_4,One Relation,Number,E5,3,0.75,4.0,4.0,5.0,4.0,4.0,4.0,3.0,4.0,10,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:outward
+A1B2,Two Relations,Shape and Shading,A1B2,5,1.0,3.0,4.0,3.0,4.0,5.0,2.0,4.0,4.0,8,2,0,attributes,shape:rows;shading:columns;orientation:constant;size:constant;number:constant
+A1B3,Two Relations,Shape and Shading,A1B3,8,0.75,3.0,3.0,3.0,3.0,2.0,4.0,4.0,5.0,9,2,0,attributes,shape:rows;shading:diag_ne;orientation:constant;size:constant;number:constant
+A1B4,Two Relations,Shape and Shading,A1B4,7,1.0,3.0,3.0,3.0,4.0,3.0,4.0,5.0,3.0,10,2,0,attributes,shape:rows;shading:diag_se;orientation:constant;size:constant;number:constant
+A1B5,Two Relations,Shape and Shading,A1B5,5,0.25,3.0,3.0,4.0,3.0,5.0,2.0,4.0,4.0,11,2,0,attributes,shape:rows;shading:outward;orientation:constant;size:constant;number:constant
+A2B1,Two Relations,Shape and Shading,A2B1,8,1.0,4.0,3.0,2.0,3.0,4.0,4.0,3.0,5.0,8,2,0,attributes,shape:columns;shading:rows;orientation:constant;size:constant;number:constant
+A2B3,Two Relations,Shape and Shading,A2B3,5,1.0,2.0,4.0,3.0,2.0,5.0,4.0,4.0,4.0,10,2,0,attributes,shape:columns;shading:diag_ne;orientation:constant;size:constant;number:constant
+A2B4,Two Relations,Shape and Shading,A2B4,3,1.0,4.0,3.0,5.0,4.0,3.0,3.0,2.0,4.0,11,2,0,attributes,shape:columns;shading:diag_se;orientation:constant;size:constant;number:constant
+A2B5,Two Relations,Shape and Shading,A2B5,2,0.0,4.0,5.0,4.0,4.0,3.0,4.0,3.0,3.0,12,2,0,attributes,shape:columns;shading:outward;orientation:constant;size:constant;number:constant
+A3B1,Two Relations,Shape and Shading,A3B1,8,1.0,4.0,2.0,4.0,3.0,2.0,3.0,3.0,5.0,9,2,0,attributes,shape:diag_ne;shading:rows;orientation:constant;size:constant;number:constant
+A3B2,Two Relations,Shape and Shading,A3B2,7,1.0,4.0,4.0,4.0,3.0,3.0,3.0,5.0,3.0,10,2,0,attributes,shape:diag_ne;shading:columns;orientation:constant;size:constant;number:constant
+A3B4,Two Relations,Shape and Shading,A3B4,8,1.0,4.0,3.0,2.0,3.0,2.0,4.0,2.0,5.0,12,2,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:constant;number:constant
+A3B5,Two Relations,Shape and Shading,A3B5,6,0.0,4.0,4.0,3.0,4.0,3.0,5.0,4.0,4.0,13,2,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:constant;number:constant
+A4B1,Two Relations,Shape and Shading,A4B1,5,0.75,3.0,3.0,3.0,4.0,5.0,3.0,3.0,4.0,10,2,0,attributes,shape:diag_se;shading:rows;orientation:constant;size:constant;number:constant
+A4B2,Two Relations,Shape and Shading,A4B2,4,1.0,4.0,4.0,2.0,5.0,3.0,3.0,3.0,2.0,11,2,0,attributes,shape:diag_se;shading:columns;orientation:constant;size:constant;number:constant
+A4B3,Two Relations,Shape and Shading,A4B3,3,1.0,3.0,2.0,5.0,4.0,3.0,3.0,4.0,4.0,12,2,0,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:constant;number:constant
+A4B5,Two Relations,Shape and Shading,A4B5,7,0.5,3.0,3.0,4.0,4.0,3.0,4.0,5.0,4.0,14,2,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:constant;number:constant
+A1C2,Two Relations,Shape and Orientation,A1C2,4,1.0,4.0,3.0,2.0,5.0,3.0,5.0,4.0,2.0,8,2,0,attributes,shape:rows;shading:constant;orientation:columns;size:constant;number:constant
+A1C3,Two Relations,Shape and Orientation,A1C3,3,0.75,4.0,3.0,5.0,4.0,3.0,3.0,4.0,2.0,9,2,0,attributes,shape:rows;shading:constant;orientation:diag_ne;size:constant;number:constant
+A1C4,Two Relations,Shape and Orientation,A1C4,1,0.5,4.0,4.0,2.0,2.0,3.0,3.0,3.0,3.0,21,2,1,attributes,shape:rows;shading:constant;orientation:diag_se;size:None;number:constant
+A1C5,Two Relations,Shape and Orientation,A1C5,4,0.75,4.0,3.0,4.0,5.0,3.0,3.0,3.0,3.0,11,2,0,attributes,shape:rows;shading:constant;orientation:outward;size:constant;number:constant
+A2C1,Two Relations,Shape and Orientation,A2C1,7,1.0,2.0,3.0,3.0,4.0,5.0,2.0,5.0,4.0,8,2,0,attributes,shape:columns;shading:constant;orientation:rows;size:constant;number:constant
+A2C3,Two Relations,Shape and Orientation,A2C3,7,0.75,4.0,4.0,3.0,2.0,3.0,3.0,5.0,2.0,10,2,0,attributes,shape:columns;shading:constant;orientation:diag_ne;size:constant;number:constant
+A2C4,Two Relations,Shape and Orientation,A2C4,2,1.0,5.0,5.0,3.0,3.0,3.0,4.0,4.0,2.0,11,2,0,attributes,shape:columns;shading:constant;orientation:diag_se;size:constant;number:constant
+A2C5,Two Relations,Shape and Orientation,A2C5,8,0.75,2.0,2.0,4.0,4.0,3.0,3.0,3.0,5.0,12,2,0,attributes,shape:columns;shading:constant;orientation:outward;size:constant;number:constant
+A3C1,Two Relations,Shape and Orientation,A3C1,3,0.5,3.0,4.0,5.0,3.0,4.0,2.0,3.0,4.0,9,2,0,attributes,shape:diag_ne;shading:constant;orientation:rows;size:constant;number:constant
+A3C2,Two Relations,Shape and Orientation,A3C2,2,1.0,5.0,5.0,4.0,4.0,4.0,3.0,4.0,2.0,10,2,0,attributes,shape:diag_ne;shading:constant;orientation:columns;size:constant;number:constant
+A3C4,Two Relations,Shape and Orientation,A3C4,7,0.75,2.0,4.0,4.0,2.0,3.0,3.0,5.0,3.0,12,2,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:constant;number:constant
+A3C5,Two Relations,Shape and Orientation,A3C5,5,0.0,3.0,4.0,4.0,3.0,4.0,4.0,3.0,3.0,13,2,0,attributes,shape:diag_ne;shading:constant;orientation:outward;size:constant;number:constant
+A4C1,Two Relations,Shape and Orientation,A4C1,8,0.75,3.0,2.0,5.0,3.0,3.0,4.0,4.0,5.0,10,2,0,attributes,shape:diag_se;shading:constant;orientation:rows;size:constant;number:constant
+A4C2,Two Relations,Shape and Orientation,A4C2,6,1.0,4.0,3.0,3.0,4.0,3.0,5.0,4.0,3.0,11,2,0,attributes,shape:diag_se;shading:constant;orientation:columns;size:constant;number:constant
+A4C3,Two Relations,Shape and Orientation,A4C3,8,0.5,4.0,3.0,3.0,4.0,4.0,3.0,3.0,5.0,12,2,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:constant;number:constant
+A4C5,Two Relations,Shape and Orientation,A4C5,2,0.75,4.0,5.0,3.0,3.0,5.0,3.0,4.0,4.0,14,2,0,attributes,shape:diag_se;shading:constant;orientation:outward;size:constant;number:constant
+A1D2,Two Relations,Shape and Size,A1D2,6,1.0,3.0,4.0,4.0,3.0,3.0,5.0,4.0,4.0,8,2,0,attributes,shape:rows;shading:constant;orientation:constant;size:columns;number:constant
+A1D3,Two Relations,Shape and Size,A1D3,8,0.5,3.0,4.0,4.0,3.0,4.0,3.0,4.0,5.0,9,2,0,attributes,shape:rows;shading:constant;orientation:constant;size:diag_ne;number:constant
+A1D4,Two Relations,Shape and Size,A1D4,7,0.75,3.0,4.0,2.0,3.0,4.0,3.0,5.0,3.0,10,2,0,attributes,shape:rows;shading:constant;orientation:constant;size:diag_se;number:constant
+A1D5,Two Relations,Shape and Size,A1D5,5,1.0,3.0,4.0,4.0,3.0,5.0,3.0,3.0,3.0,11,2,0,attributes,shape:rows;shading:constant;orientation:constant;size:outward;number:constant
+A2D1,Two Relations,Shape and Size,A2D1,1,1.0,5.0,4.0,3.0,4.0,3.0,3.0,3.0,4.0,8,2,0,attributes,shape:columns;shading:constant;orientation:constant;size:rows;number:constant
+A2D3,Two Relations,Shape and Size,A2D3,5,0.5,4.0,3.0,3.0,4.0,5.0,4.0,4.0,3.0,10,2,0,attributes,shape:columns;shading:constant;orientation:constant;size:diag_ne;number:constant
+A2D4,Two Relations,Shape and Size,A2D4,4,0.25,3.0,4.0,3.0,5.0,4.0,3.0,3.0,4.0,11,2,0,attributes,shape:columns;shading:constant;orientation:constant;size:diag_se;number:constant
+A2D5,Two Relations,Shape and Size,A2D5,3,0.75,3.0,3.0,5.0,3.0,3.0,3.0,3.0,4.0,12,2,0,attributes,shape:columns;shading:constant;orientation:constant;size:outward;number:constant
+A3D1,Two Relations,Shape and Size,A3D1,2,1.0,3.0,5.0,3.0,4.0,4.0,3.0,4.0,4.0,9,2,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:rows;number:constant
+A3D2,Two Relations,Shape and Size,A3D2,8,0.5,3.0,3.0,4.0,4.0,3.0,4.0,3.0,5.0,10,2,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:columns;number:constant
+A3D4,Two Relations,Shape and Size,A3D4,2,0.75,3.0,5.0,4.0,4.0,3.0,3.0,4.0,4.0,12,2,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:diag_se;number:constant
+A3D5,Two Relations,Shape and Size,A3D5,4,0.5,2.0,3.0,4.0,4.0,3.0,3.0,3.0,3.0,19,1,1,attributes,shape:diag_ne;shading:constant;orientation:constant;size:None;number:constant
+A4D1,Two Relations,Shape and Size,A4D1,7,1.0,4.0,3.0,2.0,4.0,4.0,4.0,5.0,2.0,14,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_se;size:rows;number:constant
+A4D2,Two Relations,Shape and Size,A4D2,5,0.75,4.0,3.0,4.0,4.0,5.0,2.0,4.0,3.0,11,2,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:columns;number:constant
+A4D3,Two Relations,Shape and Size,A4D3,3,1.0,4.0,4.0,5.0,3.0,4.0,4.0,3.0,3.0,12,2,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:diag_ne;number:constant
+A4D5,Two Relations,Shape and Size,A4D5,5,0.75,3.0,3.0,4.0,2.0,5.0,3.0,3.0,4.0,14,2,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:outward;number:constant
+A1E2,Two Relations,Shape and Number,A1E2,5,1.0,4.0,3.0,3.0,3.0,5.0,4.0,3.0,3.0,8,2,0,attributes,shape:rows;shading:constant;orientation:constant;size:constant;number:columns
+A1E3,Two Relations,Shape and Number,A1E3,3,1.0,2.0,4.0,5.0,4.0,3.0,2.0,3.0,2.0,10,3,0,attributes,shape:rows;shading:constant;orientation:constant;size:rows;number:diag_ne
+A1E4,Two Relations,Shape and Number,A1E4,2,1.0,4.0,5.0,2.0,4.0,4.0,3.0,4.0,2.0,11,3,0,attributes,shape:rows;shading:constant;orientation:constant;size:rows;number:diag_se
+A1E5,Two Relations,Shape and Number,A1E5,8,0.75,3.0,3.0,3.0,3.0,4.0,2.0,4.0,5.0,11,2,0,attributes,shape:rows;shading:constant;orientation:constant;size:constant;number:outward
+A2E1,Two Relations,Shape and Number,A2E1,7,1.0,3.0,3.0,4.0,4.0,4.0,3.0,5.0,4.0,8,2,0,attributes,shape:columns;shading:constant;orientation:constant;size:constant;number:rows
+A2E3,Two Relations,Shape and Number,A2E3,8,0.75,2.0,3.0,4.0,4.0,4.0,2.0,3.0,5.0,12,3,0,attributes,shape:columns;shading:constant;orientation:constant;size:columns;number:diag_ne
+A2E4,Two Relations,Shape and Number,A2E4,6,0.75,4.0,4.0,4.0,4.0,3.0,5.0,3.0,4.0,11,2,0,attributes,shape:columns;shading:constant;orientation:constant;size:constant;number:diag_se
+A2E5,Two Relations,Shape and Number,A2E5,8,1.0,3.0,3.0,4.0,4.0,4.0,3.0,4.0,5.0,12,2,0,attributes,shape:columns;shading:constant;orientation:constant;size:constant;number:outward
+A3E1,Two Relations,Shape and Number,A3E1,4,1.0,2.0,2.0,2.0,4.0,1.0,3.0,3.0,3.0,20,2,1,attributes,shape:diag_ne;shading:constant;orientation:None;size:constant;number:rows
+A3E2,Two Relations,Shape and Number,A3E2,3,1.0,3.0,4.0,5.0,2.0,3.0,2.0,2.0,4.0,13,3,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:diag_ne;number:columns
+A3E4,Two Relations,Shape and Number,A3E4,7,1.0,3.0,3.0,2.0,4.0,2.0,2.0,5.0,3.0,15,3,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:diag_ne;number:diag_se
+A3E5,Two Relations,Shape and Number,A3E5,5,0.5,4.0,3.0,4.0,3.0,5.0,3.0,4.0,4.0,13,2,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:constant;number:outward
+A4E1,Two Relations,Shape and Number,A4E1,5,1.0,3.0,4.0,4.0,3.0,5.0,3.0,4.0,4.0,10,2,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:constant;number:rows
+A4E2,Two Relations,Shape and Number,A4E2,4,0.75,4.0,3.0,3.0,5.0,4.0,2.0,4.0,3.0,15,3,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:diag_se;number:columns
+A4E3,Two Relations,Shape and Number,A4E3,2,0.5,4.0,5.0,4.0,3.0,3.0,4.0,3.0,4.0,12,2,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:constant;number:diag_ne
+A4E5,Two Relations,Shape and Number,A4E5,8,0.5,2.0,2.0,2.0,2.0,4.0,4.0,2.0,5.0,18,3,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:diag_se;number:outward
+B1C2,Two Relations,Shading and Orientation,B1C2,4,1.0,3.0,2.0,3.0,5.0,4.0,4.0,3.0,4.0,8,2,0,attributes,shape:constant;shading:rows;orientation:columns;size:constant;number:constant
+B1C3,Two Relations,Shading and Orientation,B1C3,2,1.0,3.0,5.0,4.0,4.0,3.0,4.0,3.0,3.0,9,2,0,attributes,shape:constant;shading:rows;orientation:diag_ne;size:constant;number:constant
+B1C4,Two Relations,Shading and Orientation,B1C4,8,1.0,4.0,4.0,3.0,4.0,3.0,4.0,3.0,5.0,10,2,0,attributes,shape:constant;shading:rows;orientation:diag_se;size:constant;number:constant
+B1C5,Two Relations,Shading and Orientation,B1C5,7,0.75,3.0,3.0,4.0,2.0,3.0,3.0,5.0,4.0,11,2,0,attributes,shape:constant;shading:rows;orientation:outward;size:constant;number:constant
+B2C1,Two Relations,Shading and Orientation,B2C1,2,1.0,4.0,5.0,3.0,2.0,4.0,3.0,3.0,4.0,8,2,0,attributes,shape:constant;shading:columns;orientation:rows;size:constant;number:constant
+B2C3,Two Relations,Shading and Orientation,B2C3,7,0.75,3.0,4.0,4.0,4.0,3.0,3.0,5.0,2.0,10,2,0,attributes,shape:constant;shading:columns;orientation:diag_ne;size:constant;number:constant
+B2C4,Two Relations,Shading and Orientation,B2C4,5,0.5,4.0,4.0,4.0,3.0,5.0,2.0,3.0,3.0,11,2,0,attributes,shape:constant;shading:columns;orientation:diag_se;size:constant;number:constant
+B2C5,Two Relations,Shading and Orientation,B2C5,3,1.0,4.0,3.0,5.0,2.0,4.0,3.0,3.0,3.0,12,2,0,attributes,shape:constant;shading:columns;orientation:outward;size:constant;number:constant
+B3C1,Two Relations,Shading and Orientation,B3C1,6,1.0,3.0,3.0,4.0,4.0,3.0,5.0,2.0,4.0,9,2,0,attributes,shape:constant;shading:diag_ne;orientation:rows;size:constant;number:constant
+B3C2,Two Relations,Shading and Orientation,B3C2,8,0.75,3.0,2.0,4.0,4.0,3.0,4.0,4.0,5.0,10,2,0,attributes,shape:constant;shading:diag_ne;orientation:columns;size:constant;number:constant
+B3C4,Two Relations,Shading and Orientation,B3C4,2,0.75,3.0,5.0,3.0,2.0,4.0,4.0,3.0,3.0,12,2,0,attributes,shape:constant;shading:diag_ne;orientation:diag_se;size:constant;number:constant
+B3C5,Two Relations,Shading and Orientation,B3C5,8,0.25,4.0,3.0,3.0,4.0,2.0,4.0,2.0,5.0,13,2,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:constant;number:constant
+B4C1,Two Relations,Shading and Orientation,B4C1,7,1.0,4.0,4.0,3.0,4.0,3.0,3.0,5.0,3.0,10,2,0,attributes,shape:constant;shading:diag_se;orientation:rows;size:constant;number:constant
+B4C2,Two Relations,Shading and Orientation,B4C2,5,0.75,4.0,4.0,4.0,3.0,5.0,4.0,3.0,3.0,11,2,0,attributes,shape:constant;shading:diag_se;orientation:columns;size:constant;number:constant
+B4C3,Two Relations,Shading and Orientation,B4C3,4,0.75,3.0,2.0,4.0,5.0,3.0,3.0,2.0,4.0,12,2,0,attributes,shape:constant;shading:diag_se;orientation:diag_ne;size:constant;number:constant
+B4C5,Two Relations,Shading and Orientation,B4C5,8,0.25,3.0,3.0,3.0,4.0,4.0,3.0,3.0,5.0,14,2,0,attributes,shape:constant;shading:diag_se;orientation:outward;size:constant;number:constant
+B5C1,Two Relations,Shading and Orientation,B5C1,5,0.25,4.0,3.0,3.0,3.0,5.0,4.0,4.0,4.0,11,2,0,attributes,shape:constant;shading:outward;orientation:rows;size:constant;number:constant
+B5C2,Two Relations,Shading and Orientation,B5C2,8,0.25,4.0,3.0,4.0,3.0,4.0,4.0,3.0,5.0,12,2,0,attributes,shape:constant;shading:outward;orientation:columns;size:constant;number:constant
+B5C3,Two Relations,Shading and Orientation,B5C3,5,0.5,4.0,4.0,3.0,3.0,5.0,3.0,4.0,3.0,13,2,0,attributes,shape:constant;shading:outward;orientation:diag_ne;size:constant;number:constant
+B5C4,Two Relations,Shading and Orientation,B5C4,4,0.0,4.0,3.0,3.0,5.0,4.0,4.0,3.0,4.0,14,2,0,attributes,shape:constant;shading:outward;orientation:diag_se;size:constant;number:constant
+B1D2,Two Relations,Shading and Size,B1D2,4,1.0,4.0,3.0,4.0,5.0,3.0,3.0,4.0,4.0,8,2,0,attributes,shape:constant;shading:rows;orientation:constant;size:columns;number:constant
+B1D3,Two Relations,Shading and Size,B1D3,5,0.75,4.0,3.0,4.0,4.0,5.0,3.0,3.0,3.0,9,2,0,attributes,shape:constant;shading:rows;orientation:constant;size:diag_ne;number:constant
+B1D4,Two Relations,Shading and Size,B1D4,8,0.75,4.0,4.0,4.0,3.0,3.0,3.0,3.0,5.0,10,2,0,attributes,shape:constant;shading:rows;orientation:constant;size:diag_se;number:constant
+B1D5,Two Relations,Shading and Size,B1D5,5,1.0,3.0,3.0,3.0,3.0,5.0,4.0,4.0,4.0,11,2,0,attributes,shape:constant;shading:rows;orientation:constant;size:outward;number:constant
+B2D1,Two Relations,Shading and Size,B2D1,8,1.0,4.0,3.0,3.0,3.0,3.0,4.0,4.0,5.0,8,2,0,attributes,shape:constant;shading:columns;orientation:constant;size:rows;number:constant
+B2D3,Two Relations,Shading and Size,B2D3,5,0.5,3.0,3.0,4.0,4.0,5.0,3.0,4.0,4.0,10,2,0,attributes,shape:constant;shading:columns;orientation:constant;size:diag_ne;number:constant
+B2D4,Two Relations,Shading and Size,B2D4,4,1.0,4.0,4.0,4.0,5.0,3.0,3.0,3.0,4.0,11,2,0,attributes,shape:constant;shading:columns;orientation:constant;size:diag_se;number:constant
+B2D5,Two Relations,Shading and Size,B2D5,2,0.25,3.0,5.0,4.0,3.0,3.0,3.0,4.0,3.0,12,2,0,attributes,shape:constant;shading:columns;orientation:constant;size:outward;number:constant
+B3D1,Two Relations,Shading and Size,B3D1,5,1.0,3.0,4.0,4.0,3.0,5.0,4.0,3.0,3.0,9,2,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:rows;number:constant
+B3D2,Two Relations,Shading and Size,B3D2,3,1.0,4.0,3.0,5.0,4.0,3.0,3.0,4.0,4.0,10,2,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:columns;number:constant
+B3D4,Two Relations,Shading and Size,B3D4,8,1.0,3.0,3.0,4.0,4.0,4.0,4.0,3.0,5.0,12,2,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:diag_se;number:constant
+B3D5,Two Relations,Shading and Size,B3D5,7,0.5,3.0,4.0,3.0,3.0,4.0,3.0,5.0,3.0,13,2,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:outward;number:constant
+B4D1,Two Relations,Shading and Size,B4D1,2,1.0,4.0,5.0,4.0,4.0,3.0,3.0,3.0,3.0,10,2,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:rows;number:constant
+B4D2,Two Relations,Shading and Size,B4D2,8,1.0,3.0,4.0,3.0,3.0,4.0,4.0,4.0,5.0,11,2,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:columns;number:constant
+B4D3,Two Relations,Shading and Size,B4D3,6,1.0,4.0,3.0,4.0,3.0,3.0,5.0,3.0,4.0,12,2,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:diag_ne;number:constant
+B4D5,Two Relations,Shading and Size,B4D5,3,1.0,3.0,3.0,5.0,4.0,3.0,4.0,3.0,4.0,14,2,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:outward;number:constant
+B5D1,Two Relations,Shading and Size,B5D1,6,0.0,4.0,3.0,4.0,3.0,4.0,5.0,3.0,4.0,11,2,0,attributes,shape:constant;shading:outward;orientation:constant;size:rows;number:constant
+B5D2,Two Relations,Shading and Size,B5D2,8,0.25,3.0,4.0,3.0,3.0,4.0,3.0,4.0,5.0,12,2,0,attributes,shape:constant;shading:outward;orientation:constant;size:columns;number:constant
+B5D3,Two Relations,Shading and Size,B5D3,7,0.0,4.0,3.0,4.0,3.0,4.0,3.0,5.0,4.0,13,2,0,attributes,shape:constant;shading:outward;orientation:constant;size:diag_ne;number:constant
+B5D4,Two Relations,Shading and Size,B5D4,5,0.75,3.0,4.0,4.0,4.0,5.0,3.0,4.0,3.0,14,2,0,attributes,shape:constant;shading:outward;orientation:constant;size:diag_se;number:constant
+B1E2,Two Relations,Shading and Number,B1E2,1,1.0,5.0,3.0,3.0,4.0,4.0,3.0,2.0,4.0,8,2,0,attributes,shape:constant;shading:rows;orientation:constant;size:constant;number:columns
+B1E3,Two Relations,Shading and Number,B1E3,3,1.0,3.0,4.0,5.0,3.0,3.0,4.0,4.0,4.0,9,2,0,attributes,shape:constant;shading:rows;orientation:constant;size:constant;number:diag_ne
+B1E4,Two Relations,Shading and Number,B1E4,1,0.75,5.0,4.0,4.0,3.0,3.0,3.0,4.0,3.0,10,2,0,attributes,shape:constant;shading:rows;orientation:constant;size:constant;number:diag_se
+B1E5,Two Relations,Shading and Number,B1E5,3,1.0,4.0,3.0,5.0,3.0,4.0,4.0,3.0,3.0,11,2,0,attributes,shape:constant;shading:rows;orientation:constant;size:constant;number:outward
+B2E1,Two Relations,Shading and Number,B2E1,8,0.75,3.0,4.0,3.0,4.0,4.0,4.0,3.0,5.0,8,2,0,attributes,shape:constant;shading:columns;orientation:constant;size:constant;number:rows
+B2E3,Two Relations,Shading and Number,B2E3,8,0.75,4.0,4.0,4.0,3.0,3.0,3.0,4.0,5.0,10,2,0,attributes,shape:constant;shading:columns;orientation:constant;size:constant;number:diag_ne
+B2E4,Two Relations,Shading and Number,B2E4,4,1.0,3.0,3.0,3.0,5.0,3.0,4.0,4.0,4.0,11,2,0,attributes,shape:constant;shading:columns;orientation:constant;size:constant;number:diag_se
+B2E5,Two Relations,Shading and Number,B2E5,5,1.0,4.0,3.0,4.0,3.0,5.0,3.0,4.0,3.0,12,2,0,attributes,shape:constant;shading:columns;orientation:constant;size:constant;number:outward
+B3E1,Two Relations,Shading and Number,B3E1,4,1.0,4.0,3.0,2.0,5.0,4.0,4.0,4.0,3.0,9,2,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:constant;number:rows
+B3E2,Two Relations,Shading and Number,B3E2,2,0.75,4.0,5.0,3.0,4.0,3.0,4.0,4.0,2.0,10,2,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:constant;number:columns
+B3E4,Two Relations,Shading and Number,B3E4,8,0.75,4.0,4.0,4.0,3.0,3.0,2.0,4.0,5.0,12,2,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:constant;number:diag_se
+B3E5,Two Relations,Shading and Number,B3E5,5,1.0,3.0,4.0,3.0,3.0,5.0,4.0,4.0,3.0,13,2,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:constant;number:outward
+B4E1,Two Relations,Shading and Number,B4E1,8,1.0,4.0,3.0,4.0,4.0,3.0,4.0,4.0,5.0,10,2,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:constant;number:rows
+B4E2,Two Relations,Shading and Number,B4E2,7,1.0,3.0,3.0,4.0,3.0,4.0,4.0,5.0,3.0,11,2,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:constant;number:columns
+B4E3,Two Relations,Shading and Number,B4E3,5,1.0,4.0,4.0,4.0,3.0,5.0,4.0,4.0,3.0,12,2,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:constant;number:diag_ne
+B4E5,Two Relations,Shading and Number,B4E5,2,1.0,4.0,5.0,3.0,3.0,3.0,3.0,4.0,3.0,14,2,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:constant;number:outward
+B5E1,Two Relations,Shading and Number,B5E1,5,0.0,3.0,4.0,3.0,3.0,5.0,3.0,4.0,4.0,11,2,0,attributes,shape:constant;shading:outward;orientation:constant;size:constant;number:rows
+B5E2,Two Relations,Shading and Number,B5E2,3,0.5,4.0,3.0,5.0,3.0,3.0,4.0,3.0,4.0,12,2,0,attributes,shape:constant;shading:outward;orientation:constant;size:constant;number:columns
+B5E3,Two Relations,Shading and Number,B5E3,2,0.25,4.0,5.0,3.0,4.0,3.0,3.0,3.0,3.0,13,2,0,attributes,shape:constant;shading:outward;orientation:constant;size:constant;number:diag_ne
+B5E4,Two Relations,Shading and Number,B5E4,8,0.25,4.0,3.0,4.0,4.0,3.0,3.0,4.0,5.0,14,2,0,attributes,shape:constant;shading:outward;orientation:constant;size:constant;number:diag_se
+C1D2,Two Relations,Orientation and Size,C1D2,3,1.0,4.0,4.0,5.0,3.0,4.0,3.0,3.0,4.0,8,2,0,attributes,shape:constant;shading:constant;orientation:rows;size:columns;number:constant
+C1D3,Two Relations,Orientation and Size,C1D3,1,0.5,5.0,4.0,4.0,3.0,4.0,4.0,4.0,3.0,9,2,0,attributes,shape:constant;shading:constant;orientation:rows;size:diag_ne;number:constant
+C1D4,Two Relations,Orientation and Size,C1D4,4,1.0,3.0,4.0,3.0,5.0,4.0,4.0,3.0,4.0,10,2,0,attributes,shape:constant;shading:constant;orientation:rows;size:diag_se;number:constant
+C1D5,Two Relations,Orientation and Size,C1D5,7,0.75,3.0,3.0,4.0,2.0,4.0,3.0,5.0,3.0,11,2,0,attributes,shape:constant;shading:constant;orientation:rows;size:outward;number:constant
+C2D1,Two Relations,Orientation and Size,C2D1,1,1.0,5.0,3.0,3.0,4.0,3.0,4.0,3.0,4.0,8,2,0,attributes,shape:constant;shading:constant;orientation:columns;size:rows;number:constant
+C2D3,Two Relations,Orientation and Size,C2D3,7,1.0,3.0,4.0,3.0,4.0,3.0,4.0,5.0,3.0,10,2,0,attributes,shape:constant;shading:constant;orientation:columns;size:diag_ne;number:constant
+C2D4,Two Relations,Orientation and Size,C2D4,1,0.75,5.0,4.0,3.0,3.0,2.0,3.0,4.0,2.0,11,2,0,attributes,shape:constant;shading:constant;orientation:columns;size:diag_se;number:constant
+C2D5,Two Relations,Orientation and Size,C2D5,3,0.75,2.0,2.0,5.0,2.0,4.0,4.0,2.0,3.0,12,2,0,attributes,shape:constant;shading:constant;orientation:columns;size:outward;number:constant
+C3D1,Two Relations,Orientation and Size,C3D1,4,1.0,3.0,4.0,3.0,5.0,3.0,3.0,4.0,4.0,9,2,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:rows;number:constant
+C3D2,Two Relations,Orientation and Size,C3D2,5,1.0,4.0,4.0,3.0,3.0,5.0,3.0,4.0,2.0,10,2,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:columns;number:constant
+C3D4,Two Relations,Orientation and Size,C3D4,2,0.75,4.0,5.0,3.0,3.0,3.0,4.0,4.0,4.0,12,2,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:diag_se;number:constant
+C3D5,Two Relations,Orientation and Size,C3D5,8,0.5,3.0,3.0,3.0,4.0,3.0,2.0,2.0,5.0,13,2,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:outward;number:constant
+C4D1,Two Relations,Orientation and Size,C4D1,8,1.0,4.0,4.0,3.0,3.0,3.0,4.0,3.0,5.0,10,2,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:rows;number:constant
+C4D2,Two Relations,Orientation and Size,C4D2,5,0.75,4.0,3.0,3.0,3.0,5.0,4.0,4.0,3.0,11,2,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:columns;number:constant
+C4D3,Two Relations,Orientation and Size,C4D3,4,1.0,4.0,4.0,3.0,5.0,3.0,4.0,4.0,3.0,12,2,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:diag_ne;number:constant
+C4D5,Two Relations,Orientation and Size,C4D5,5,0.25,3.0,4.0,4.0,3.0,5.0,4.0,3.0,3.0,14,2,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:outward;number:constant
+C5D1,Two Relations,Orientation and Size,C5D1,4,0.75,3.0,4.0,3.0,5.0,3.0,3.0,3.0,4.0,11,2,0,attributes,shape:constant;shading:constant;orientation:outward;size:rows;number:constant
+C5D2,Two Relations,Orientation and Size,C5D2,2,0.75,3.0,5.0,4.0,2.0,3.0,2.0,4.0,3.0,12,2,0,attributes,shape:constant;shading:constant;orientation:outward;size:columns;number:constant
+C5D3,Two Relations,Orientation and Size,C5D3,8,0.75,2.0,4.0,3.0,3.0,4.0,2.0,3.0,5.0,13,2,0,attributes,shape:constant;shading:constant;orientation:outward;size:diag_ne;number:constant
+C5D4,Two Relations,Orientation and Size,C5D4,7,1.0,4.0,3.0,3.0,2.0,3.0,3.0,5.0,2.0,14,2,0,attributes,shape:constant;shading:constant;orientation:outward;size:diag_se;number:constant
+C1E2,Two Relations,Orientation and Number,C1E2,7,1.0,3.0,2.0,4.0,3.0,3.0,2.0,5.0,4.0,8,2,0,attributes,shape:constant;shading:constant;orientation:rows;size:constant;number:columns
+C1E3,Two Relations,Orientation and Number,C1E3,7,1.0,4.0,3.0,3.0,4.0,4.0,4.0,5.0,4.0,9,2,0,attributes,shape:constant;shading:constant;orientation:rows;size:constant;number:diag_ne
+C1E4,Two Relations,Orientation and Number,C1E4,5,1.0,4.0,3.0,3.0,4.0,5.0,3.0,4.0,2.0,10,2,0,attributes,shape:constant;shading:constant;orientation:rows;size:constant;number:diag_se
+C1E5,Two Relations,Orientation and Number,C1E5,4,1.0,3.0,3.0,3.0,5.0,3.0,4.0,3.0,3.0,11,2,0,attributes,shape:constant;shading:constant;orientation:rows;size:constant;number:outward
+C2E1,Two Relations,Orientation and Number,C2E1,4,0.75,3.0,3.0,3.0,5.0,3.0,3.0,4.0,3.0,8,2,0,attributes,shape:constant;shading:constant;orientation:columns;size:constant;number:rows
+C2E3,Two Relations,Orientation and Number,C2E3,4,0.75,4.0,4.0,4.0,5.0,3.0,3.0,4.0,4.0,10,2,0,attributes,shape:constant;shading:constant;orientation:columns;size:constant;number:diag_ne
+C2E4,Two Relations,Orientation and Number,C2E4,3,1.0,3.0,3.0,5.0,4.0,3.0,3.0,3.0,4.0,11,2,0,attributes,shape:constant;shading:constant;orientation:columns;size:constant;number:diag_se
+C2E5,Two Relations,Orientation and Number,C2E5,1,1.0,5.0,3.0,3.0,4.0,3.0,4.0,4.0,3.0,12,2,0,attributes,shape:constant;shading:constant;orientation:columns;size:constant;number:outward
+C3E1,Two Relations,Orientation and Number,C3E1,3,0.25,3.0,4.0,5.0,4.0,3.0,2.0,2.0,3.0,9,2,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:constant;number:rows
+C3E2,Two Relations,Orientation and Number,C3E2,3,0.75,4.0,4.0,5.0,3.0,3.0,4.0,3.0,3.0,10,2,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:constant;number:columns
+C3E4,Two Relations,Orientation and Number,C3E4,4,0.25,3.0,3.0,3.0,5.0,4.0,3.0,3.0,4.0,12,2,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:constant;number:diag_se
+C3E5,Two Relations,Orientation and Number,C3E5,7,0.5,3.0,3.0,4.0,3.0,3.0,3.0,5.0,4.0,13,2,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:constant;number:outward
+C4E1,Two Relations,Orientation and Number,C4E1,2,1.0,3.0,5.0,4.0,3.0,4.0,4.0,3.0,3.0,10,2,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:constant;number:rows
+C4E2,Two Relations,Orientation and Number,C4E2,8,1.0,4.0,4.0,4.0,4.0,3.0,3.0,4.0,5.0,11,2,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:constant;number:columns
+C4E3,Two Relations,Orientation and Number,C4E3,4,0.5,3.0,2.0,4.0,5.0,3.0,4.0,4.0,3.0,12,2,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:constant;number:diag_ne
+C4E5,Two Relations,Orientation and Number,C4E5,7,0.75,2.0,2.0,4.0,2.0,2.0,3.0,5.0,4.0,18,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_se;size:constant;number:outward
+C5E1,Two Relations,Orientation and Number,C5E1,4,0.75,3.0,3.0,3.0,5.0,2.0,2.0,4.0,4.0,11,2,0,attributes,shape:constant;shading:constant;orientation:outward;size:constant;number:rows
+C5E2,Two Relations,Orientation and Number,C5E2,5,0.25,4.0,3.0,3.0,4.0,5.0,3.0,3.0,3.0,12,2,0,attributes,shape:constant;shading:constant;orientation:outward;size:constant;number:columns
+C5E3,Two Relations,Orientation and Number,C5E3,8,0.75,3.0,4.0,4.0,3.0,4.0,3.0,3.0,5.0,13,2,0,attributes,shape:constant;shading:constant;orientation:outward;size:constant;number:diag_ne
+C5E4,Two Relations,Orientation and Number,C5E4,5,0.5,3.0,4.0,4.0,3.0,5.0,4.0,3.0,4.0,14,2,0,attributes,shape:constant;shading:constant;orientation:outward;size:constant;number:diag_se
+D1E2,Two Relations,Size and Number,D1E2,3,1.0,3.0,3.0,5.0,3.0,3.0,3.0,3.0,4.0,8,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:rows;number:columns
+D1E3,Two Relations,Size and Number,D1E3,2,0.75,3.0,5.0,4.0,3.0,4.0,4.0,3.0,4.0,9,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:rows;number:diag_ne
+D1E4,Two Relations,Size and Number,D1E4,8,1.0,4.0,4.0,3.0,4.0,3.0,4.0,3.0,5.0,10,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:rows;number:diag_se
+D1E5,Two Relations,Size and Number,D1E5,6,1.0,3.0,3.0,4.0,4.0,3.0,5.0,4.0,3.0,11,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:rows;number:outward
+D2E1,Two Relations,Size and Number,D2E1,5,1.0,3.0,3.0,2.0,2.0,4.0,2.0,3.0,3.0,19,2,1,attributes,shape:None;shading:constant;orientation:constant;size:columns;number:rows
+D2E3,Two Relations,Size and Number,D2E3,6,0.75,4.0,4.0,3.0,3.0,4.0,5.0,4.0,4.0,10,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:columns;number:diag_ne
+D2E4,Two Relations,Size and Number,D2E4,8,0.0,3.0,3.0,3.0,4.0,4.0,3.0,4.0,5.0,11,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:columns;number:diag_se
+D2E5,Two Relations,Size and Number,D2E5,7,0.5,4.0,3.0,4.0,4.0,4.0,3.0,5.0,3.0,12,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:columns;number:outward
+D3E1,Two Relations,Size and Number,D3E1,3,0.5,3.0,4.0,5.0,4.0,3.0,4.0,4.0,3.0,9,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_ne;number:rows
+D3E2,Two Relations,Size and Number,D3E2,1,1.0,5.0,4.0,4.0,3.0,4.0,4.0,3.0,3.0,10,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_ne;number:columns
+D3E4,Two Relations,Size and Number,D3E4,5,0.0,3.0,4.0,3.0,3.0,5.0,3.0,3.0,3.0,12,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_ne;number:diag_se
+D3E5,Two Relations,Size and Number,D3E5,4,0.75,4.0,3.0,3.0,5.0,3.0,4.0,4.0,4.0,13,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_ne;number:outward
+D4E1,Two Relations,Size and Number,D4E1,4,0.5,3.0,4.0,4.0,5.0,4.0,4.0,3.0,3.0,10,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_se;number:rows
+D4E2,Two Relations,Size and Number,D4E2,7,0.0,4.0,3.0,4.0,3.0,4.0,3.0,5.0,4.0,11,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_se;number:columns
+D4E3,Two Relations,Size and Number,D4E3,1,0.5,5.0,3.0,4.0,4.0,4.0,4.0,3.0,4.0,12,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_se;number:diag_ne
+D4E5,Two Relations,Size and Number,D4E5,1,0.75,5.0,3.0,3.0,4.0,3.0,3.0,4.0,3.0,14,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_se;number:outward
+D5E1,Two Relations,Size and Number,D5E1,5,0.75,3.0,3.0,3.0,3.0,5.0,4.0,4.0,3.0,11,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:outward;number:rows
+D5E2,Two Relations,Size and Number,D5E2,7,0.75,3.0,3.0,4.0,4.0,3.0,3.0,4.0,2.0,12,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:outward;number:columns
+D5E3,Two Relations,Size and Number,D5E3,2,0.25,4.0,5.0,3.0,3.0,4.0,4.0,3.0,3.0,13,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:outward;number:diag_ne
+D5E4,Two Relations,Size and Number,D5E4,8,0.75,4.0,3.0,3.0,4.0,3.0,3.0,3.0,4.0,14,2,0,attributes,shape:constant;shading:constant;orientation:constant;size:outward;number:diag_se
+A3B1C2_1,Three Relations,Shape,A3B1C2,4,0.75,4.0,3.0,4.0,5.0,4.0,2.0,2.0,3.0,11,3,0,attributes,shape:diag_ne;shading:rows;orientation:columns;size:constant;number:constant
+A3B1C2_2,Three Relations,Shape,A3B1C2,8,1.0,2.0,4.0,4.0,3.0,3.0,3.0,3.0,5.0,11,3,0,attributes,shape:diag_ne;shading:rows;orientation:columns;size:constant;number:constant
+A3B1E2,Three Relations,Shape,A3B1E2,6,1.0,3.0,4.0,4.0,3.0,2.0,5.0,3.0,4.0,11,3,0,attributes,shape:diag_ne;shading:rows;orientation:constant;size:constant;number:columns
+A3B2C1,Three Relations,Shape,A3B2C1,8,0.0,2.0,4.0,5.0,4.0,3.0,3.0,4.0,5.0,11,3,0,attributes,shape:diag_ne;shading:columns;orientation:rows;size:constant;number:constant
+A3B2D1_1,Three Relations,Shape,A3B2D1,2,0.5,4.0,4.0,3.0,2.0,2.0,2.0,3.0,4.0,21,2,1,attributes,shape:diag_ne;shading:columns;orientation:constant;size:None;number:constant
+A3B2D1_2,Three Relations,Shape,A3B2D1,7,0.75,3.0,3.0,3.0,3.0,2.0,4.0,5.0,4.0,11,3,0,attributes,shape:diag_ne;shading:columns;orientation:constant;size:rows;number:constant
+A3C1E2_1,Three Relations,Shape,A3C1E2,4,0.75,4.0,3.0,3.0,5.0,3.0,3.0,3.0,5.0,11,3,0,attributes,shape:diag_ne;shading:constant;orientation:rows;size:constant;number:columns
+A3C1E2_2,Three Relations,Shape,A3C1E2,8,0.75,3.0,2.0,4.0,3.0,3.0,2.0,4.0,5.0,11,3,0,attributes,shape:diag_ne;shading:constant;orientation:rows;size:constant;number:columns
+A3C2D1,Three Relations,Shape,A3C2D1,7,0.5,4.0,3.0,3.0,3.0,4.0,3.0,5.0,3.0,11,3,0,attributes,shape:diag_ne;shading:constant;orientation:columns;size:rows;number:constant
+A3D2E1,Three Relations,Shape,A3D2E1,5,0.25,3.0,3.0,2.0,2.0,4.0,2.0,4.0,3.0,20,2,1,attributes,shape:diag_ne;shading:constant;orientation:constant;size:None;number:rows
+A4B1C2,Three Relations,Shape,A4B1C2,7,0.75,3.0,2.0,5.0,3.0,3.0,4.0,5.0,2.0,12,3,0,attributes,shape:diag_se;shading:rows;orientation:columns;size:constant;number:constant
+A4B1D2,Three Relations,Shape,A4B1D2,3,0.5,3.0,3.0,4.0,2.0,4.0,4.0,1.0,2.0,25,3,1,attributes,shape:diag_se;shading:rows;orientation:diag_se;size:None;number:constant
+A4B2C1,Three Relations,Shape,A4B2C1,1,1.0,5.0,3.0,4.0,2.0,5.0,2.0,3.0,4.0,12,3,0,attributes,shape:diag_se;shading:columns;orientation:rows;size:constant;number:constant
+A4B2E1_1,Three Relations,Shape,A4B2E1,5,1.0,1.0,3.0,1.0,2.0,5.0,1.0,4.0,3.0,16,4,0,attributes,shape:diag_se;shading:columns;orientation:constant;size:diag_se;number:rows
+A4B2E1_2,Three Relations,Shape,A4B2E1,5,1.0,3.0,4.0,3.0,4.0,5.0,2.0,3.0,3.0,12,3,0,attributes,shape:diag_se;shading:columns;orientation:constant;size:constant;number:rows
+A4C1D2_1,Three Relations,Shape,A4C1D2,2,0.5,2.0,5.0,3.0,3.0,3.0,2.0,3.0,4.0,12,3,0,attributes,shape:diag_se;shading:constant;orientation:rows;size:columns;number:constant
+A4C1D2_2,Three Relations,Shape,A4C1D2,8,0.75,3.0,4.0,3.0,4.0,4.0,2.0,3.0,5.0,12,3,0,attributes,shape:diag_se;shading:constant;orientation:rows;size:columns;number:constant
+A4C2E1,Three Relations,Shape,A4C2E1,5,0.75,2.0,3.0,2.0,2.0,4.0,3.0,2.0,3.0,19,2,1,attributes,shape:None;shading:constant;orientation:columns;size:constant;number:rows
+A4D1E2_1,Three Relations,Shape,A4D1E2,4,0.75,3.0,3.0,2.0,5.0,4.0,3.0,2.0,2.0,12,3,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:rows;number:columns
+A4D1E2_2,Three Relations,Shape,A4D1E2,2,0.75,3.0,5.0,3.0,3.0,2.0,2.0,3.0,3.0,12,3,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:rows;number:columns
+A1B3D2,Three Relations,Shading,A1B3D2,5,1.0,3.0,4.0,3.0,2.0,5.0,3.0,3.0,4.0,11,3,0,attributes,shape:rows;shading:diag_ne;orientation:constant;size:columns;number:constant
+A1B3E2,Three Relations,Shading,A1B3E2,3,1.0,2.0,1.0,5.0,4.0,2.0,1.0,1.0,4.0,12,4,0,attributes,shape:rows;shading:diag_ne;orientation:constant;size:rows;number:columns
+A1B4C2,Three Relations,Shading,A1B4C2,8,1.0,2.0,2.0,5.0,2.0,2.0,3.0,4.0,5.0,12,3,0,attributes,shape:rows;shading:diag_se;orientation:columns;size:constant;number:constant
+A1B4E2,Three Relations,Shading,A1B4E2,2,0.5,3.0,5.0,3.0,3.0,4.0,2.0,3.0,4.0,12,3,0,attributes,shape:rows;shading:diag_se;orientation:constant;size:constant;number:columns
+A1B5D2,Three Relations,Shading,A1B5D2,5,0.75,2.0,3.0,4.0,2.0,5.0,4.0,3.0,4.0,13,3,0,attributes,shape:rows;shading:outward;orientation:constant;size:columns;number:constant
+A1B5E2,Three Relations,Shading,A1B5E2,4,0.75,2.0,4.0,3.0,5.0,3.0,3.0,4.0,4.0,13,3,0,attributes,shape:rows;shading:outward;orientation:constant;size:constant;number:columns
+A2B3C1,Three Relations,Shading,A2B3C1,4,1.0,4.0,3.0,4.0,5.0,5.0,3.0,3.0,2.0,11,3,0,attributes,shape:columns;shading:diag_ne;orientation:rows;size:constant;number:constant
+A2B4D1,Three Relations,Shading,A2B4D1,8,0.5,3.0,4.0,4.0,2.0,3.0,2.0,2.0,5.0,12,3,0,attributes,shape:columns;shading:diag_se;orientation:constant;size:rows;number:constant
+A2B4E1,Three Relations,Shading,A2B4E1,3,1.0,1.0,2.0,5.0,4.0,3.0,3.0,4.0,4.0,12,3,0,attributes,shape:columns;shading:diag_se;orientation:constant;size:constant;number:rows
+A2B5C1,Three Relations,Shading,A2B5C1,4,0.5,1.0,4.0,3.0,5.0,2.0,4.0,3.0,3.0,13,3,0,attributes,shape:columns;shading:outward;orientation:rows;size:constant;number:constant
+A2B5E1,Three Relations,Shading,A2B5E1,8,1.0,4.0,3.0,4.0,3.0,4.0,2.0,2.0,5.0,13,3,0,attributes,shape:columns;shading:outward;orientation:constant;size:constant;number:rows
+B3C1E2,Three Relations,Shading,B3C1E2,2,1.0,3.0,5.0,3.0,3.0,2.0,2.0,4.0,4.0,11,3,0,attributes,shape:constant;shading:diag_ne;orientation:rows;size:constant;number:columns
+B3C2D1,Three Relations,Shading,B3C2D1,1,1.0,5.0,2.0,4.0,2.0,4.0,3.0,3.0,2.0,11,3,0,attributes,shape:constant;shading:diag_ne;orientation:columns;size:rows;number:constant
+B3D2E1,Three Relations,Shading,B3D2E1,5,0.25,4.0,2.0,4.0,3.0,5.0,2.0,3.0,3.0,11,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:columns;number:rows
+B4C1D2,Three Relations,Shading,B4C1D2,8,1.0,3.0,3.0,2.0,4.0,3.0,4.0,3.0,5.0,12,3,0,attributes,shape:constant;shading:diag_se;orientation:rows;size:columns;number:constant
+B4C2E1,Three Relations,Shading,B4C2E1,7,1.0,3.0,3.0,3.0,2.0,4.0,4.0,5.0,3.0,12,3,0,attributes,shape:constant;shading:diag_se;orientation:columns;size:constant;number:rows
+B4D1E2,Three Relations,Shading,B4D1E2,5,0.75,4.0,2.0,4.0,3.0,5.0,4.0,2.0,3.0,12,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:rows;number:columns
+B5C1E2,Three Relations,Shading,B5C1E2,6,1.0,4.0,2.0,2.0,3.0,3.0,5.0,4.0,2.0,13,3,0,attributes,shape:constant;shading:outward;orientation:rows;size:constant;number:columns
+B5C2D1,Three Relations,Shading,B5C2D1,2,0.25,3.0,5.0,3.0,4.0,2.0,3.0,2.0,4.0,13,3,0,attributes,shape:constant;shading:outward;orientation:columns;size:rows;number:constant
+B5D2E1,Three Relations,Shading,B5D2E1,7,0.5,2.0,3.0,2.0,4.0,2.0,3.0,5.0,4.0,13,3,0,attributes,shape:constant;shading:outward;orientation:constant;size:columns;number:rows
+A1B2C4,Three Relations,Orientation,A1B2C4,7,1.0,4.0,3.0,2.0,2.0,3.0,2.0,5.0,4.0,12,3,0,attributes,shape:rows;shading:columns;orientation:diag_se;size:constant;number:constant
+A1C3D2,Three Relations,Orientation,A1C3D2,7,1.0,2.0,2.0,3.0,3.0,2.0,2.0,5.0,3.0,11,3,0,attributes,shape:rows;shading:constant;orientation:diag_ne;size:columns;number:constant
+A1C4E2,Three Relations,Orientation,A1C4E2,5,0.75,3.0,3.0,4.0,4.0,5.0,3.0,2.0,3.0,12,3,0,attributes,shape:rows;shading:constant;orientation:diag_se;size:constant;number:columns
+A1C5D2,Three Relations,Orientation,A1C5D2,5,1.0,3.0,2.0,3.0,4.0,5.0,2.0,4.0,3.0,13,3,0,attributes,shape:rows;shading:constant;orientation:outward;size:columns;number:constant
+A2B1C3,Three Relations,Orientation,A2B1C3,5,0.75,2.0,4.0,4.0,3.0,5.0,3.0,4.0,2.0,11,3,0,attributes,shape:columns;shading:rows;orientation:diag_ne;size:constant;number:constant
+A2B1C5,Three Relations,Orientation,A2B1C5,3,0.5,2.0,3.0,4.0,3.0,4.0,2.0,5.0,3.0,13,3,0,attributes,shape:columns;shading:rows;orientation:outward;size:constant;number:constant
+A2C3E1,Three Relations,Orientation,A2C3E1,8,0.75,3.0,3.0,4.0,3.0,3.0,4.0,2.0,5.0,11,3,0,attributes,shape:columns;shading:constant;orientation:diag_ne;size:constant;number:rows
+A2C4D1,Three Relations,Orientation,A2C4D1,6,0.0,2.0,3.0,4.0,3.0,3.0,4.0,4.0,4.0,22,2,1,attributes,shape:columns;shading:constant;orientation:diag_se;size:None;number:constant
+A2C5E1,Three Relations,Orientation,A2C5E1,2,0.5,2.0,3.0,0.0,2.0,3.0,2.0,1.0,2.0,24,3,1,attributes,shape:None;shading:constant;orientation:outward;size:columns;number:rows
+B1C3D2,Three Relations,Orientation,B1C3D2,8,0.25,3.0,3.0,2.0,4.0,4.0,4.0,3.0,5.0,11,3,0,attributes,shape:constant;shading:rows;orientation:diag_ne;size:columns;number:constant
+B1C3E2,Three Relations,Orientation,B1C3E2,8,0.75,4.0,3.0,4.0,2.0,4.0,3.0,3.0,5.0,11,3,0,attributes,shape:constant;shading:rows;orientation:diag_ne;size:constant;number:columns
+B1C4E2,Three Relations,Orientation,B1C4E2,2,1.0,3.0,5.0,3.0,4.0,3.0,4.0,3.0,4.0,12,3,0,attributes,shape:constant;shading:rows;orientation:diag_se;size:constant;number:columns
+B1C5D2,Three Relations,Orientation,B1C5D2,5,0.75,4.0,3.0,4.0,3.0,5.0,3.0,3.0,4.0,13,3,0,attributes,shape:constant;shading:rows;orientation:outward;size:columns;number:constant
+B1C5E2,Three Relations,Orientation,B1C5E2,6,1.0,3.0,3.0,2.0,4.0,3.0,5.0,4.0,3.0,13,3,0,attributes,shape:constant;shading:rows;orientation:outward;size:constant;number:columns
+B2C4D1,Three Relations,Orientation,B2C4D1,4,1.0,4.0,4.0,2.0,5.0,3.0,4.0,4.0,4.0,12,3,0,attributes,shape:constant;shading:columns;orientation:diag_se;size:rows;number:constant
+B2C5E1,Three Relations,Orientation,B2C5E1,4,0.5,2.0,3.0,2.0,5.0,3.0,2.0,4.0,3.0,13,3,0,attributes,shape:constant;shading:columns;orientation:outward;size:constant;number:rows
+C3D1E2,Three Relations,Orientation,C3D1E2,2,1.0,2.0,5.0,4.0,3.0,3.0,4.0,3.0,2.0,11,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:rows;number:columns
+C3D2E1,Three Relations,Orientation,C3D2E1,3,1.0,3.0,4.0,5.0,3.0,3.0,4.0,3.0,2.0,11,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:columns;number:rows
+C4D1E2,Three Relations,Orientation,C4D1E2,4,0.75,3.0,2.0,3.0,5.0,4.0,2.0,3.0,3.0,12,3,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:rows;number:columns
+C5D2E1,Three Relations,Orientation,C5D2E1,1,1.0,5.0,2.0,3.0,4.0,2.0,4.0,2.0,2.0,13,3,0,attributes,shape:constant;shading:constant;orientation:outward;size:columns;number:rows
+A1B2D4,Three Relations,Size,A1B2D4,1,0.5,5.0,2.0,4.0,3.0,3.0,4.0,4.0,3.0,12,3,0,attributes,shape:rows;shading:columns;orientation:constant;size:diag_se;number:constant
+A1C2D4,Three Relations,Size,A1C2D4,5,0.5,3.0,4.0,2.0,4.0,5.0,3.0,3.0,3.0,12,3,0,attributes,shape:rows;shading:constant;orientation:columns;size:diag_se;number:constant
+A1D3E2,Three Relations,Size,A1D3E2,1,0.75,5.0,2.0,3.0,2.0,3.0,4.0,3.0,3.0,11,3,0,attributes,shape:rows;shading:constant;orientation:constant;size:diag_ne;number:columns
+A1D4E2,Three Relations,Size,A1D4E2,4,1.0,3.0,4.0,3.0,5.0,4.0,3.0,3.0,2.0,12,3,0,attributes,shape:rows;shading:constant;orientation:constant;size:diag_se;number:columns
+A1D5E2,Three Relations,Size,A1D5E2,3,0.5,2.0,2.0,3.0,2.0,2.0,1.0,1.0,3.0,24,2,2,attributes,shape:rows;shading:None;orientation:constant;size:None;number:columns
+A2B1D3,Three Relations,Size,A2B1D3,4,0.75,4.0,3.0,2.0,5.0,3.0,4.0,4.0,3.0,11,3,0,attributes,shape:columns;shading:rows;orientation:constant;size:diag_ne;number:constant
+A2B1D5,Three Relations,Size,A2B1D5,8,1.0,3.0,2.0,3.0,4.0,3.0,3.0,4.0,5.0,13,3,0,attributes,shape:columns;shading:rows;orientation:constant;size:outward;number:constant
+A2C1D3,Three Relations,Size,A2C1D3,6,0.25,2.0,4.0,4.0,4.0,2.0,5.0,4.0,4.0,11,3,0,attributes,shape:columns;shading:constant;orientation:rows;size:diag_ne;number:constant
+A2C1D5,Three Relations,Size,A2C1D5,5,0.25,3.0,2.0,1.0,4.0,4.0,3.0,3.0,1.0,15,4,0,attributes,shape:columns;shading:columns;orientation:rows;size:outward;number:constant
+A2D3E1,Three Relations,Size,A2D3E1,5,0.5,4.0,2.0,3.0,2.0,5.0,3.0,4.0,3.0,11,3,0,attributes,shape:columns;shading:constant;orientation:constant;size:diag_ne;number:rows
+A2D4E1,Three Relations,Size,A2D4E1,6,0.75,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,15,1,0,figures,logic:AND:rows
+B1C2D3,Three Relations,Size,B1C2D3,2,0.75,2.0,5.0,4.0,3.0,4.0,4.0,3.0,3.0,11,3,0,attributes,shape:constant;shading:rows;orientation:columns;size:diag_ne;number:constant
+B1C2D5,Three Relations,Size,B1C2D5,8,0.0,2.0,4.0,3.0,3.0,3.0,3.0,4.0,5.0,13,3,0,attributes,shape:constant;shading:rows;orientation:columns;size:outward;number:constant
+B1D4E2,Three Relations,Size,B1D4E2,5,1.0,3.0,4.0,3.0,3.0,5.0,3.0,3.0,3.0,12,3,0,attributes,shape:constant;shading:rows;orientation:constant;size:diag_se;number:columns
+B2C1D4,Three Relations,Size,B2C1D4,3,0.5,2.0,3.0,5.0,3.0,4.0,4.0,4.0,4.0,12,3,0,attributes,shape:constant;shading:columns;orientation:rows;size:diag_se;number:constant
+B2D3E1,Three Relations,Size,B2D3E1,4,0.75,3.0,4.0,3.0,5.0,3.0,4.0,4.0,3.0,11,3,0,attributes,shape:constant;shading:columns;orientation:constant;size:diag_ne;number:rows
+B2D5E1,Three Relations,Size,B2D5E1,8,0.75,2.0,4.0,3.0,2.0,4.0,3.0,4.0,5.0,13,3,0,attributes,shape:constant;shading:columns;orientation:constant;size:outward;number:rows
+C1D3E2,Three Relations,Size,C1D3E2,7,0.5,4.0,3.0,3.0,3.0,3.0,3.0,5.0,2.0,11,3,0,attributes,shape:constant;shading:constant;orientation:rows;size:diag_ne;number:columns
+C1D5E2,Three Relations,Size,C1D5E2,8,0.5,2.0,2.0,4.0,3.0,2.0,3.0,2.0,5.0,13,3,0,attributes,shape:constant;shading:constant;orientation:rows;size:outward;number:columns
+C2D4E1,Three Relations,Size,C2D4E1,2,1.0,4.0,5.0,2.0,3.0,3.0,2.0,2.0,3.0,12,3,0,attributes,shape:constant;shading:constant;orientation:columns;size:diag_se;number:rows
+A1B2E3,Three Relations,Number,A1B2E3,2,1.0,3.0,5.0,1.0,3.0,1.0,4.0,2.0,4.0,12,4,0,attributes,shape:rows;shading:columns;orientation:constant;size:rows;number:diag_ne
+A1B2E5,Three Relations,Number,A1B2E5,4,0.75,2.0,4.0,4.0,5.0,4.0,3.0,2.0,2.0,13,3,0,attributes,shape:rows;shading:columns;orientation:constant;size:constant;number:outward
+A1C2E4,Three Relations,Number,A1C2E4,5,0.5,4.0,3.0,3.0,2.0,5.0,3.0,4.0,3.0,12,3,0,attributes,shape:rows;shading:constant;orientation:columns;size:constant;number:diag_se
+A1D2E4,Three Relations,Number,A1D2E4,3,1.0,3.0,4.0,5.0,3.0,4.0,3.0,3.0,2.0,12,3,0,attributes,shape:rows;shading:constant;orientation:constant;size:columns;number:diag_se
+A2B1E4,Three Relations,Number,A2B1E4,8,1.0,3.0,4.0,3.0,4.0,4.0,4.0,3.0,5.0,12,3,0,attributes,shape:columns;shading:rows;orientation:constant;size:constant;number:diag_se
+A2C1E3,Three Relations,Number,A2C1E3,5,0.75,2.0,5.0,2.0,4.0,5.0,4.0,2.0,4.0,13,4,0,attributes,shape:columns;shading:columns;orientation:rows;size:constant;number:diag_ne
+A2C1E5,Three Relations,Number,A2C1E5,7,1.0,4.0,4.0,3.0,4.0,2.0,4.0,5.0,3.0,13,3,0,attributes,shape:columns;shading:constant;orientation:rows;size:constant;number:outward
+A2D1E3,Three Relations,Number,A2D1E3,6,0.5,3.0,4.0,3.0,4.0,3.0,5.0,2.0,4.0,11,3,0,attributes,shape:columns;shading:constant;orientation:constant;size:rows;number:diag_ne
+A2D1E5,Three Relations,Number,A2D1E5,4,0.75,4.0,4.0,3.0,5.0,3.0,3.0,4.0,3.0,13,3,0,attributes,shape:columns;shading:constant;orientation:constant;size:rows;number:outward
+B1C2E3,Three Relations,Number,B1C2E3,1,1.0,5.0,3.0,2.0,3.0,4.0,4.0,4.0,3.0,11,3,0,attributes,shape:constant;shading:rows;orientation:columns;size:constant;number:diag_ne
+B1C2E4,Three Relations,Number,B1C2E4,8,1.0,3.0,3.0,3.0,4.0,3.0,2.0,3.0,5.0,12,3,0,attributes,shape:constant;shading:rows;orientation:columns;size:constant;number:diag_se
+B1C2E5,Three Relations,Number,B1C2E5,1,0.5,5.0,4.0,3.0,2.0,3.0,4.0,3.0,4.0,13,3,0,attributes,shape:constant;shading:rows;orientation:columns;size:constant;number:outward
+B1D2E4,Three Relations,Number,B1D2E4,7,1.0,3.0,3.0,3.0,3.0,3.0,2.0,4.0,3.0,21,2,1,attributes,shape:constant;shading:rows;orientation:constant;size:None;number:diag_se
+B2C1E4,Three Relations,Number,B2C1E4,6,0.5,3.0,4.0,4.0,4.0,3.0,5.0,3.0,3.0,12,3,0,attributes,shape:constant;shading:columns;orientation:rows;size:constant;number:diag_se
+B2C1E5,Three Relations,Number,B2C1E5,5,1.0,3.0,3.0,2.0,4.0,5.0,3.0,2.0,2.0,13,3,0,attributes,shape:constant;shading:columns;orientation:rows;size:constant;number:outward
+B2D1E3,Three Relations,Number,B2D1E3,3,1.0,4.0,3.0,5.0,3.0,3.0,3.0,4.0,3.0,11,3,0,attributes,shape:constant;shading:columns;orientation:constant;size:rows;number:diag_ne
+B2D1E5,Three Relations,Number,B2D1E5,6,0.5,4.0,3.0,3.0,3.0,3.0,5.0,4.0,4.0,13,3,0,attributes,shape:constant;shading:columns;orientation:constant;size:rows;number:outward
+C1D2E3,Three Relations,Number,C1D2E3,5,1.0,3.0,4.0,4.0,2.0,5.0,3.0,2.0,3.0,11,3,0,attributes,shape:constant;shading:constant;orientation:rows;size:columns;number:diag_ne
+C1D2E5,Three Relations,Number,C1D2E5,2,0.75,2.0,5.0,3.0,2.0,3.0,4.0,1.0,2.0,13,3,0,attributes,shape:constant;shading:constant;orientation:rows;size:columns;number:outward
+C2D1E4,Three Relations,Number,C2D1E4,8,1.0,2.0,4.0,3.0,4.0,2.0,3.0,3.0,5.0,12,3,0,attributes,shape:constant;shading:constant;orientation:columns;size:rows;number:diag_se
+A3B4C1,Three Relations,Shape and Shading,A3B4C1,6,1.0,2.0,4.0,4.0,4.0,3.0,5.0,4.0,4.0,13,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:rows;size:constant;number:constant
+A3B4C2,Three Relations,Shape and Shading,A3B4C2,5,1.0,2.0,2.0,5.0,3.0,5.0,3.0,4.0,4.0,14,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:columns;size:constant;number:constant
+A3B4D1,Three Relations,Shape and Shading,A3B4D1,3,0.75,3.0,3.0,5.0,2.0,4.0,3.0,4.0,2.0,13,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:rows;number:constant
+A3B4D2,Three Relations,Shape and Shading,A3B4D2,8,0.5,4.0,4.0,3.0,2.0,4.0,4.0,4.0,5.0,14,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:columns;number:constant
+A3B4E1,Three Relations,Shape and Shading,A3B4E1,1,0.5,5.0,4.0,3.0,2.0,3.0,2.0,4.0,4.0,13,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:constant;number:rows
+A3B4E2,Three Relations,Shape and Shading,A3B4E2,5,0.5,3.0,2.0,3.0,3.0,5.0,4.0,4.0,3.0,14,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:constant;number:columns
+A3B5C1,Three Relations,Shape and Shading,A3B5C1,5,0.0,3.0,3.0,2.0,3.0,5.0,2.0,3.0,4.0,14,3,0,attributes,shape:diag_ne;shading:outward;orientation:rows;size:constant;number:constant
+A3B5C2,Three Relations,Shape and Shading,A3B5C2,6,0.25,2.0,2.0,4.0,4.0,2.0,5.0,4.0,3.0,15,3,0,attributes,shape:diag_ne;shading:outward;orientation:columns;size:constant;number:constant
+A3B5D1,Three Relations,Shape and Shading,A3B5D1,4,0.0,2.0,2.0,2.0,5.0,4.0,3.0,3.0,3.0,14,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:rows;number:constant
+A3B5D2,Three Relations,Shape and Shading,A3B5D2,4,0.0,4.0,2.0,3.0,5.0,3.0,4.0,4.0,2.0,15,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:columns;number:constant
+A3B5E1,Three Relations,Shape and Shading,A3B5E1,8,0.5,2.0,3.0,2.0,4.0,3.0,4.0,2.0,5.0,14,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:constant;number:rows
+A3B5E2,Three Relations,Shape and Shading,A3B5E2,8,0.75,2.0,4.0,2.0,4.0,2.0,4.0,3.0,5.0,15,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:constant;number:columns
+A4B3C1,Three Relations,Shape and Shading,A4B3C1,1,1.0,5.0,3.0,2.0,3.0,4.0,3.0,2.0,4.0,13,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:rows;size:constant;number:constant
+A4B3C2,Three Relations,Shape and Shading,A4B3C2,7,0.5,3.0,2.0,3.0,3.0,4.0,5.0,5.0,2.0,14,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:columns;size:constant;number:constant
+A4B3D1,Three Relations,Shape and Shading,A4B3D1,2,0.5,3.0,5.0,3.0,4.0,2.0,3.0,4.0,2.0,13,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:rows;number:constant
+A4B3E1,Three Relations,Shape and Shading,A4B3E1,7,1.0,3.0,4.0,3.0,3.0,4.0,3.0,5.0,3.0,13,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:constant;number:rows
+A4B5C1,Three Relations,Shape and Shading,A4B5C1,2,0.25,4.0,5.0,2.0,3.0,2.0,4.0,3.0,5.0,15,3,0,attributes,shape:diag_se;shading:outward;orientation:rows;size:constant;number:constant
+A4B5C2,Three Relations,Shape and Shading,A4B5C2,6,0.25,2.0,2.0,3.0,4.0,3.0,5.0,3.0,4.0,16,3,0,attributes,shape:diag_se;shading:outward;orientation:columns;size:constant;number:constant
+A4B5D2,Three Relations,Shape and Shading,A4B5D2,3,0.0,3.0,2.0,5.0,2.0,3.0,2.0,4.0,3.0,16,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:columns;number:constant
+A4B5E2,Three Relations,Shape and Shading,A4B5E2,6,0.75,2.0,3.0,2.0,2.0,2.0,5.0,4.0,4.0,16,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:constant;number:columns
+A3B1C4,Three Relations,Shape and Orientation,A3B1C4,3,0.5,3.0,4.0,5.0,4.0,2.0,5.0,3.0,2.0,13,3,0,attributes,shape:diag_ne;shading:rows;orientation:diag_se;size:constant;number:constant
+A3B1C5,Three Relations,Shape and Orientation,A3B1C5,6,0.0,2.0,4.0,3.0,5.0,3.0,4.0,3.0,3.0,14,3,0,attributes,shape:diag_ne;shading:rows;orientation:outward;size:constant;number:constant
+A3B2C4,Three Relations,Shape and Orientation,A3B2C4,8,0.75,4.0,3.0,4.0,2.0,5.0,3.0,3.0,5.0,14,3,0,attributes,shape:diag_ne;shading:columns;orientation:diag_se;size:constant;number:constant
+A3B2C5,Three Relations,Shape and Orientation,A3B2C5,2,0.0,4.0,5.0,5.0,4.0,3.0,3.0,3.0,2.0,15,3,0,attributes,shape:diag_ne;shading:columns;orientation:outward;size:constant;number:constant
+A3C4D1,Three Relations,Shape and Orientation,A3C4D1,1,1.0,5.0,2.0,4.0,4.0,4.0,3.0,3.0,3.0,13,3,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:rows;number:constant
+A3C4D2,Three Relations,Shape and Orientation,A3C4D2,7,0.75,2.0,4.0,4.0,2.0,3.0,2.0,4.0,3.0,23,2,1,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:None;number:constant
+A3C4E1,Three Relations,Shape and Orientation,A3C4E1,7,0.75,3.0,2.0,3.0,2.0,4.0,5.0,5.0,3.0,13,3,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:constant;number:rows
+A3C5D1,Three Relations,Shape and Orientation,A3C5D1,2,0.0,4.0,5.0,4.0,2.0,2.0,4.0,3.0,2.0,14,3,0,attributes,shape:diag_ne;shading:constant;orientation:outward;size:rows;number:constant
+A3C5D2,Three Relations,Shape and Orientation,A3C5D2,6,0.25,3.0,3.0,4.0,3.0,4.0,4.0,3.0,3.0,15,3,0,attributes,shape:diag_ne;shading:constant;orientation:outward;size:columns;number:constant
+A3C5E1,Three Relations,Shape and Orientation,A3C5E1,4,0.25,3.0,4.0,3.0,4.0,2.0,2.0,2.0,4.0,20,2,1,attributes,shape:diag_ne;shading:constant;orientation:None;size:constant;number:rows
+A3C5E2,Three Relations,Shape and Orientation,A3C5E2,4,0.25,3.0,3.0,4.0,3.0,3.0,3.0,2.0,2.0,22,2,1,attributes,shape:None;shading:constant;orientation:outward;size:constant;number:rows
+A4B1C3,Three Relations,Shape and Orientation,A4B1C3,6,1.0,2.0,3.0,3.0,3.0,4.0,5.0,2.0,3.0,13,3,0,attributes,shape:diag_se;shading:rows;orientation:diag_ne;size:constant;number:constant
+A4B1C5,Three Relations,Shape and Orientation,A4B1C5,5,0.5,2.0,2.0,2.0,4.0,5.0,4.0,2.0,2.0,15,3,0,attributes,shape:diag_se;shading:rows;orientation:outward;size:constant;number:constant
+A4B2C3,Three Relations,Shape and Orientation,A4B2C3,5,0.75,3.0,2.0,4.0,4.0,5.0,3.0,4.0,2.0,14,3,0,attributes,shape:diag_se;shading:columns;orientation:diag_ne;size:constant;number:constant
+A4B2C5,Three Relations,Shape and Orientation,A4B2C5,6,0.5,4.0,1.0,2.0,2.0,3.0,4.0,4.0,2.0,16,3,0,attributes,shape:diag_se;shading:columns;orientation:outward;size:constant;number:constant
+A4C3D1,Three Relations,Shape and Orientation,A4C3D1,1,0.75,5.0,2.0,3.0,3.0,2.0,3.0,2.0,2.0,13,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:rows;number:constant
+A4C3D2,Three Relations,Shape and Orientation,A4C3D2,5,0.75,2.0,3.0,4.0,1.0,5.0,1.0,1.0,3.0,18,4,0,attributes,shape:diag_se;shading:diag_se;orientation:diag_ne;size:columns;number:constant
+A4C3E1,Three Relations,Shape and Orientation,A4C3E1,2,0.75,3.0,5.0,3.0,2.0,1.0,4.0,2.0,3.0,13,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:constant;number:rows
+A4C5D2,Three Relations,Shape and Orientation,A4C5D2,8,0.75,2.0,5.0,4.0,2.0,3.0,4.0,2.0,5.0,16,3,0,attributes,shape:diag_se;shading:constant;orientation:outward;size:columns;number:constant
+A4C5E2,Three Relations,Shape and Orientation,A4C5E2,3,1.0,2.0,1.0,5.0,4.0,0.0,4.0,5.0,4.0,20,4,0,attributes,shape:diag_se;shading:diag_se;orientation:outward;size:constant;number:columns
+A3B1D4,Three Relations,Shape and Size,A3B1D4,1,0.75,5.0,2.0,3.0,3.0,4.0,4.0,3.0,3.0,13,3,0,attributes,shape:diag_ne;shading:rows;orientation:constant;size:diag_se;number:constant
+A3B1D5,Three Relations,Shape and Size,A3B1D5,2,0.75,2.0,5.0,3.0,4.0,2.0,4.0,2.0,2.0,14,3,0,attributes,shape:diag_ne;shading:rows;orientation:constant;size:outward;number:constant
+A3B2D4,Three Relations,Shape and Size,A3B2D4,7,0.75,4.0,4.0,3.0,2.0,2.0,3.0,5.0,4.0,14,3,0,attributes,shape:diag_ne;shading:columns;orientation:constant;size:diag_se;number:constant
+A3B2D5,Three Relations,Shape and Size,A3B2D5,6,0.25,2.0,4.0,2.0,4.0,2.0,4.0,2.0,3.0,21,2,1,attributes,shape:diag_ne;shading:columns;orientation:constant;size:None;number:constant
+A3C1D4,Three Relations,Shape and Size,A3C1D4,6,0.5,4.0,4.0,2.0,1.0,2.0,5.0,4.0,3.0,16,4,0,attributes,shape:diag_ne;shading:diag_ne;orientation:rows;size:diag_se;number:constant
+A3C1D5,Three Relations,Shape and Size,A3C1D5,5,0.75,3.0,3.0,3.0,4.0,4.0,3.0,2.0,3.0,20,2,1,attributes,shape:diag_ne;shading:constant;orientation:rows;size:None;number:constant
+A3C2D4,Three Relations,Shape and Size,A3C2D4,5,0.25,3.0,3.0,4.0,2.0,5.0,3.0,4.0,2.0,14,3,0,attributes,shape:diag_ne;shading:constant;orientation:columns;size:diag_se;number:constant
+A3C2D5,Three Relations,Shape and Size,A3C2D5,6,0.0,4.0,2.0,4.0,3.0,3.0,4.0,3.0,3.0,21,2,1,attributes,shape:diag_ne;shading:constant;orientation:columns;size:None;number:constant
+A3D4E1,Three Relations,Shape and Size,A3D4E1,2,0.25,3.0,5.0,3.0,2.0,3.0,2.0,4.0,3.0,13,3,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:diag_se;number:rows
+A3D5E2,Three Relations,Shape and Size,A3D5E2,3,0.25,2.0,3.0,5.0,2.0,2.0,3.0,2.0,4.0,15,3,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:outward;number:columns
+A4B1D3,Three Relations,Shape and Size,A4B1D3,1,0.25,4.0,3.0,2.0,3.0,4.0,3.0,4.0,2.0,21,2,1,attributes,shape:diag_se;shading:rows;orientation:constant;size:None;number:constant
+A4B1D5,Three Relations,Shape and Size,A4B1D5,6,0.75,4.0,3.0,2.0,3.0,3.0,5.0,2.0,4.0,15,3,0,attributes,shape:diag_se;shading:rows;orientation:constant;size:outward;number:constant
+A4B2D3,Three Relations,Shape and Size,A4B2D3,7,0.5,3.0,4.0,4.0,3.0,3.0,3.0,5.0,4.0,14,3,0,attributes,shape:diag_se;shading:columns;orientation:constant;size:diag_ne;number:constant
+A4B2D5,Three Relations,Shape and Size,A4B2D5,2,0.25,4.0,5.0,3.0,2.0,4.0,2.0,3.0,3.0,16,3,0,attributes,shape:diag_se;shading:columns;orientation:constant;size:outward;number:constant
+A4C1D3,Three Relations,Shape and Size,A4C1D3,3,0.75,2.0,3.0,5.0,4.0,3.0,5.0,3.0,3.0,13,3,0,attributes,shape:diag_se;shading:constant;orientation:rows;size:diag_ne;number:constant
+A4C2D3,Three Relations,Shape and Size,A4C2D3,8,0.5,3.0,3.0,2.0,4.0,2.0,3.0,3.0,5.0,14,3,0,attributes,shape:diag_se;shading:constant;orientation:columns;size:diag_ne;number:constant
+A4C2D5,Three Relations,Shape and Size,A4C2D5,4,0.5,3.0,3.0,4.0,4.0,3.0,4.0,3.0,2.0,22,2,1,attributes,shape:diag_se;shading:constant;orientation:columns;size:None;number:constant
+A4D3E1,Three Relations,Shape and Size,A4D3E1,1,1.0,3.0,1.0,2.0,2.0,1.0,2.0,1.0,2.0,26,2,2,attributes,shape:None;shading:diag_se;orientation:constant;size:None;number:rows
+A4D3E2,Three Relations,Shape and Size,A4D3E2,8,0.75,3.0,3.0,4.0,2.0,2.0,2.0,3.0,5.0,14,3,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:diag_ne;number:columns
+A4D5E1,Three Relations,Shape and Size,A4D5E1,4,0.0,2.0,3.0,3.0,4.0,3.0,3.0,4.0,2.0,21,2,1,attributes,shape:diag_se;shading:constant;orientation:constant;size:None;number:rows
+A3B1E4,Three Relations,Shape and Number,A3B1E4,6,1.0,4.0,2.0,4.0,3.0,4.0,5.0,4.0,3.0,13,3,0,attributes,shape:diag_ne;shading:rows;orientation:constant;size:constant;number:diag_se
+A3B1E5,Three Relations,Shape and Number,A3B1E5,5,0.75,3.0,2.0,4.0,3.0,5.0,2.0,2.0,4.0,14,3,0,attributes,shape:diag_ne;shading:rows;orientation:constant;size:constant;number:outward
+A3B2E5,Three Relations,Shape and Number,A3B2E5,6,0.25,4.0,1.0,4.0,3.0,2.0,5.0,1.0,4.0,18,4,0,attributes,shape:diag_ne;shading:columns;orientation:constant;size:diag_ne;number:outward
+A3C1E4,Three Relations,Shape and Number,A3C1E4,1,0.5,4.0,3.0,2.0,3.0,1.0,2.0,2.0,2.0,27,4,1,attributes,shape:None;shading:diag_ne;orientation:rows;size:diag_ne;number:diag_se
+A3C1E5,Three Relations,Shape and Number,A3C1E5,6,0.5,2.0,2.0,3.0,4.0,4.0,5.0,4.0,5.0,14,3,0,attributes,shape:diag_ne;shading:constant;orientation:rows;size:constant;number:outward
+A3C2E4,Three Relations,Shape and Number,A3C2E4,7,0.75,3.0,4.0,3.0,3.0,4.0,2.0,5.0,3.0,14,3,0,attributes,shape:diag_ne;shading:constant;orientation:columns;size:constant;number:diag_se
+A3C2E5,Three Relations,Shape and Number,A3C2E5,2,0.25,2.0,5.0,4.0,3.0,4.0,3.0,3.0,2.0,15,3,0,attributes,shape:diag_ne;shading:constant;orientation:columns;size:constant;number:outward
+A3D1E4,Three Relations,Shape and Number,A3D1E4,1,1.0,5.0,3.0,4.0,4.0,3.0,3.0,2.0,4.0,13,3,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:rows;number:diag_se
+A3D2E4,Three Relations,Shape and Number,A3D2E4,5,0.0,4.0,4.0,2.0,3.0,4.0,1.0,3.0,1.0,26,3,1,attributes,shape:diag_ne;shading:diag_ne;orientation:constant;size:None;number:diag_se
+A3D2E5,Three Relations,Shape and Number,A3D2E5,8,0.5,2.0,2.0,2.0,2.0,2.0,2.0,2.0,3.0,26,1,2,attributes,shape:None;shading:constant;orientation:constant;size:None;number:outward
+A4B1E3,Three Relations,Shape and Number,A4B1E3,1,1.0,5.0,3.0,3.0,2.0,3.0,2.0,4.0,3.0,13,3,0,attributes,shape:diag_se;shading:rows;orientation:constant;size:constant;number:diag_ne
+A4B1E5,Three Relations,Shape and Number,A4B1E5,3,0.5,2.0,3.0,5.0,3.0,3.0,3.0,4.0,4.0,15,3,0,attributes,shape:diag_se;shading:rows;orientation:constant;size:constant;number:outward
+A4B2E3,Three Relations,Shape and Number,A4B2E3,7,0.75,2.0,4.0,3.0,3.0,2.0,3.0,5.0,4.0,14,3,0,attributes,shape:diag_se;shading:columns;orientation:constant;size:constant;number:diag_ne
+A4B2E5,Three Relations,Shape and Number,A4B2E5,6,0.75,4.0,1.0,3.0,4.0,2.0,5.0,3.0,4.0,20,4,0,attributes,shape:diag_se;shading:columns;orientation:constant;size:diag_se;number:outward
+A4C1E3,Three Relations,Shape and Number,A4C1E3,2,0.75,3.0,4.0,2.0,3.0,3.0,3.0,3.0,3.0,20,2,1,attributes,shape:None;shading:constant;orientation:rows;size:constant;number:diag_ne
+A4C2E5,Three Relations,Shape and Number,A4C2E5,6,0.5,4.0,3.0,3.0,4.0,2.0,5.0,2.0,2.0,16,3,0,attributes,shape:diag_se;shading:constant;orientation:columns;size:constant;number:outward
+A4D1E3,Three Relations,Shape and Number,A4D1E3,3,0.5,1.0,4.0,5.0,2.0,1.0,3.0,2.0,2.0,17,4,0,attributes,shape:diag_se;shading:diag_se;orientation:constant;size:rows;number:diag_ne
+A4D1E5,Three Relations,Shape and Number,A4D1E5,2,0.75,2.0,4.0,2.0,3.0,3.0,2.0,2.0,3.0,25,2,1,attributes,shape:diag_se;shading:constant;orientation:constant;size:None;number:outward
+A4D2E3,Three Relations,Shape and Number,A4D2E3,4,1.0,3.0,3.0,3.0,4.0,4.0,3.0,4.0,3.0,23,2,1,attributes,shape:diag_se;shading:constant;orientation:constant;size:None;number:diag_ne
+A4D2E5,Three Relations,Shape and Number,A4D2E5,8,0.75,2.0,1.0,2.0,2.0,2.0,2.0,2.0,3.0,30,2,2,attributes,shape:None;shading:diag_se;orientation:constant;size:None;number:outward
+A1B3C5,Three Relations,Shading and Orientation,A1B3C5,6,0.75,4.0,3.0,2.0,4.0,3.0,5.0,2.0,4.0,14,3,0,attributes,shape:rows;shading:diag_ne;orientation:outward;size:constant;number:constant
+A1B4C5,Three Relations,Shading and Orientation,A1B4C5,5,0.75,2.0,3.0,2.0,4.0,5.0,4.0,3.0,3.0,15,3,0,attributes,shape:rows;shading:diag_se;orientation:outward;size:constant;number:constant
+A1B5C4,Three Relations,Shading and Orientation,A1B5C4,3,0.0,2.0,3.0,5.0,2.0,4.0,5.0,3.0,3.0,15,3,0,attributes,shape:rows;shading:outward;orientation:diag_se;size:constant;number:constant
+A2B3C4,Three Relations,Shading and Orientation,A2B3C4,7,1.0,4.0,3.0,2.0,1.0,4.0,4.0,5.0,3.0,14,3,0,attributes,shape:columns;shading:diag_ne;orientation:diag_se;size:constant;number:constant
+A2B4C3,Three Relations,Shading and Orientation,A2B4C3,5,1.0,3.0,2.0,4.0,4.0,5.0,3.0,4.0,4.0,14,3,0,attributes,shape:columns;shading:diag_se;orientation:diag_ne;size:constant;number:constant
+A2B5C3,Three Relations,Shading and Orientation,A2B5C3,2,0.5,3.0,5.0,4.0,3.0,2.0,4.0,2.0,3.0,15,3,0,attributes,shape:columns;shading:outward;orientation:diag_ne;size:constant;number:constant
+B3C4D1,Three Relations,Shading and Orientation,B3C4D1,1,0.5,5.0,4.0,3.0,2.0,3.0,3.0,4.0,2.0,13,3,0,attributes,shape:constant;shading:diag_ne;orientation:diag_se;size:rows;number:constant
+B3C4E1,Three Relations,Shading and Orientation,B3C4E1,3,1.0,3.0,4.0,5.0,3.0,3.0,2.0,4.0,2.0,13,3,0,attributes,shape:constant;shading:diag_ne;orientation:diag_se;size:constant;number:rows
+B3C5D2,Three Relations,Shading and Orientation,B3C5D2,2,1.0,2.0,5.0,2.0,3.0,4.0,2.0,3.0,4.0,15,3,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:columns;number:constant
+B3C5E2,Three Relations,Shading and Orientation,B3C5E2,4,0.25,2.0,2.0,4.0,5.0,4.0,3.0,3.0,2.0,15,3,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:constant;number:columns
+B4C3D1,Three Relations,Shading and Orientation,B4C3D1,6,0.75,2.0,3.0,4.0,2.0,3.0,5.0,3.0,2.0,13,3,0,attributes,shape:constant;shading:diag_se;orientation:diag_ne;size:rows;number:constant
+B4C3E1,Three Relations,Shading and Orientation,B4C3E1,1,0.5,5.0,2.0,4.0,3.0,3.0,4.0,2.0,2.0,13,3,0,attributes,shape:constant;shading:diag_se;orientation:diag_ne;size:constant;number:rows
+B4C5D2,Three Relations,Shading and Orientation,B4C5D2,6,0.75,4.0,2.0,2.0,4.0,2.0,5.0,2.0,3.0,16,3,0,attributes,shape:constant;shading:diag_se;orientation:outward;size:columns;number:constant
+B4C5E2,Three Relations,Shading and Orientation,B4C5E2,8,0.0,2.0,3.0,2.0,4.0,4.0,2.0,3.0,5.0,16,3,0,attributes,shape:constant;shading:diag_se;orientation:outward;size:constant;number:columns
+B5C3D1,Three Relations,Shading and Orientation,B5C3D1,4,0.25,2.0,2.0,4.0,5.0,2.0,2.0,3.0,3.0,14,3,0,attributes,shape:constant;shading:outward;orientation:diag_ne;size:rows;number:constant
+B5C3D2,Three Relations,Shading and Orientation,B5C3D2,7,0.0,2.0,4.0,2.0,3.0,4.0,3.0,5.0,4.0,15,3,0,attributes,shape:constant;shading:outward;orientation:diag_ne;size:columns;number:constant
+B5C3E1,Three Relations,Shading and Orientation,B5C3E1,1,0.0,5.0,2.0,3.0,2.0,4.0,4.0,4.0,3.0,14,3,0,attributes,shape:constant;shading:outward;orientation:diag_ne;size:constant;number:rows
+B5C4D1,Three Relations,Shading and Orientation,B5C4D1,2,0.25,3.0,5.0,3.0,2.0,3.0,4.0,2.0,4.0,15,3,0,attributes,shape:constant;shading:outward;orientation:diag_se;size:rows;number:constant
+B5C4D2,Three Relations,Shading and Orientation,B5C4D2,6,0.5,2.0,3.0,3.0,2.0,2.0,5.0,4.0,3.0,16,3,0,attributes,shape:constant;shading:outward;orientation:diag_se;size:columns;number:constant
+B5C4E2,Three Relations,Shading and Orientation,B5C4E2,6,0.75,2.0,2.0,3.0,4.0,2.0,5.0,4.0,3.0,16,3,0,attributes,shape:constant;shading:outward;orientation:diag_se;size:constant;number:columns
+A1B3D5,Three Relations,Shading and Size,A1B3D5,6,0.75,3.0,2.0,2.0,3.0,3.0,4.0,2.0,3.0,24,2,1,attributes,shape:None;shading:diag_ne;orientation:constant;size:outward;number:constant
+A1B4D5,Three Relations,Shading and Size,A1B4D5,4,0.75,4.0,2.0,4.0,4.0,3.0,3.0,4.0,2.0,21,2,1,attributes,shape:rows;shading:diag_se;orientation:constant;size:None;number:constant
+A1B5D4,Three Relations,Shading and Size,A1B5D4,6,0.5,2.0,4.0,3.0,3.0,3.0,4.0,2.0,3.0,22,2,1,attributes,shape:rows;shading:outward;orientation:constant;size:None;number:constant
+A2B3D4,Three Relations,Shading and Size,A2B3D4,1,0.25,4.0,3.0,4.0,2.0,3.0,4.0,2.0,3.0,21,2,1,attributes,shape:columns;shading:diag_ne;orientation:constant;size:None;number:constant
+A2B4D3,Three Relations,Shading and Size,A2B4D3,3,0.25,4.0,3.0,5.0,3.0,3.0,4.0,4.0,4.0,14,3,0,attributes,shape:columns;shading:diag_se;orientation:constant;size:diag_ne;number:constant
+A2B5D3,Three Relations,Shading and Size,A2B5D3,1,0.25,5.0,2.0,3.0,4.0,3.0,3.0,2.0,4.0,15,3,0,attributes,shape:columns;shading:outward;orientation:constant;size:diag_ne;number:constant
+B3C1D4,Three Relations,Shading and Size,B3C1D4,4,0.25,2.0,3.0,2.0,5.0,2.0,4.0,4.0,4.0,13,3,0,attributes,shape:constant;shading:diag_ne;orientation:rows;size:diag_se;number:constant
+B3C2D4,Three Relations,Shading and Size,B3C2D4,7,0.75,2.0,4.0,4.0,2.0,2.0,4.0,5.0,4.0,14,3,0,attributes,shape:constant;shading:diag_ne;orientation:columns;size:diag_se;number:constant
+B3C2D5,Three Relations,Shading and Size,B3C2D5,6,0.5,2.0,2.0,2.0,4.0,4.0,5.0,3.0,4.0,15,3,0,attributes,shape:constant;shading:diag_ne;orientation:columns;size:outward;number:constant
+B3D4E2,Three Relations,Shading and Size,B3D4E2,2,0.5,3.0,5.0,3.0,2.0,2.0,4.0,3.0,4.0,14,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:diag_se;number:columns
+B3D5E1,Three Relations,Shading and Size,B3D5E1,3,0.0,2.0,3.0,5.0,3.0,2.0,2.0,4.0,4.0,14,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:outward;number:rows
+B4C1D3,Three Relations,Shading and Size,B4C1D3,1,0.75,5.0,2.0,3.0,4.0,3.0,3.0,3.0,4.0,13,3,0,attributes,shape:constant;shading:diag_se;orientation:rows;size:diag_ne;number:constant
+B4C2D5,Three Relations,Shading and Size,B4C2D5,2,0.75,2.0,5.0,4.0,2.0,2.0,3.0,2.0,4.0,16,3,0,attributes,shape:constant;shading:diag_se;orientation:columns;size:outward;number:constant
+B4D3E2,Three Relations,Shading and Size,B4D3E2,7,1.0,3.0,3.0,3.0,2.0,2.0,2.0,5.0,4.0,14,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:diag_ne;number:columns
+B4D5E1,Three Relations,Shading and Size,B4D5E1,6,0.0,3.0,2.0,2.0,3.0,4.0,5.0,3.0,4.0,15,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:outward;number:rows
+B5C1D3,Three Relations,Shading and Size,B5C1D3,6,0.0,4.0,3.0,2.0,4.0,3.0,5.0,3.0,4.0,14,3,0,attributes,shape:constant;shading:outward;orientation:rows;size:diag_ne;number:constant
+B5C1D4,Three Relations,Shading and Size,B5C1D4,5,0.75,2.0,4.0,2.0,4.0,5.0,3.0,4.0,3.0,15,3,0,attributes,shape:constant;shading:outward;orientation:rows;size:diag_se;number:constant
+B5C2D4,Three Relations,Shading and Size,B5C2D4,7,0.0,2.0,4.0,2.0,4.0,2.0,2.0,5.0,4.0,16,3,0,attributes,shape:constant;shading:outward;orientation:columns;size:diag_se;number:constant
+B5D3E2,Three Relations,Shading and Size,B5D3E2,5,0.25,4.0,3.0,3.0,3.0,5.0,3.0,2.0,3.0,15,3,0,attributes,shape:constant;shading:outward;orientation:constant;size:diag_ne;number:columns
+B5D4E1,Three Relations,Shading and Size,B5D4E1,8,0.25,4.0,3.0,2.0,4.0,3.0,4.0,2.0,5.0,15,3,0,attributes,shape:constant;shading:outward;orientation:constant;size:diag_se;number:rows
+A1B3E4,Three Relations,Shading and Number,A1B3E4,5,0.75,3.0,2.0,3.0,3.0,5.0,4.0,2.0,4.0,13,3,0,attributes,shape:rows;shading:diag_ne;orientation:constant;size:constant;number:diag_se
+A1B3E5,Three Relations,Shading and Number,A1B3E5,7,0.75,3.0,3.0,4.0,2.0,4.0,4.0,5.0,2.0,14,3,0,attributes,shape:rows;shading:diag_ne;orientation:constant;size:constant;number:outward
+A1B4E5,Three Relations,Shading and Number,A1B4E5,6,0.5,3.0,2.0,4.0,2.0,3.0,5.0,3.0,4.0,15,3,0,attributes,shape:rows;shading:diag_se;orientation:constant;size:constant;number:outward
+A1B5E4,Three Relations,Shading and Number,A1B5E4,2,0.25,1.0,5.0,4.0,4.0,1.0,4.0,3.0,2.0,16,4,0,attributes,shape:rows;shading:outward;orientation:constant;size:rows;number:diag_se
+A2B3E4,Three Relations,Shading and Number,A2B3E4,2,0.75,2.0,5.0,4.0,3.0,3.0,4.0,3.0,3.0,14,3,0,attributes,shape:columns;shading:diag_ne;orientation:constant;size:constant;number:diag_se
+A2B3E5,Three Relations,Shading and Number,A2B3E5,5,0.75,2.0,2.0,3.0,4.0,5.0,2.0,3.0,4.0,17,4,0,attributes,shape:columns;shading:diag_ne;orientation:constant;size:columns;number:outward
+A2B4E3,Three Relations,Shading and Number,A2B4E3,4,0.75,3.0,3.0,3.0,5.0,4.0,3.0,3.0,2.0,14,3,0,attributes,shape:columns;shading:diag_se;orientation:constant;size:constant;number:diag_ne
+A2B5E3,Three Relations,Shading and Number,A2B5E3,1,0.25,5.0,4.0,2.0,2.0,2.0,3.0,4.0,4.0,15,3,0,attributes,shape:columns;shading:outward;orientation:constant;size:constant;number:diag_ne
+B3C1E5,Three Relations,Shading and Number,B3C1E5,8,0.75,3.0,3.0,2.0,3.0,3.0,2.0,2.0,5.0,14,3,0,attributes,shape:constant;shading:diag_ne;orientation:rows;size:constant;number:outward
+B3C2E4,Three Relations,Shading and Number,B3C2E4,1,0.75,5.0,3.0,2.0,3.0,2.0,3.0,3.0,4.0,14,3,0,attributes,shape:constant;shading:diag_ne;orientation:columns;size:constant;number:diag_se
+B3D1E5,Three Relations,Shading and Number,B3D1E5,6,1.0,2.0,2.0,3.0,2.0,4.0,5.0,2.0,3.0,14,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:rows;number:outward
+B3D2E4,Three Relations,Shading and Number,B3D2E4,6,0.75,4.0,3.0,3.0,4.0,2.0,5.0,2.0,3.0,14,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:columns;number:diag_se
+B4C1E5,Three Relations,Shading and Number,B4C1E5,3,0.75,3.0,2.0,5.0,2.0,3.0,2.0,4.0,4.0,15,3,0,attributes,shape:constant;shading:diag_se;orientation:rows;size:constant;number:outward
+B4C2E3,Three Relations,Shading and Number,B4C2E3,2,0.75,2.0,5.0,3.0,2.0,4.0,3.0,3.0,4.0,14,3,0,attributes,shape:constant;shading:diag_se;orientation:columns;size:constant;number:diag_ne
+B4D1E5,Three Relations,Shading and Number,B4D1E5,6,0.75,3.0,2.0,3.0,3.0,3.0,5.0,4.0,3.0,15,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:rows;number:outward
+B4D2E3,Three Relations,Shading and Number,B4D2E3,1,0.25,5.0,4.0,3.0,4.0,3.0,3.0,3.0,2.0,14,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:columns;number:diag_ne
+B5C1E4,Three Relations,Shading and Number,B5C1E4,6,0.5,3.0,3.0,4.0,3.0,3.0,5.0,3.0,3.0,15,3,0,attributes,shape:constant;shading:outward;orientation:rows;size:constant;number:diag_se
+B5C2E3,Three Relations,Shading and Number,B5C2E3,7,0.0,4.0,3.0,2.0,2.0,3.0,4.0,5.0,3.0,15,3,0,attributes,shape:constant;shading:outward;orientation:columns;size:constant;number:diag_ne
+B5D1E4,Three Relations,Shading and Number,B5D1E4,4,0.5,2.0,2.0,2.0,5.0,4.0,2.0,3.0,2.0,15,3,0,attributes,shape:constant;shading:outward;orientation:constant;size:rows;number:diag_se
+B5D2E3,Three Relations,Shading and Number,B5D2E3,3,0.25,4.0,2.0,5.0,3.0,4.0,1.0,2.0,4.0,15,3,0,attributes,shape:constant;shading:outward;orientation:constant;size:columns;number:diag_ne
+A1C3D4,Three Relations,Orientation and Size,A1C3D4,7,0.5,3.0,4.0,3.0,3.0,3.0,2.0,5.0,2.0,13,3,0,attributes,shape:rows;shading:constant;orientation:diag_ne;size:diag_se;number:constant
+A1C4D3,Three Relations,Orientation and Size,A1C4D3,1,0.75,5.0,3.0,3.0,3.0,3.0,4.0,3.0,3.0,13,3,0,attributes,shape:rows;shading:constant;orientation:diag_se;size:diag_ne;number:constant
+A1C5D3,Three Relations,Orientation and Size,A1C5D3,2,0.5,2.0,4.0,5.0,2.0,4.0,2.0,2.0,3.0,15,4,0,attributes,shape:rows;shading:rows;orientation:outward;size:diag_ne;number:constant
+A2C3D5,Three Relations,Orientation and Size,A2C3D5,4,0.25,2.0,4.0,3.0,5.0,2.0,3.0,2.0,3.0,15,3,0,attributes,shape:columns;shading:constant;orientation:diag_ne;size:outward;number:constant
+A2C4D5,Three Relations,Orientation and Size,A2C4D5,8,0.25,2.0,4.0,3.0,4.0,2.0,4.0,2.0,4.0,22,2,1,attributes,shape:columns;shading:constant;orientation:diag_se;size:None;number:constant
+A2C5D4,Three Relations,Orientation and Size,A2C5D4,3,0.25,3.0,3.0,4.0,3.0,2.0,4.0,2.0,5.0,16,3,0,attributes,shape:columns;shading:constant;orientation:outward;size:diag_se;number:constant
+B1C3D5,Three Relations,Orientation and Size,B1C3D5,2,0.25,4.0,5.0,3.0,3.0,2.0,3.0,2.0,2.0,14,3,0,attributes,shape:constant;shading:rows;orientation:diag_ne;size:outward;number:constant
+B1C4D5,Three Relations,Orientation and Size,B1C4D5,6,0.5,3.0,3.0,4.0,3.0,3.0,5.0,4.0,3.0,15,3,0,attributes,shape:constant;shading:rows;orientation:diag_se;size:outward;number:constant
+B1C5D4,Three Relations,Orientation and Size,B1C5D4,6,0.5,3.0,2.0,3.0,3.0,4.0,5.0,3.0,3.0,15,3,0,attributes,shape:constant;shading:rows;orientation:outward;size:diag_se;number:constant
+B2C3D4,Three Relations,Orientation and Size,B2C3D4,3,1.0,3.0,4.0,5.0,4.0,4.0,3.0,4.0,3.0,14,3,0,attributes,shape:constant;shading:columns;orientation:diag_ne;size:diag_se;number:constant
+B2C4D3,Three Relations,Orientation and Size,B2C4D3,6,0.25,3.0,3.0,4.0,3.0,4.0,5.0,4.0,3.0,14,3,0,attributes,shape:constant;shading:columns;orientation:diag_se;size:diag_ne;number:constant
+B2C5D3,Three Relations,Orientation and Size,B2C5D3,1,0.0,5.0,4.0,3.0,4.0,2.0,4.0,4.0,3.0,15,3,0,attributes,shape:constant;shading:columns;orientation:outward;size:diag_ne;number:constant
+C3D4E2,Three Relations,Orientation and Size,C3D4E2,1,0.5,5.0,2.0,2.0,3.0,3.0,4.0,3.0,4.0,14,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:diag_se;number:columns
+C3D5E1,Three Relations,Orientation and Size,C3D5E1,3,0.5,2.0,3.0,5.0,2.0,3.0,3.0,2.0,4.0,14,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:outward;number:rows
+C3D5E2,Three Relations,Orientation and Size,C3D5E2,6,0.5,3.0,3.0,2.0,2.0,4.0,5.0,4.0,2.0,15,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:outward;number:columns
+C4D3E1,Three Relations,Orientation and Size,C4D3E1,5,0.25,4.0,2.0,3.0,3.0,5.0,2.0,4.0,2.0,13,3,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:diag_ne;number:rows
+C4D3E2,Three Relations,Orientation and Size,C4D3E2,2,0.75,3.0,5.0,3.0,3.0,2.0,3.0,3.0,2.0,14,3,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:diag_ne;number:columns
+C4D5E1,Three Relations,Orientation and Size,C4D5E1,7,0.0,4.0,3.0,2.0,3.0,2.0,2.0,4.0,2.0,15,3,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:outward;number:rows
+C5D3E2,Three Relations,Orientation and Size,C5D3E2,4,0.5,3.0,3.0,2.0,5.0,3.0,4.0,3.0,4.0,15,3,0,attributes,shape:constant;shading:constant;orientation:outward;size:diag_ne;number:columns
+C5D4E1,Three Relations,Orientation and Size,C5D4E1,6,0.75,3.0,4.0,4.0,2.0,2.0,5.0,3.0,2.0,15,3,0,attributes,shape:constant;shading:constant;orientation:outward;size:diag_se;number:rows
+A1C3E4,Three Relations,Orientation and Number,A1C3E4,1,0.5,5.0,2.0,4.0,2.0,3.0,3.0,4.0,4.0,13,3,0,attributes,shape:rows;shading:constant;orientation:diag_ne;size:constant;number:diag_se
+A1C4E3,Three Relations,Orientation and Number,A1C4E3,1,0.5,5.0,3.0,3.0,2.0,3.0,4.0,4.0,3.0,13,3,0,attributes,shape:rows;shading:constant;orientation:diag_se;size:constant;number:diag_ne
+A1C5E3,Three Relations,Orientation and Number,A1C5E3,6,0.5,2.0,4.0,3.0,3.0,3.0,5.0,4.0,2.0,14,3,0,attributes,shape:rows;shading:constant;orientation:outward;size:constant;number:diag_ne
+A2C3E5,Three Relations,Orientation and Number,A2C3E5,6,0.75,4.0,3.0,4.0,2.0,3.0,5.0,4.0,3.0,15,3,0,attributes,shape:columns;shading:constant;orientation:diag_ne;size:constant;number:outward
+A2C4E5,Three Relations,Orientation and Number,A2C4E5,2,1.0,1.0,4.0,1.0,2.0,2.0,2.0,3.0,2.0,27,3,1,attributes,shape:columns;shading:constant;orientation:diag_se;size:None;number:outward
+A2C5E4,Three Relations,Orientation and Number,A2C5E4,6,1.0,2.0,5.0,4.0,3.0,3.0,4.0,4.0,3.0,18,4,0,attributes,shape:columns;shading:constant;orientation:outward;size:columns;number:diag_se
+B1C4E3,Three Relations,Orientation and Number,B1C4E3,7,0.75,3.0,2.0,2.0,2.0,3.0,4.0,5.0,4.0,13,3,0,attributes,shape:constant;shading:rows;orientation:diag_se;size:constant;number:diag_ne
+B1C4E5,Three Relations,Orientation and Number,B1C4E5,3,0.75,4.0,3.0,5.0,4.0,4.0,3.0,4.0,3.0,15,3,0,attributes,shape:constant;shading:rows;orientation:diag_se;size:constant;number:outward
+B1C5E3,Three Relations,Orientation and Number,B1C5E3,2,0.0,4.0,5.0,4.0,3.0,2.0,4.0,3.0,4.0,14,3,0,attributes,shape:constant;shading:rows;orientation:outward;size:constant;number:diag_ne
+B1C5E4,Three Relations,Orientation and Number,B1C5E4,7,0.5,3.0,4.0,2.0,3.0,3.0,4.0,5.0,3.0,15,3,0,attributes,shape:constant;shading:rows;orientation:outward;size:constant;number:diag_se
+B2C3E4,Three Relations,Orientation and Number,B2C3E4,4,0.75,4.0,3.0,4.0,5.0,4.0,3.0,4.0,3.0,14,3,0,attributes,shape:constant;shading:columns;orientation:diag_ne;size:constant;number:diag_se
+B2C3E5,Three Relations,Orientation and Number,B2C3E5,6,0.75,3.0,3.0,4.0,3.0,4.0,5.0,3.0,4.0,15,3,0,attributes,shape:constant;shading:columns;orientation:diag_ne;size:constant;number:outward
+B2C4E3,Three Relations,Orientation and Number,B2C4E3,1,0.5,5.0,3.0,4.0,4.0,4.0,3.0,3.0,4.0,14,3,0,attributes,shape:constant;shading:columns;orientation:diag_se;size:constant;number:diag_ne
+B2C4E5,Three Relations,Orientation and Number,B2C4E5,6,0.75,2.0,2.0,3.0,3.0,3.0,5.0,3.0,4.0,16,3,0,attributes,shape:constant;shading:columns;orientation:diag_se;size:constant;number:outward
+C3D1E4,Three Relations,Orientation and Number,C3D1E4,2,0.5,4.0,5.0,3.0,3.0,2.0,2.0,3.0,3.0,13,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:rows;number:diag_se
+C3D2E5,Three Relations,Orientation and Number,C3D2E5,3,0.75,4.0,4.0,5.0,3.0,2.0,3.0,2.0,2.0,15,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:columns;number:outward
+C4D1E3,Three Relations,Orientation and Number,C4D1E3,3,0.75,3.0,2.0,5.0,3.0,3.0,2.0,3.0,4.0,13,3,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:rows;number:diag_ne
+C4D2E5,Three Relations,Orientation and Number,C4D2E5,4,0.75,3.0,3.0,3.0,5.0,3.0,2.0,3.0,4.0,16,3,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:columns;number:outward
+C5D1E3,Three Relations,Orientation and Number,C5D1E3,1,0.5,4.0,2.0,1.0,3.0,3.0,2.0,2.0,2.0,25,3,1,attributes,shape:None;shading:constant;orientation:outward;size:rows;number:diag_ne
+C5D2E4,Three Relations,Orientation and Number,C5D2E4,8,0.25,2.0,3.0,4.0,2.0,4.0,3.0,3.0,5.0,16,3,0,attributes,shape:constant;shading:constant;orientation:outward;size:columns;number:diag_se
+A1D3E4,Three Relations,Size and Number,A1D3E4,2,0.5,4.0,4.0,3.0,3.0,3.0,3.0,2.0,4.0,21,2,1,attributes,shape:rows;shading:constant;orientation:constant;size:None;number:diag_se
+A1D4E3,Three Relations,Size and Number,A1D4E3,4,0.0,3.0,2.0,4.0,4.0,3.0,1.0,3.0,2.0,20,2,1,attributes,shape:rows;shading:constant;orientation:constant;size:None;number:diag_ne
+A1D4E5,Three Relations,Size and Number,A1D4E5,3,0.5,3.0,3.0,4.0,3.0,2.0,2.0,3.0,3.0,22,2,1,attributes,shape:rows;shading:constant;orientation:constant;size:None;number:outward
+A1D5E3,Three Relations,Size and Number,A1D5E3,1,0.5,2.0,1.0,2.0,2.0,3.0,2.0,2.0,2.0,14,3,0,attributes,shape:rows;shading:constant;orientation:constant;size:outward;number:diag_ne
+A2D3E5,Three Relations,Size and Number,A2D3E5,7,0.75,3.0,3.0,1.0,1.0,2.0,2.0,4.0,2.0,26,3,1,attributes,shape:None;shading:columns;orientation:constant;size:diag_ne;number:outward
+A2D4E5,Three Relations,Size and Number,A2D4E5,3,0.75,2.0,2.0,3.0,2.0,2.0,2.0,2.0,2.0,26,1,2,attributes,shape:None;shading:constant;orientation:constant;size:None;number:outward
+A2D5E3,Three Relations,Size and Number,A2D5E3,7,0.75,2.0,3.0,3.0,2.0,3.0,4.0,4.0,2.0,15,3,0,attributes,shape:columns;shading:constant;orientation:constant;size:outward;number:diag_ne
+A2D5E4,Three Relations,Size and Number,A2D5E4,3,0.5,2.0,2.0,4.0,3.0,4.0,2.0,3.0,4.0,22,2,1,attributes,shape:columns;shading:constant;orientation:constant;size:None;number:diag_se
+B1D3E4,Three Relations,Size and Number,B1D3E4,1,0.5,5.0,4.0,3.0,4.0,3.0,4.0,3.0,3.0,13,3,0,attributes,shape:constant;shading:rows;orientation:constant;size:diag_ne;number:diag_se
+B1D4E3,Three Relations,Size and Number,B1D4E3,2,0.25,4.0,5.0,3.0,2.0,3.0,4.0,2.0,4.0,13,3,0,attributes,shape:constant;shading:rows;orientation:constant;size:diag_se;number:diag_ne
+B1D4E5,Three Relations,Size and Number,B1D4E5,6,0.75,3.0,3.0,3.0,4.0,4.0,5.0,3.0,4.0,15,3,0,attributes,shape:constant;shading:rows;orientation:constant;size:diag_se;number:outward
+B1D5E3,Three Relations,Size and Number,B1D5E3,3,0.5,4.0,3.0,5.0,3.0,3.0,4.0,4.0,2.0,14,3,0,attributes,shape:constant;shading:rows;orientation:constant;size:outward;number:diag_ne
+B2D3E5,Three Relations,Size and Number,B2D3E5,8,0.75,2.0,4.0,3.0,2.0,4.0,4.0,4.0,5.0,15,3,0,attributes,shape:constant;shading:columns;orientation:constant;size:diag_ne;number:outward
+B2D5E4,Three Relations,Size and Number,B2D5E4,4,0.25,3.0,3.0,4.0,5.0,3.0,3.0,4.0,3.0,16,3,0,attributes,shape:constant;shading:columns;orientation:constant;size:outward;number:diag_se
+C1D3E4,Three Relations,Size and Number,C1D3E4,6,0.25,3.0,3.0,4.0,3.0,3.0,5.0,2.0,3.0,13,3,0,attributes,shape:constant;shading:constant;orientation:rows;size:diag_ne;number:diag_se
+C1D4E3,Three Relations,Size and Number,C1D4E3,1,0.5,5.0,3.0,3.0,3.0,2.0,3.0,4.0,4.0,13,3,0,attributes,shape:constant;shading:constant;orientation:rows;size:diag_se;number:diag_ne
+C1D5E3,Three Relations,Size and Number,C1D5E3,1,0.75,5.0,2.0,3.0,3.0,2.0,2.0,3.0,3.0,14,3,0,attributes,shape:constant;shading:constant;orientation:rows;size:outward;number:diag_ne
+C2D3E5,Three Relations,Size and Number,C2D3E5,6,1.0,2.0,3.0,3.0,3.0,3.0,5.0,3.0,3.0,15,3,0,attributes,shape:constant;shading:constant;orientation:columns;size:diag_ne;number:outward
+C2D4E5,Three Relations,Size and Number,C2D4E5,6,0.25,2.0,2.0,3.0,4.0,3.0,5.0,2.0,2.0,16,3,0,attributes,shape:constant;shading:constant;orientation:columns;size:diag_se;number:outward
+C2D5E4,Three Relations,Size and Number,C2D5E4,2,0.25,3.0,5.0,3.0,3.0,4.0,2.0,3.0,3.0,16,3,0,attributes,shape:constant;shading:constant;orientation:columns;size:outward;number:diag_se
+A3B4C5_1,Three Relations,"Shape, Shading, and Orientation",A3B4C5,1,0.0,5.0,5.0,4.0,3.0,3.0,4.0,4.0,2.0,17,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:outward;size:constant;number:constant
+A3B4C5_2,Three Relations,"Shape, Shading, and Orientation",A3B4C5,2,0.25,2.0,4.0,2.0,3.0,2.0,2.0,3.0,3.0,25,2,1,attributes,shape:None;shading:diag_se;orientation:outward;size:constant;number:constant
+A3B4C5_3,Three Relations,"Shape, Shading, and Orientation",A3B4C5,1,0.0,4.0,3.0,2.0,4.0,5.0,3.0,3.0,3.0,17,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:outward;size:constant;number:constant
+A3B4C5_4,Three Relations,"Shape, Shading, and Orientation",A3B4C5,1,0.0,4.0,3.0,2.0,4.0,4.0,2.0,4.0,5.0,17,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:outward;size:constant;number:constant
+A3B4C5_5,Three Relations,"Shape, Shading, and Orientation",A3B4C5,1,0.0,4.0,3.0,2.0,4.0,5.0,3.0,3.0,3.0,17,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:outward;size:constant;number:constant
+A3B5C4_1,Three Relations,"Shape, Shading, and Orientation",A3B5C4,3,0.5,3.0,4.0,5.0,4.0,2.0,3.0,2.0,4.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:diag_se;size:constant;number:constant
+A3B5C4_2,Three Relations,"Shape, Shading, and Orientation",A3B5C4,7,0.25,4.0,3.0,3.0,3.0,4.0,4.0,5.0,4.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:diag_se;size:constant;number:constant
+A3B5C4_3,Three Relations,"Shape, Shading, and Orientation",A3B5C4,2,0.0,4.0,5.0,2.0,4.0,2.0,3.0,3.0,3.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:diag_se;size:constant;number:constant
+A3B5C4_4,Three Relations,"Shape, Shading, and Orientation",A3B5C4,6,0.0,3.0,2.0,3.0,2.0,5.0,5.0,2.0,4.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:diag_se;size:constant;number:constant
+A3B5C4_5,Three Relations,"Shape, Shading, and Orientation",A3B5C4,8,0.0,4.0,3.0,3.0,3.0,4.0,4.0,4.0,5.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:diag_se;size:constant;number:constant
+A4B3C5_1,Three Relations,"Shape, Shading, and Orientation",A4B3C5,1,0.25,4.0,2.0,3.0,2.0,4.0,3.0,3.0,3.0,24,2,1,attributes,shape:None;shading:diag_ne;orientation:outward;size:constant;number:constant
+A4B3C5_2,Three Relations,"Shape, Shading, and Orientation",A4B3C5,4,0.25,4.0,5.0,2.0,5.0,2.0,3.0,4.0,4.0,17,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:outward;size:constant;number:constant
+A4B3C5_3,Three Relations,"Shape, Shading, and Orientation",A4B3C5,6,0.75,3.0,2.0,1.0,5.0,3.0,5.0,4.0,2.0,17,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:outward;size:constant;number:constant
+A4B3C5_4,Three Relations,"Shape, Shading, and Orientation",A4B3C5,3,1.0,3.0,3.0,5.0,4.0,1.0,2.0,3.0,2.0,17,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:outward;size:constant;number:constant
+A4B3C5_5,Three Relations,"Shape, Shading, and Orientation",A4B3C5,2,0.0,2.0,4.0,3.0,2.0,4.0,3.0,3.0,3.0,24,2,1,attributes,shape:None;shading:diag_ne;orientation:outward;size:constant;number:constant
+A4B5C3_1,Three Relations,"Shape, Shading, and Orientation",A4B5C3,3,0.0,3.0,3.0,5.0,4.0,4.0,2.0,2.0,4.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:diag_ne;size:constant;number:constant
+A4B5C3_2,Three Relations,"Shape, Shading, and Orientation",A4B5C3,6,0.75,3.0,2.0,4.0,2.0,2.0,5.0,3.0,4.0,21,4,0,attributes,shape:diag_se;shading:outward;orientation:diag_ne;size:diag_se;number:constant
+A4B5C3_3,Three Relations,"Shape, Shading, and Orientation",A4B5C3,6,0.75,2.0,1.0,3.0,4.0,3.0,5.0,4.0,3.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:diag_ne;size:constant;number:constant
+A4B5C3_4,Three Relations,"Shape, Shading, and Orientation",A4B5C3,4,0.5,4.0,4.0,2.0,5.0,4.0,3.0,2.0,3.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:diag_ne;size:constant;number:constant
+A4B5C3_5,Three Relations,"Shape, Shading, and Orientation",A4B5C3,3,1.0,3.0,3.0,5.0,4.0,4.0,2.0,2.0,4.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:diag_ne;size:constant;number:constant
+A3B4D5_1,Three Relations,"Shape, Shading, and Size",A3B4D5,1,0.25,5.0,2.0,4.0,4.0,3.0,2.0,3.0,3.0,17,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:outward;number:constant
+A3B4D5_2,Three Relations,"Shape, Shading, and Size",A3B4D5,4,0.0,2.0,2.0,2.0,4.0,2.0,4.0,2.0,3.0,23,2,1,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:None;number:constant
+A3B4D5_3,Three Relations,"Shape, Shading, and Size",A3B4D5,6,0.25,2.0,2.0,4.0,2.0,2.0,4.0,3.0,3.0,23,2,1,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:None;number:constant
+A3B4D5_4,Three Relations,"Shape, Shading, and Size",A3B4D5,3,0.25,3.0,2.0,4.0,2.0,4.0,3.0,3.0,2.0,23,2,1,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:None;number:constant
+A3B4D5_5,Three Relations,"Shape, Shading, and Size",A3B4D5,2,0.75,2.0,5.0,4.0,4.0,3.0,2.0,3.0,3.0,17,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:outward;number:constant
+A3B5D4_1,Three Relations,"Shape, Shading, and Size",A3B5D4,7,0.25,4.0,2.0,3.0,3.0,2.0,4.0,5.0,4.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:diag_se;number:constant
+A3B5D4_2,Three Relations,"Shape, Shading, and Size",A3B5D4,3,0.0,4.0,3.0,5.0,2.0,3.0,2.0,3.0,4.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:diag_se;number:constant
+A3B5D4_3,Three Relations,"Shape, Shading, and Size",A3B5D4,6,0.0,3.0,4.0,2.0,4.0,3.0,5.0,4.0,3.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:diag_se;number:constant
+A3B5D4_4,Three Relations,"Shape, Shading, and Size",A3B5D4,6,0.25,4.0,4.0,3.0,4.0,4.0,5.0,3.0,4.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:diag_se;number:constant
+A3B5D4_5,Three Relations,"Shape, Shading, and Size",A3B5D4,4,0.25,3.0,4.0,2.0,5.0,3.0,4.0,4.0,3.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:diag_se;number:constant
+A4B3D5_1,Three Relations,"Shape, Shading, and Size",A4B3D5,1,0.5,4.0,3.0,4.0,2.0,2.0,3.0,3.0,2.0,23,2,1,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:None;number:constant
+A4B3D5_2,Three Relations,"Shape, Shading, and Size",A4B3D5,2,0.5,3.0,4.0,2.0,2.0,2.0,3.0,3.0,4.0,23,2,1,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:None;number:constant
+A4B3D5_3,Three Relations,"Shape, Shading, and Size",A4B3D5,1,0.25,5.0,3.0,3.0,4.0,3.0,2.0,3.0,4.0,17,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:outward;number:constant
+A4B3D5_4,Three Relations,"Shape, Shading, and Size",A4B3D5,1,1.0,4.0,2.0,3.0,3.0,2.0,3.0,3.0,2.0,23,2,1,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:None;number:constant
+A4B3D5_5,Three Relations,"Shape, Shading, and Size",A4B3D5,1,0.5,5.0,3.0,3.0,4.0,3.0,2.0,3.0,4.0,17,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:outward;number:constant
+A4B5D3_1,Three Relations,"Shape, Shading, and Size",A4B5D3,3,0.75,3.0,2.0,5.0,3.0,3.0,3.0,3.0,3.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:diag_ne;number:constant
+A4B5D3_2,Three Relations,"Shape, Shading, and Size",A4B5D3,7,0.0,3.0,3.0,3.0,3.0,3.0,2.0,5.0,4.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:diag_ne;number:constant
+A4B5D3_3,Three Relations,"Shape, Shading, and Size",A4B5D3,2,0.5,2.0,5.0,4.0,3.0,3.0,2.0,3.0,3.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:diag_ne;number:constant
+A4B5D3_4,Three Relations,"Shape, Shading, and Size",A4B5D3,6,0.0,3.0,4.0,4.0,2.0,4.0,5.0,2.0,4.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:diag_ne;number:constant
+A4B5D3_5,Three Relations,"Shape, Shading, and Size",A4B5D3,8,0.25,2.0,3.0,4.0,3.0,3.0,2.0,3.0,5.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:diag_ne;number:constant
+A3B4E5_1,Three Relations,"Shape, Shading, and Number",A3B4E5,1,0.5,5.0,4.0,1.0,1.0,1.0,2.0,3.0,4.0,20,4,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:diag_ne;number:outward
+A3B4E5_2,Three Relations,"Shape, Shading, and Number",A3B4E5,2,0.75,1.0,5.0,4.0,4.0,4.0,4.0,2.0,1.0,20,4,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:diag_ne;number:outward
+A3B4E5_3,Three Relations,"Shape, Shading, and Number",A3B4E5,1,0.5,5.0,4.0,2.0,3.0,2.0,3.0,4.0,2.0,17,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:constant;number:outward
+A3B4E5_4,Three Relations,"Shape, Shading, and Number",A3B4E5,1,0.75,5.0,2.0,3.0,4.0,2.0,3.0,4.0,1.0,17,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:constant;number:outward
+A3B4E5_5,Three Relations,"Shape, Shading, and Number",A3B4E5,1,0.5,5.0,4.0,2.0,3.0,2.0,3.0,4.0,2.0,17,3,0,attributes,shape:diag_ne;shading:diag_se;orientation:constant;size:constant;number:outward
+A3B5E4_1,Three Relations,"Shape, Shading, and Number",A3B5E4,3,1.0,3.0,2.0,5.0,2.0,2.0,2.0,4.0,3.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:constant;number:diag_se
+A3B5E4_2,Three Relations,"Shape, Shading, and Number",A3B5E4,7,1.0,1.0,2.0,3.0,4.0,3.0,4.0,5.0,3.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:constant;number:diag_se
+A3B5E4_3,Three Relations,"Shape, Shading, and Number",A3B5E4,2,0.25,4.0,5.0,3.0,2.0,3.0,3.0,4.0,4.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:constant;number:diag_se
+A3B5E4_4,Three Relations,"Shape, Shading, and Number",A3B5E4,6,0.5,3.0,4.0,2.0,3.0,3.0,5.0,2.0,3.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:constant;number:diag_se
+A3B5E4_5,Three Relations,"Shape, Shading, and Number",A3B5E4,3,1.0,3.0,2.0,5.0,2.0,2.0,2.0,3.0,4.0,17,3,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:constant;number:diag_se
+A4B3E5_1,Three Relations,"Shape, Shading, and Number",A4B3E5,4,1.0,4.0,2.0,3.0,5.0,2.0,1.0,3.0,4.0,21,4,0,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:diag_se;number:outward
+A4B3E5_2,Three Relations,"Shape, Shading, and Number",A4B3E5,1,0.75,5.0,4.0,4.0,3.0,3.0,3.0,3.0,4.0,17,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:constant;number:outward
+A4B3E5_3,Three Relations,"Shape, Shading, and Number",A4B3E5,4,0.75,3.0,2.0,2.0,5.0,2.0,2.0,2.0,4.0,17,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:constant;number:outward
+A4B3E5_4,Three Relations,"Shape, Shading, and Number",A4B3E5,6,1.0,3.0,3.0,2.0,2.0,2.0,5.0,4.0,3.0,17,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:constant;number:outward
+A4B3E5_5,Three Relations,"Shape, Shading, and Number",A4B3E5,3,0.75,4.0,4.0,5.0,3.0,3.0,3.0,3.0,4.0,17,3,0,attributes,shape:diag_se;shading:diag_ne;orientation:constant;size:constant;number:outward
+A4B5E3_1,Three Relations,"Shape, Shading, and Number",A4B5E3,7,0.75,4.0,2.0,4.0,2.0,4.0,3.0,5.0,4.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:constant;number:diag_ne
+A4B5E3_2,Three Relations,"Shape, Shading, and Number",A4B5E3,3,1.0,3.0,4.0,5.0,4.0,3.0,2.0,2.0,2.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:constant;number:diag_ne
+A4B5E3_3,Three Relations,"Shape, Shading, and Number",A4B5E3,6,0.0,2.0,2.0,3.0,4.0,4.0,5.0,3.0,4.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:constant;number:diag_ne
+A4B5E3_4,Three Relations,"Shape, Shading, and Number",A4B5E3,6,0.25,3.0,3.0,3.0,4.0,4.0,5.0,3.0,3.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:constant;number:diag_ne
+A4B5E3_5,Three Relations,"Shape, Shading, and Number",A4B5E3,4,0.0,3.0,3.0,3.0,5.0,4.0,4.0,3.0,3.0,17,3,0,attributes,shape:diag_se;shading:outward;orientation:constant;size:constant;number:diag_ne
+A3C4D5_1,Three Relations,"Shape, Orientation, and Size",A3C4D5,4,0.25,3.0,4.0,3.0,4.0,2.0,3.0,4.0,3.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:outward;number:constant
+A3C4D5_2,Three Relations,"Shape, Orientation, and Size",A3C4D5,1,0.25,3.0,2.0,4.0,3.0,4.0,2.0,3.0,3.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:outward;number:constant
+A3C4D5_3,Three Relations,"Shape, Orientation, and Size",A3C4D5,4,0.5,0.5,1.0,1.0,1.0,1.0,0.5,1.0,1.0,19,1,0,figures,logic:AND:rows
+A3C4D5_4,Three Relations,"Shape, Orientation, and Size",A3C4D5,6,0.5,3.0,4.0,2.0,4.0,2.0,5.0,2.0,2.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:outward;number:constant
+A3C4D5_5,Three Relations,"Shape, Orientation, and Size",A3C4D5,3,0.25,4.0,2.0,3.0,3.0,4.0,2.0,3.0,3.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:outward;number:constant
+A3C5D4_1,Three Relations,"Shape, Orientation, and Size",A3C5D4,7,0.0,3.0,2.0,5.0,2.0,3.0,4.0,5.0,3.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:outward;size:diag_se;number:constant
+A3C5D4_2,Three Relations,"Shape, Orientation, and Size",A3C5D4,3,0.0,3.0,2.0,5.0,2.0,4.0,2.0,2.0,4.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:outward;size:diag_se;number:constant
+A3C5D4_3,Three Relations,"Shape, Orientation, and Size",A3C5D4,6,0.5,3.0,2.0,3.0,2.0,2.0,4.0,2.0,4.0,24,2,1,attributes,shape:diag_ne;shading:constant;orientation:outward;size:None;number:constant
+A3C5D4_4,Three Relations,"Shape, Orientation, and Size",A3C5D4,6,0.25,3.0,2.0,4.0,3.0,2.0,4.0,4.0,3.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:outward;size:diag_se;number:constant
+A3C5D4_5,Three Relations,"Shape, Orientation, and Size",A3C5D4,4,0.5,3.0,2.0,3.0,4.0,2.0,2.0,2.0,4.0,24,2,1,attributes,shape:diag_ne;shading:constant;orientation:outward;size:None;number:constant
+A4C3D5_1,Three Relations,"Shape, Orientation, and Size",A4C3D5,1,0.25,3.0,2.0,3.0,2.0,3.0,4.0,3.0,3.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:outward;number:constant
+A4C3D5_2,Three Relations,"Shape, Orientation, and Size",A4C3D5,2,0.5,3.0,5.0,2.0,3.0,3.0,2.0,3.0,2.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:outward;number:constant
+A4C3D5_3,Three Relations,"Shape, Orientation, and Size",A4C3D5,1,0.25,5.0,2.0,2.0,3.0,3.0,3.0,3.0,4.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:outward;number:constant
+A4C3D5_4,Three Relations,"Shape, Orientation, and Size",A4C3D5,1,0.75,5.0,3.0,2.0,3.0,3.0,3.0,2.0,4.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:outward;number:constant
+A4C3D5_5,Three Relations,"Shape, Orientation, and Size",A4C3D5,1,0.25,3.0,2.0,3.0,2.0,3.0,4.0,3.0,3.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:outward;number:constant
+A4C5D3_1,Three Relations,"Shape, Orientation, and Size",A4C5D3,1,0.75,5.0,2.0,5.0,4.0,2.0,2.0,4.0,3.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:outward;size:diag_ne;number:constant
+A4C5D3_2,Three Relations,"Shape, Orientation, and Size",A4C5D3,3,0.75,5.0,1.0,5.0,4.0,2.0,4.0,1.0,2.0,21,4,0,attributes,shape:diag_se;shading:diag_se;orientation:outward;size:diag_ne;number:constant
+A4C5D3_3,Three Relations,"Shape, Orientation, and Size",A4C5D3,7,0.5,3.0,2.0,4.0,3.0,2.0,4.0,4.0,2.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:outward;size:diag_ne;number:constant
+A4C5D3_4,Three Relations,"Shape, Orientation, and Size",A4C5D3,2,0.5,4.0,4.0,1.0,3.0,2.0,4.0,2.0,1.0,21,4,0,attributes,shape:diag_se;shading:diag_se;orientation:outward;size:diag_ne;number:constant
+A4C5D3_5,Three Relations,"Shape, Orientation, and Size",A4C5D3,6,0.75,3.0,2.0,4.0,3.0,2.0,4.0,4.0,2.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:outward;size:diag_ne;number:constant
+A3C4E5_1,Three Relations,"Shape, Orientation, and Number",A3C4E5,3,0.75,4.0,3.0,5.0,3.0,4.0,3.0,1.0,2.0,20,4,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:diag_ne;number:outward
+A3C4E5_2,Three Relations,"Shape, Orientation, and Number",A3C4E5,1,1.0,5.0,4.0,2.0,3.0,4.0,2.0,4.0,3.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:constant;number:outward
+A3C4E5_3,Three Relations,"Shape, Orientation, and Number",A3C4E5,2,0.25,3.0,5.0,2.0,3.0,3.0,1.0,4.0,3.0,20,4,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:diag_ne;number:outward
+A3C4E5_4,Three Relations,"Shape, Orientation, and Number",A3C4E5,1,0.0,5.0,5.0,4.0,2.0,1.0,4.0,2.0,1.0,20,4,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:diag_ne;number:outward
+A3C4E5_5,Three Relations,"Shape, Orientation, and Number",A3C4E5,1,0.75,5.0,5.0,4.0,2.0,1.0,4.0,2.0,1.0,20,4,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:diag_ne;number:outward
+A3C5E4_1,Three Relations,"Shape, Orientation, and Number",A3C5E4,1,0.25,5.0,2.0,1.0,3.0,3.0,4.0,3.0,3.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:outward;size:constant;number:diag_se
+A3C5E4_2,Three Relations,"Shape, Orientation, and Number",A3C5E4,3,0.5,1.0,3.0,4.0,2.0,3.0,3.0,2.0,3.0,23,2,1,attributes,shape:diag_ne;shading:constant;orientation:None;size:constant;number:diag_se
+A3C5E4_3,Three Relations,"Shape, Orientation, and Number",A3C5E4,7,0.25,2.0,4.0,3.0,3.0,3.0,3.0,5.0,3.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:outward;size:constant;number:diag_se
+A3C5E4_4,Three Relations,"Shape, Orientation, and Number",A3C5E4,2,0.25,2.0,5.0,4.0,3.0,2.0,3.0,3.0,4.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:outward;size:constant;number:diag_se
+A3C5E4_5,Three Relations,"Shape, Orientation, and Number",A3C5E4,6,0.25,2.0,3.0,4.0,3.0,2.0,5.0,3.0,4.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:outward;size:constant;number:diag_se
+A4C3E5_1,Three Relations,"Shape, Orientation, and Number",A4C3E5,4,0.5,4.0,2.0,3.0,5.0,3.0,3.0,2.0,3.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:constant;number:outward
+A4C3E5_2,Three Relations,"Shape, Orientation, and Number",A4C3E5,1,0.75,5.0,3.0,4.0,3.0,2.0,3.0,3.0,2.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:constant;number:outward
+A4C3E5_3,Three Relations,"Shape, Orientation, and Number",A4C3E5,4,0.75,2.0,2.0,2.0,3.0,2.0,1.0,1.0,1.0,29,2,2,attributes,shape:None;shading:constant;orientation:diag_ne;size:None;number:outward
+A4C3E5_4,Three Relations,"Shape, Orientation, and Number",A4C3E5,6,1.0,3.0,4.0,2.0,3.0,3.0,5.0,2.0,3.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:constant;number:outward
+A4C3E5_5,Three Relations,"Shape, Orientation, and Number",A4C3E5,3,0.5,4.0,3.0,5.0,3.0,2.0,3.0,3.0,2.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:diag_ne;size:constant;number:outward
+A4C5E3_1,Three Relations,"Shape, Orientation, and Number",A4C5E3,7,1.0,2.0,4.0,2.0,4.0,3.0,2.0,5.0,3.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:outward;size:constant;number:diag_ne
+A4C5E3_2,Three Relations,"Shape, Orientation, and Number",A4C5E3,3,1.0,2.0,3.0,5.0,3.0,3.0,3.0,4.0,4.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:outward;size:constant;number:diag_ne
+A4C5E3_3,Three Relations,"Shape, Orientation, and Number",A4C5E3,6,1.0,1.0,2.0,1.0,1.0,1.0,2.0,1.0,2.0,29,2,2,attributes,shape:None;shading:constant;orientation:outward;size:None;number:diag_ne
+A4C5E3_4,Three Relations,"Shape, Orientation, and Number",A4C5E3,6,0.75,2.0,3.0,3.0,3.0,2.0,4.0,3.0,4.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:outward;size:constant;number:diag_ne
+A4C5E3_5,Three Relations,"Shape, Orientation, and Number",A4C5E3,4,1.0,2.0,3.0,3.0,4.0,2.0,3.0,3.0,4.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:outward;size:constant;number:diag_ne
+A3D4E5_1,Three Relations,"Shape, Size, and Number",A3D4E5,4,0.5,0.16666666666666666,0.3333333333333333,0.16666666666666666,0.16666666666666666,0.5,0.0,1.0,0.5,25,1,0,figures,logic:AND:columns
+A3D4E5_2,Three Relations,"Shape, Size, and Number",A3D4E5,1,1.0,3.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,26,1,2,attributes,shape:None;shading:constant;orientation:constant;size:None;number:outward
+A3D4E5_3,Three Relations,"Shape, Size, and Number",A3D4E5,4,0.5,2.0,2.0,2.0,3.0,2.0,2.0,3.0,2.0,26,1,2,attributes,shape:None;shading:constant;orientation:constant;size:None;number:outward
+A3D4E5_4,Three Relations,"Shape, Size, and Number",A3D4E5,6,0.75,3.0,3.0,2.0,2.0,4.0,5.0,3.0,3.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:diag_se;number:outward
+A3D4E5_5,Three Relations,"Shape, Size, and Number",A3D4E5,3,0.5,2.0,3.0,4.0,2.0,2.0,2.0,3.0,3.0,25,2,1,attributes,shape:None;shading:constant;orientation:constant;size:diag_se;number:outward
+A3D5E4_1,Three Relations,"Shape, Size, and Number",A3D5E4,4,0.5,1.0,1.0,1.0,2.0,2.0,1.0,1.0,1.0,30,2,2,attributes,shape:None;shading:constant;orientation:None;size:outward;number:diag_se
+A3D5E4_2,Three Relations,"Shape, Size, and Number",A3D5E4,7,0.25,2.0,3.0,2.0,4.0,2.0,2.0,5.0,2.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:outward;number:diag_se
+A3D5E4_3,Three Relations,"Shape, Size, and Number",A3D5E4,3,0.25,3.0,4.0,4.0,2.0,2.0,3.0,2.0,2.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:outward;number:diag_se
+A3D5E4_4,Three Relations,"Shape, Size, and Number",A3D5E4,6,0.75,2.0,2.0,3.0,3.0,4.0,5.0,4.0,2.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:outward;number:diag_se
+A3D5E4_5,Three Relations,"Shape, Size, and Number",A3D5E4,6,0.5,2.0,2.0,3.0,3.0,4.0,5.0,4.0,2.0,17,3,0,attributes,shape:diag_ne;shading:constant;orientation:constant;size:outward;number:diag_se
+A4D3E5_1,Three Relations,"Shape, Size, and Number",A4D3E5,3,0.75,1.0,1.0,4.0,1.0,3.0,3.0,3.0,3.0,29,3,1,attributes,shape:diag_se;shading:diag_se;orientation:constant;size:None;number:outward
+A4D3E5_2,Three Relations,"Shape, Size, and Number",A4D3E5,1,1.0,5.0,3.0,2.0,3.0,2.0,3.0,4.0,3.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:diag_ne;number:outward
+A4D3E5_3,Three Relations,"Shape, Size, and Number",A4D3E5,2,0.75,4.0,5.0,3.0,2.0,3.0,3.0,4.0,2.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:diag_ne;number:outward
+A4D3E5_4,Three Relations,"Shape, Size, and Number",A4D3E5,1,0.75,0.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,22,1,0,figures,logic:AND:rows
+A4D3E5_5,Three Relations,"Shape, Size, and Number",A4D3E5,1,0.75,5.0,3.0,2.0,3.0,2.0,3.0,4.0,3.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:diag_ne;number:outward
+A4D5E3_1,Three Relations,"Shape, Size, and Number",A4D5E3,1,1.0,3.0,2.0,3.0,3.0,2.0,2.0,3.0,3.0,23,2,1,attributes,shape:diag_se;shading:constant;orientation:constant;size:None;number:diag_ne
+A4D5E3_2,Three Relations,"Shape, Size, and Number",A4D5E3,3,0.25,2.0,2.0,1.0,3.0,3.0,2.0,2.0,2.0,24,1,2,attributes,shape:None;shading:constant;orientation:constant;size:None;number:diag_ne
+A4D5E3_3,Three Relations,"Shape, Size, and Number",A4D5E3,7,0.5,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,29,1,0,figures,logic:AND:rows
+A4D5E3_4,Three Relations,"Shape, Size, and Number",A4D5E3,2,1.0,3.0,4.0,3.0,2.0,3.0,2.0,2.0,3.0,17,3,0,attributes,shape:diag_se;shading:constant;orientation:constant;size:outward;number:diag_ne
+A4D5E3_5,Three Relations,"Shape, Size, and Number",A4D5E3,6,0.25,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,29,1,0,figures,logic:AND:rows
+B3C4D5_1,Three Relations,"Shading, Orientation, and Size",B3C4D5,5,0.0,3.0,3.0,4.0,3.0,5.0,3.0,2.0,2.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:diag_se;size:outward;number:constant
+B3C4D5_2,Three Relations,"Shading, Orientation, and Size",B3C4D5,1,0.0,5.0,2.0,2.0,3.0,3.0,2.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:diag_se;size:outward;number:constant
+B3C4D5_3,Three Relations,"Shading, Orientation, and Size",B3C4D5,4,0.5,2.0,3.0,3.0,5.0,3.0,3.0,2.0,4.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:diag_se;size:outward;number:constant
+B3C4D5_4,Three Relations,"Shading, Orientation, and Size",B3C4D5,1,0.5,5.0,2.0,2.0,3.0,3.0,2.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:diag_se;size:outward;number:constant
+B3C5D4_1,Three Relations,"Shading, Orientation, and Size",B3C5D4,4,0.5,2.0,2.0,3.0,5.0,3.0,3.0,2.0,4.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:diag_se;number:constant
+B3C5D4_2,Three Relations,"Shading, Orientation, and Size",B3C5D4,3,0.75,3.0,3.0,5.0,2.0,2.0,4.0,2.0,3.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:diag_se;number:constant
+B3C5D4_3,Three Relations,"Shading, Orientation, and Size",B3C5D4,6,0.5,2.0,2.0,3.0,3.0,3.0,5.0,3.0,3.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:diag_se;number:constant
+B3C5D4_4,Three Relations,"Shading, Orientation, and Size",B3C5D4,6,0.5,2.0,3.0,3.0,2.0,2.0,5.0,3.0,4.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:diag_se;number:constant
+B4C3D5_1,Three Relations,"Shading, Orientation, and Size",B4C3D5,3,0.75,3.0,3.0,5.0,2.0,2.0,2.0,2.0,4.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:diag_ne;size:outward;number:constant
+B4C3D5_2,Three Relations,"Shading, Orientation, and Size",B4C3D5,1,0.0,5.0,2.0,3.0,2.0,3.0,2.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:diag_ne;size:outward;number:constant
+B4C3D5_3,Three Relations,"Shading, Orientation, and Size",B4C3D5,1,0.25,5.0,2.0,4.0,4.0,3.0,2.0,2.0,3.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:diag_ne;size:outward;number:constant
+B4C5D3_1,Three Relations,"Shading, Orientation, and Size",B4C5D3,1,0.75,5.0,3.0,3.0,2.0,2.0,3.0,3.0,4.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:outward;size:diag_ne;number:constant
+B4C5D3_2,Three Relations,"Shading, Orientation, and Size",B4C5D3,3,1.0,3.0,3.0,5.0,3.0,4.0,2.0,3.0,3.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:outward;size:diag_ne;number:constant
+B4C5D3_3,Three Relations,"Shading, Orientation, and Size",B4C5D3,2,0.5,3.0,5.0,3.0,3.0,2.0,3.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:outward;size:diag_ne;number:constant
+B5C3D4_1,Three Relations,"Shading, Orientation, and Size",B5C3D4,4,0.0,3.0,2.0,4.0,5.0,3.0,2.0,2.0,4.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_ne;size:diag_se;number:constant
+B5C3D4_2,Three Relations,"Shading, Orientation, and Size",B5C3D4,2,0.25,2.0,5.0,2.0,2.0,3.0,2.0,3.0,4.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_ne;size:diag_se;number:constant
+B5C3D4_3,Three Relations,"Shading, Orientation, and Size",B5C3D4,6,0.0,2.0,2.0,2.0,2.0,3.0,5.0,3.0,4.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_ne;size:diag_se;number:constant
+B5C4D3_1,Three Relations,"Shading, Orientation, and Size",B5C4D3,7,0.25,4.0,3.0,3.0,2.0,3.0,4.0,5.0,2.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_se;size:diag_ne;number:constant
+B5C4D3_2,Three Relations,"Shading, Orientation, and Size",B5C4D3,7,0.75,3.0,3.0,4.0,2.0,3.0,3.0,5.0,4.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_se;size:diag_ne;number:constant
+B5C4D3_3,Three Relations,"Shading, Orientation, and Size",B5C4D3,6,0.0,3.0,3.0,4.0,2.0,3.0,5.0,3.0,4.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_se;size:diag_ne;number:constant
+B3C4E5_1,Three Relations,"Shading, Orientation, and Number",B3C4E5,4,0.75,2.0,4.0,3.0,5.0,2.0,2.0,2.0,3.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:diag_se;size:constant;number:outward
+B3C4E5_2,Three Relations,"Shading, Orientation, and Number",B3C4E5,2,0.75,2.0,5.0,3.0,2.0,3.0,4.0,3.0,3.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:diag_se;size:constant;number:outward
+B3C4E5_3,Three Relations,"Shading, Orientation, and Number",B3C4E5,6,0.75,2.0,4.0,3.0,2.0,2.0,5.0,2.0,3.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:diag_se;size:constant;number:outward
+B3C5E4_1,Three Relations,"Shading, Orientation, and Number",B3C5E4,7,0.5,3.0,3.0,4.0,2.0,2.0,4.0,5.0,4.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:constant;number:diag_se
+B3C5E4_2,Three Relations,"Shading, Orientation, and Number",B3C5E4,7,0.5,2.0,2.0,2.0,2.0,2.0,3.0,5.0,4.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:constant;number:diag_se
+B3C5E4_3,Three Relations,"Shading, Orientation, and Number",B3C5E4,7,0.75,2.0,3.0,2.0,3.0,4.0,4.0,5.0,2.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:constant;number:diag_se
+B3C5E4_4,Three Relations,"Shading, Orientation, and Number",B3C5E4,6,0.5,2.0,3.0,2.0,3.0,4.0,5.0,4.0,2.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:outward;size:constant;number:diag_se
+B4C3E5_1,Three Relations,"Shading, Orientation, and Number",B4C3E5,5,1.0,2.0,2.0,2.0,4.0,5.0,2.0,2.0,4.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:diag_ne;size:constant;number:outward
+B4C3E5_2,Three Relations,"Shading, Orientation, and Number",B4C3E5,1,0.75,5.0,2.0,3.0,3.0,4.0,3.0,2.0,2.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:diag_ne;size:constant;number:outward
+B4C3E5_3,Three Relations,"Shading, Orientation, and Number",B4C3E5,4,0.75,3.0,3.0,3.0,5.0,2.0,3.0,3.0,2.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:diag_ne;size:constant;number:outward
+B4C3E5_4,Three Relations,"Shading, Orientation, and Number",B4C3E5,1,0.75,5.0,2.0,3.0,3.0,4.0,3.0,2.0,2.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:diag_ne;size:constant;number:outward
+B4C5E3_1,Three Relations,"Shading, Orientation, and Number",B4C5E3,4,0.0,3.0,3.0,3.0,5.0,2.0,4.0,3.0,4.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:outward;size:constant;number:diag_ne
+B4C5E3_2,Three Relations,"Shading, Orientation, and Number",B4C5E3,3,1.0,2.0,1.0,4.0,2.0,3.0,3.0,2.0,2.0,28,3,1,attributes,shape:None;shading:diag_se;orientation:outward;size:constant;number:diag_ne
+B4C5E3_3,Three Relations,"Shading, Orientation, and Number",B4C5E3,6,0.5,2.0,3.0,3.0,4.0,3.0,5.0,3.0,2.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:outward;size:constant;number:diag_ne
+B5C3E4_1,Three Relations,"Shading, Orientation, and Number",B5C3E4,3,0.5,2.0,2.0,5.0,3.0,3.0,4.0,2.0,2.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_ne;size:constant;number:diag_se
+B5C3E4_2,Three Relations,"Shading, Orientation, and Number",B5C3E4,1,0.0,5.0,4.0,3.0,3.0,4.0,2.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_ne;size:constant;number:diag_se
+B5C3E4_3,Three Relations,"Shading, Orientation, and Number",B5C3E4,1,0.5,5.0,2.0,2.0,4.0,4.0,3.0,2.0,3.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_ne;size:constant;number:diag_se
+B5C4E3_1,Three Relations,"Shading, Orientation, and Number",B5C4E3,1,0.25,5.0,3.0,3.0,4.0,2.0,3.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_se;size:constant;number:diag_ne
+B5C4E3_2,Three Relations,"Shading, Orientation, and Number",B5C4E3,3,0.75,3.0,2.0,5.0,4.0,2.0,3.0,3.0,3.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_se;size:constant;number:diag_ne
+B5C4E3_3,Three Relations,"Shading, Orientation, and Number",B5C4E3,2,0.0,3.0,5.0,3.0,4.0,2.0,3.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:outward;orientation:diag_se;size:constant;number:diag_ne
+B3D4E5_1,Three Relations,"Shading, Size, and Number",B3D4E5,3,0.75,4.0,3.0,5.0,2.0,3.0,2.0,3.0,2.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:diag_se;number:outward
+B3D4E5_2,Three Relations,"Shading, Size, and Number",B3D4E5,1,0.75,5.0,3.0,4.0,3.0,2.0,2.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:diag_se;number:outward
+B3D4E5_3,Three Relations,"Shading, Size, and Number",B3D4E5,1,0.75,5.0,3.0,4.0,3.0,2.0,2.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:diag_se;number:outward
+B3D5E4_1,Three Relations,"Shading, Size, and Number",B3D5E4,1,0.0,4.0,4.0,2.0,3.0,2.0,3.0,3.0,2.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:outward;number:diag_se
+B3D5E4_2,Three Relations,"Shading, Size, and Number",B3D5E4,3,0.0,3.0,4.0,5.0,3.0,3.0,4.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:outward;number:diag_se
+B3D5E4_3,Three Relations,"Shading, Size, and Number",B3D5E4,2,0.25,4.0,4.0,2.0,3.0,2.0,3.0,3.0,2.0,17,3,0,attributes,shape:constant;shading:diag_ne;orientation:constant;size:outward;number:diag_se
+B4D3E5_1,Three Relations,"Shading, Size, and Number",B4D3E5,8,0.5,4.0,3.0,4.0,2.0,2.0,2.0,2.0,5.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:diag_ne;number:outward
+B4D3E5_2,Three Relations,"Shading, Size, and Number",B4D3E5,4,0.5,2.0,4.0,3.0,5.0,3.0,3.0,4.0,2.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:diag_ne;number:outward
+B4D3E5_3,Three Relations,"Shading, Size, and Number",B4D3E5,2,0.5,3.0,5.0,3.0,3.0,3.0,3.0,3.0,3.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:diag_ne;number:outward
+B4D3E5_4,Three Relations,"Shading, Size, and Number",B4D3E5,6,0.75,3.0,3.0,3.0,3.0,3.0,5.0,3.0,3.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:diag_ne;number:outward
+B4D5E3_1,Three Relations,"Shading, Size, and Number",B4D5E3,7,0.25,2.0,2.0,2.0,3.0,3.0,4.0,5.0,2.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:outward;number:diag_ne
+B4D5E3_2,Three Relations,"Shading, Size, and Number",B4D5E3,7,0.5,2.0,3.0,3.0,2.0,2.0,3.0,5.0,4.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:outward;number:diag_ne
+B4D5E3_3,Three Relations,"Shading, Size, and Number",B4D5E3,7,0.5,3.0,2.0,3.0,3.0,4.0,3.0,4.0,2.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:outward;number:diag_ne
+B4D5E3_4,Three Relations,"Shading, Size, and Number",B4D5E3,6,0.0,2.0,2.0,2.0,3.0,3.0,5.0,4.0,2.0,17,3,0,attributes,shape:constant;shading:diag_se;orientation:constant;size:outward;number:diag_ne
+B5D3E4_1,Three Relations,"Shading, Size, and Number",B5D3E4,5,0.25,2.0,3.0,4.0,4.0,5.0,3.0,2.0,3.0,17,3,0,attributes,shape:constant;shading:outward;orientation:constant;size:diag_ne;number:diag_se
+B5D3E4_2,Three Relations,"Shading, Size, and Number",B5D3E4,1,0.25,5.0,3.0,2.0,4.0,3.0,2.0,3.0,3.0,17,3,0,attributes,shape:constant;shading:outward;orientation:constant;size:diag_ne;number:diag_se
+B5D3E4_3,Three Relations,"Shading, Size, and Number",B5D3E4,4,0.0,3.0,4.0,3.0,5.0,1.0,4.0,3.0,4.0,20,4,0,attributes,shape:diag_ne;shading:outward;orientation:constant;size:diag_ne;number:diag_se
+B5D4E3_1,Three Relations,"Shading, Size, and Number",B5D4E3,4,0.25,3.0,1.0,2.0,5.0,4.0,3.0,2.0,3.0,17,3,0,attributes,shape:constant;shading:outward;orientation:constant;size:diag_se;number:diag_ne
+B5D4E3_2,Three Relations,"Shading, Size, and Number",B5D4E3,3,0.0,4.0,3.0,5.0,4.0,2.0,2.0,2.0,3.0,17,3,0,attributes,shape:constant;shading:outward;orientation:constant;size:diag_se;number:diag_ne
+B5D4E3_3,Three Relations,"Shading, Size, and Number",B5D4E3,6,0.25,2.0,3.0,2.0,4.0,3.0,5.0,3.0,4.0,17,3,0,attributes,shape:constant;shading:outward;orientation:constant;size:diag_se;number:diag_ne
+C3D4E5_1,Three Relations,"Orientation, Size, and Number",C3D4E5,5,0.75,2.0,3.0,3.0,4.0,5.0,2.0,2.0,4.0,17,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:diag_se;number:outward
+C3D4E5_2,Three Relations,"Orientation, Size, and Number",C3D4E5,1,0.75,5.0,3.0,3.0,3.0,3.0,3.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:diag_se;number:outward
+C3D4E5_3,Three Relations,"Orientation, Size, and Number",C3D4E5,4,0.75,3.0,2.0,2.0,5.0,2.0,4.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:diag_se;number:outward
+C3D5E4_1,Three Relations,"Orientation, Size, and Number",C3D5E4,4,0.5,2.0,3.0,2.0,3.0,2.0,2.0,3.0,2.0,17,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:outward;number:diag_se
+C3D5E4_2,Three Relations,"Orientation, Size, and Number",C3D5E4,3,0.25,2.0,2.0,5.0,3.0,3.0,3.0,3.0,4.0,17,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:outward;number:diag_se
+C3D5E4_3,Three Relations,"Orientation, Size, and Number",C3D5E4,6,0.25,2.0,2.0,3.0,3.0,3.0,5.0,3.0,4.0,17,3,0,attributes,shape:constant;shading:constant;orientation:diag_ne;size:outward;number:diag_se
+C4D3E5_1,Three Relations,"Orientation, Size, and Number",C4D3E5,3,1.0,3.0,3.0,5.0,2.0,2.0,3.0,2.0,4.0,17,3,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:diag_ne;number:outward
+C4D3E5_2,Three Relations,"Orientation, Size, and Number",C4D3E5,1,0.25,4.0,2.0,3.0,2.0,2.0,3.0,2.0,4.0,28,3,1,attributes,shape:None;shading:constant;orientation:diag_se;size:diag_ne;number:outward
+C4D3E5_3,Three Relations,"Orientation, Size, and Number",C4D3E5,1,0.25,5.0,2.0,3.0,3.0,3.0,4.0,3.0,4.0,20,4,0,attributes,shape:diag_ne;shading:constant;orientation:diag_se;size:diag_ne;number:outward
+C4D5E3_1,Three Relations,"Orientation, Size, and Number",C4D5E3,6,0.5,0.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,24,1,0,figures,logic:AND:rows
+C4D5E3_2,Three Relations,"Orientation, Size, and Number",C4D5E3,1,1.0,4.0,2.0,3.0,3.0,2.0,3.0,2.0,3.0,17,3,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:outward;number:diag_ne
+C4D5E3_3,Three Relations,"Orientation, Size, and Number",C4D5E3,3,0.5,2.0,2.0,4.0,3.0,3.0,4.0,2.0,2.0,17,3,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:outward;number:diag_ne
+C4D5E3_4,Three Relations,"Orientation, Size, and Number",C4D5E3,2,0.25,2.0,4.0,2.0,3.0,3.0,4.0,2.0,2.0,17,3,0,attributes,shape:constant;shading:constant;orientation:diag_se;size:outward;number:diag_ne
+C5D3E4_1,Three Relations,"Orientation, Size, and Number",C5D3E4,8,0.0,2.0,1.0,2.0,1.0,2.0,1.0,1.0,2.0,30,1,3,attributes,shape:None;shading:constant;orientation:None;size:None;number:diag_se
+C5D3E4_2,Three Relations,"Orientation, Size, and Number",C5D3E4,4,0.25,4.0,2.0,4.0,5.0,3.0,3.0,2.0,4.0,17,3,0,attributes,shape:constant;shading:constant;orientation:outward;size:diag_ne;number:diag_se
+C5D3E4_3,Three Relations,"Orientation, Size, and Number",C5D3E4,2,0.5,3.0,5.0,2.0,2.0,2.0,3.0,4.0,3.0,17,3,0,attributes,shape:constant;shading:constant;orientation:outward;size:diag_ne;number:diag_se
+C5D3E4_4,Three Relations,"Orientation, Size, and Number",C5D3E4,6,0.25,4.0,3.0,4.0,2.0,3.0,5.0,2.0,2.0,17,3,0,attributes,shape:constant;shading:constant;orientation:outward;size:diag_ne;number:diag_se
+C5D4E3_1,Three Relations,"Orientation, Size, and Number",C5D4E3,7,0.25,4.0,2.0,3.0,4.0,3.0,2.0,5.0,2.0,17,3,0,attributes,shape:constant;shading:constant;orientation:outward;size:diag_se;number:diag_ne
+C5D4E3_2,Three Relations,"Orientation, Size, and Number",C5D4E3,7,0.25,2.0,2.0,2.0,2.0,4.0,3.0,5.0,4.0,17,3,0,attributes,shape:constant;shading:constant;orientation:outward;size:diag_se;number:diag_ne
+C5D4E3_3,Three Relations,"Orientation, Size, and Number",C5D4E3,7,0.5,3.0,3.0,2.0,2.0,3.0,3.0,5.0,4.0,17,3,0,attributes,shape:constant;shading:constant;orientation:outward;size:diag_se;number:diag_ne
+X_1,Logic,OR,X,5,0.25,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.5,1.0,0.25,0.5,0.5,11,1,0,figures,logic:OR:rows
+X_2,Logic,OR,X,5,0.25,0.5,0.2,0.5,0.6,1.0,0.75,0.25,0.75,11,1,0,figures,logic:OR:rows
+X_3,Logic,OR,X,7,0.75,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.25,1.0,0.6666666666666666,16,1,0,figures,logic:OR:rows
+X_4,Logic,OR,X,2,1.0,0.0,1.0,0.4,0.5,0.75,0.2,0.4,0.4,11,1,0,figures,logic:OR:rows
+X_5,Logic,OR,X,8,0.5,0.75,0.5,0.5,0.6,0.5,0.4,0.4,1.0,17,1,0,figures,logic:OR:rows
+X_6,Logic,OR,X,4,0.5,0.6,0.6,0.6,1.0,0.0,0.75,0.5,0.6,16,1,0,figures,logic:OR:rows
+X_7,Logic,OR,X,5,0.75,0.6666666666666666,0.25,0.0,0.6666666666666666,1.0,0.5,0.6666666666666666,0.3333333333333333,12,1,0,figures,logic:OR:rows
+X_8,Logic,OR,X,8,0.5,0.25,0.6666666666666666,0.5,0.3333333333333333,0.6666666666666666,0.75,0.6666666666666666,1.0,11,1,0,figures,logic:OR:rows
+X_9,Logic,OR,X,5,0.75,0.0,0.25,0.3333333333333333,0.3333333333333333,1.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,11,1,0,figures,logic:OR:rows
+X_10,Logic,OR,X,4,0.5,0.25,0.3333333333333333,0.0,1.0,0.6666666666666666,0.3333333333333333,0.0,0.6666666666666666,11,1,0,figures,logic:OR:rows
+X_11,Logic,OR,X,2,0.25,0.5,1.0,0.25,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.25,0.5,16,1,0,figures,logic:OR:rows
+X_12,Logic,OR,X,8,0.0,0.3333333333333333,0.3333333333333333,0.5,0.5,0.5,0.3333333333333333,0.3333333333333333,1.0,16,1,0,figures,logic:OR:rows
+X_13,Logic,OR,X,7,0.25,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.5,0.3333333333333333,0.3333333333333333,1.0,0.6666666666666666,14,1,0,figures,logic:OR:rows
+X_14,Logic,OR,X,5,0.25,0.0,0.25,0.6666666666666666,0.6666666666666666,1.0,0.6666666666666666,0.5,0.6666666666666666,11,1,0,figures,logic:OR:rows
+X_15,Logic,OR,X,3,0.75,0.75,0.75,1.0,0.4,0.75,0.8,0.5,0.75,16,1,0,figures,logic:OR:rows
+X_16,Logic,OR,X,2,0.5,0.5,1.0,0.6666666666666666,0.3333333333333333,0.5,0.3333333333333333,0.3333333333333333,0.6666666666666666,11,1,0,figures,logic:OR:rows
+X_17,Logic,OR,X,8,0.75,0.6,0.75,0.5,0.75,1.0,0.75,0.5,1.0,16,1,0,figures,logic:OR:rows
+X_18,Logic,OR,X,6,0.0,0.5,0.3333333333333333,0.5,0.5,0.6666666666666666,1.0,0.6666666666666666,0.6666666666666666,11,1,0,figures,logic:OR:rows
+X_19,Logic,OR,X,8,0.25,0.6666666666666666,0.25,0.3333333333333333,0.25,0.3333333333333333,0.6666666666666666,0.6666666666666666,1.0,11,1,0,figures,logic:OR:rows
+X_20,Logic,OR,X,7,0.5,0.25,0.75,0.2,0.75,0.5,0.75,1.0,0.75,21,1,0,figures,logic:OR:rows
+Y_1,Logic,AND,Y,6,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,17,1,0,figures,logic:AND:rows
+Y_2,Logic,AND,Y,5,0.5,5.0,4.0,5.0,3.0,4.0,4.0,4.0,4.0,8,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:diag_ne;number:constant
+Y_3,Logic,AND,Y,5,0.5,5.0,3.0,4.0,3.0,5.0,4.0,5.0,4.0,7,1,0,attributes,shape:columns;shading:constant;orientation:constant;size:constant;number:constant
+Y_4,Logic,AND,Y,7,0.5,0.0,0.5,0.0,0.0,0.0,0.5,1.0,0.0,17,1,0,figures,logic:AND:rows
+Y_5,Logic,AND,Y,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,18,1,0,figures,logic:AND:rows
+Y_6,Logic,AND,Y,8,0.75,3.0,5.0,3.0,4.0,5.0,3.0,5.0,5.0,5,0,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:constant
+Y_7,Logic,AND,Y,4,0.0,4.0,4.0,3.0,4.0,4.0,4.0,5.0,5.0,7,1,0,attributes,shape:columns;shading:constant;orientation:constant;size:constant;number:constant
+Y_8,Logic,AND,Y,5,0.5,0.0,0.5,0.0,0.0,1.0,0.3333333333333333,0.5,0.3333333333333333,12,1,0,figures,logic:AND:rows
+Y_9,Logic,AND,Y,8,0.0,0.0,0.0,0.25,0.0,1.0,0.5,0.5,1.0,22,1,0,figures,logic:AND:rows
+Y_10,Logic,AND,Y,5,0.25,4.0,3.0,5.0,5.0,5.0,5.0,5.0,4.0,5,0,0,attributes,shape:constant;shading:constant;orientation:constant;size:constant;number:constant
+Y_11,Logic,AND,Y,4,0.5,0.0,0.0,0.0,1.0,0.0,0.5,0.3333333333333333,0.0,17,1,0,figures,logic:AND:rows
+Y_12,Logic,AND,Y,2,0.25,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,17,1,0,figures,logic:AND:rows
+Y_13,Logic,AND,Y,8,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,12,1,0,figures,logic:AND:rows
+Y_14,Logic,AND,Y,7,0.0,0.0,0.0,0.5,0.5,0.5,0.0,1.0,0.3333333333333333,12,1,0,figures,logic:AND:rows
+Y_15,Logic,AND,Y,5,0.25,0.0,0.0,0.0,0.0,1.0,0.0,0.5,0.0,19,1,0,figures,logic:AND:rows
+Y_16,Logic,AND,Y,3,0.25,4.0,3.0,5.0,4.0,5.0,4.0,4.0,4.0,6,1,0,attributes,shape:rows;shading:constant;orientation:constant;size:constant;number:constant
+Y_17,Logic,AND,Y,2,0.25,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,12,1,0,figures,logic:AND:rows
+Y_18,Logic,AND,Y,8,0.5,4.0,4.0,4.0,4.0,4.0,5.0,4.0,5.0,7,1,0,attributes,shape:constant;shading:constant;orientation:constant;size:columns;number:constant
+Y_19,Logic,AND,Y,6,0.5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,22,1,0,figures,logic:AND:rows
+Y_20,Logic,AND,Y,8,0.5,5.0,5.0,2.0,4.0,4.0,4.0,4.0,5.0,7,1,0,attributes,shape:columns;shading:constant;orientation:constant;size:constant;number:constant
+Z_1,Logic,XOR,Z,7,0.25,0.75,0.5,0.2,0.25,0.5,0.3333333333333333,1.0,0.6666666666666666,18,1,0,figures,logic:XOR:rows
+Z_2,Logic,XOR,Z,6,0.25,0.5,0.0,0.0,0.0,0.0,1.0,0.0,0.3333333333333333,13,1,0,figures,logic:XOR:rows
+Z_3,Logic,XOR,Z,5,0.0,0.0,0.3333333333333333,0.25,0.6666666666666666,1.0,0.25,0.25,0.0,13,1,0,figures,logic:XOR:rows
+Z_4,Logic,XOR,Z,5,0.0,0.0,0.5,0.6666666666666666,0.3333333333333333,1.0,0.0,0.0,0.25,9,1,0,figures,logic:XOR:rows
+Z_5,Logic,XOR,Z,7,0.25,0.25,0.5,0.5,0.3333333333333333,0.6666666666666666,0.3333333333333333,1.0,0.4,18,1,0,figures,logic:XOR:rows
+Z_6,Logic,XOR,Z,2,0.0,0.3333333333333333,1.0,0.3333333333333333,0.3333333333333333,0.25,0.0,0.3333333333333333,0.0,20,1,0,figures,logic:XOR:rows
+Z_7,Logic,XOR,Z,8,0.0,0.25,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.0,0.5,1.0,15,1,0,figures,logic:XOR:rows
+Z_8,Logic,XOR,Z,4,0.5,0.0,0.0,0.3333333333333333,1.0,0.25,0.3333333333333333,0.25,0.0,13,1,0,figures,logic:XOR:rows
+Z_9,Logic,XOR,Z,5,1.0,0.25,0.3333333333333333,0.6666666666666666,0.2,1.0,0.0,0.4,0.2,18,1,0,figures,logic:XOR:rows
+Z_10,Logic,XOR,Z,8,0.25,0.2,0.25,1.0,0.3333333333333333,0.6666666666666666,0.2,0.5,1.0,13,1,0,figures,logic:XOR:rows
+Z_11,Logic,XOR,Z,5,0.5,0.0,0.0,0.5,0.0,1.0,0.0,0.0,0.3333333333333333,9,1,0,figures,logic:XOR:rows
+Z_12,Logic,XOR,Z,4,0.5,0.0,0.0,0.0,1.0,0.0,0.0,0.5,0.5,14,1,0,figures,logic:XOR:rows
+Z_13,Logic,XOR,Z,2,0.5,0.0,1.0,0.5,0.5,0.3333333333333333,0.0,0.3333333333333333,0.25,18,1,0,figures,logic:XOR:rows
+Z_14,Logic,XOR,Z,8,0.25,0.6666666666666666,0.0,0.2,0.25,0.5,0.0,0.5,1.0,18,1,0,figures,logic:XOR:rows
+Z_15,Logic,XOR,Z,7,0.5,0.6666666666666666,0.0,0.3333333333333333,0.5,0.5,0.3333333333333333,1.0,0.0,13,1,0,figures,logic:XOR:rows
+Z_16,Logic,XOR,Z,5,0.5,0.4,0.3333333333333333,0.5,0.5,1.0,0.4,0.6666666666666666,0.6666666666666666,13,1,0,figures,logic:XOR:rows
+Z_17,Logic,XOR,Z,3,0.25,0.25,0.0,1.0,0.5,0.25,0.25,0.6666666666666666,0.5,23,1,0,figures,logic:XOR:rows
+Z_18,Logic,XOR,Z,2,0.75,0.25,1.0,0.5,0.3333333333333333,0.0,0.25,0.6666666666666666,0.25,22,1,0,figures,logic:XOR:rows
+Z_19,Logic,XOR,Z,8,0.5,0.0,0.3333333333333333,0.5,0.25,0.25,0.25,0.0,1.0,21,1,0,figures,logic:XOR:rows
+Z_20,Logic,XOR,Z,6,0.0,0.25,0.3333333333333333,0.5,0.2,0.5,1.0,0.25,0.5,18,1,0,figures,logic:XOR:rows
