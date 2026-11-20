@@ -340,6 +340,8 @@ def _done():
     out = {}
     for line in LOG.read_text().splitlines():
         r = json.loads(line)
+        if "error" in r:            # failed requests (e.g. usage limit hit) are retried on the next run
+            continue
         out[(r["set"], r["name"])] = r
     return out
 

@@ -6,7 +6,7 @@ set -e
 python scripts/validate_extraction_a.py          # perception accuracy, now with corrections
 python scripts/run_solver_a.py                   # Solver A: corrected, automatic, 2 robustness orders
 cd notebooks
-for nb in 04_solver_a 05_analysis; do
+for nb in 04_solver_a 05_analysis 06_demo; do
   jupyter nbconvert --to notebook --execute "$nb.ipynb" --inplace
 done
-echo "done: results/, figures/ and notebooks 04-05 are up to date"
+echo "done: results/, figures/ and notebooks 04-06 are up to date"
